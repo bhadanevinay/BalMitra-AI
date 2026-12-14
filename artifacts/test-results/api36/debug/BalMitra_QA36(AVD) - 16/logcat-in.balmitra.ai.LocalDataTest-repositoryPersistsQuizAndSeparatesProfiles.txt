@@ -1,0 +1,32 @@
+12-14 16:17:01.809  5472  5573 I TestRunner: started: repositoryPersistsQuizAndSeparatesProfiles(in.balmitra.ai.LocalDataTest)
+12-14 16:17:01.828   667  1190 W SignedPackage: Cannot get ApplicationInfo for package: com.google.android.devicelockcontroller
+12-14 16:17:01.838  5472  5478 W in.balmitra.ai: Cleared Reference was only reachable from finalizer (only reported once)
+12-14 16:17:01.845  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:01.846  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:01.846  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:01.862  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:01.864  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:01.867  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:01.891  1060  1201 D nativeloader: Load /system_ext/priv-app/SystemUIGoogle/SystemUIGoogle.apk!/lib/x86_64/libtensorflowlite_jni.so using class loader ns clns-shared-9 (caller=/system_ext/priv-app/SystemUIGoogle/SystemUIGoogle.apk!classes2.dex): ok
+12-14 16:17:01.897  1060  1201 I Interpreter: Loaded native library: tensorflowlite_jni
+12-14 16:17:01.903  1060  1201 D nativeloader: Load libtensorflowlite_jni_gms_client.so using class loader ns clns-shared-9 (caller=/system_ext/priv-app/SystemUIGoogle/SystemUIGoogle.apk!classes2.dex): dlopen failed: library "libtensorflowlite_jni_gms_client.so" not found
+12-14 16:17:01.903  1060  1201 I Interpreter: Didn't load native library: tensorflowlite_jni_gms_client
+12-14 16:17:01.913   667   718 I GnssBlocklistHelper: Update GNSS satellite blocklist:
+12-14 16:17:01.913  1060  1201 I tflite  : Initialized TensorFlow Lite runtime.
+12-14 16:17:01.968  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:01.972  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:01.972  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:02.025  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:02.026  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:02.027  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:02.057  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:02.058  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:02.059  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:02.094   667   707 I system_server: Background concurrent mark compact GC freed 31MB AllocSpace bytes, 66(1620KB) LOS objects, 40% free, 35MB/59MB, paused 16.350ms,21.325ms total 3.649s
+12-14 16:17:02.096  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:02.097  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:02.097  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:02.148  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:02.148  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:02.149  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:02.167  5472  5573 I TestRunner: finished: repositoryPersistsQuizAndSeparatesProfiles(in.balmitra.ai.LocalDataTest)

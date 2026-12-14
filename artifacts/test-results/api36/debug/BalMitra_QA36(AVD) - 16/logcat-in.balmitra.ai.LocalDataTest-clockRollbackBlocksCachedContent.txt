@@ -1,0 +1,11 @@
+12-14 16:17:01.483  5472  5573 I TestRunner: started: clockRollbackBlocksCachedContent(in.balmitra.ai.LocalDataTest)
+12-14 16:17:01.485  1060  1060 D NavigationModeController: getCurrentUserContext: contextUser=0 currentUser=0
+12-14 16:17:01.501  1308  1308 D RecentsView: onTaskRemoved: 21, not handling task stack changes
+12-14 16:17:01.505  1308  1308 D RecentsView: onTaskRemoved: 21, not handling task stack changes
+12-14 16:17:01.519  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:01.520  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:01.520  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:01.569  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:01.575  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:01.575  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:01.597  5472  5573 I TestRunner: finished: clockRollbackBlocksCachedContent(in.balmitra.ai.LocalDataTest)

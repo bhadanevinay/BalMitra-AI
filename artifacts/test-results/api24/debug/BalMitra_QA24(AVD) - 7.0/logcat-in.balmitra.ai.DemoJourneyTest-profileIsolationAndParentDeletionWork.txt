@@ -1,0 +1,65 @@
+12-14 16:08:38.367  6568  6584 I TestRunner: started: profileIsolationAndParentDeletionWork(in.balmitra.ai.DemoJourneyTest)
+12-14 16:08:38.370  6568  6584 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@eb46eba]
+12-14 16:08:38.392  2469  2507 W OpenGLRenderer: Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+12-14 16:08:38.397  6568  6584 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-14 16:08:38.423  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@e06d65e in: PRE_ON_CREATE
+12-14 16:08:38.424  6568  6568 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-14 16:08:38.431  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@e06d65e in: CREATED
+12-14 16:08:38.431  6568  6568 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=in.balmitra.ai.MainActivity@e06d65e
+12-14 16:08:38.432  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@e06d65e in: STARTED
+12-14 16:08:38.432  6568  6568 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=in.balmitra.ai.MainActivity@e06d65e
+12-14 16:08:38.452  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@e06d65e in: RESUMED
+12-14 16:08:38.452  6568  6568 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=in.balmitra.ai.MainActivity@e06d65e
+12-14 16:08:38.461  1310  1328 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8294400
+12-14 16:08:38.538  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:38.540  2469  2507 D EGL_emulation: eglMakeCurrent: 0x7f1971451320: ver 2 0 (tinfo 0x7f197140c740)
+12-14 16:08:38.566  1647  1668 I ActivityManager: Displayed in.balmitra.ai/.MainActivity: +147ms
+12-14 16:08:39.002  1851  2072 D EGL_emulation: eglMakeCurrent: 0x7f1971443be0: ver 2 0 (tinfo 0x7f197140c680)
+12-14 16:08:40.038  2182  6679 I Vision  : Requesting optional module download of ocr.
+12-14 16:08:40.040  2182  6679 I Vision  : Checking for download completion for 259819 -- ocr
+12-14 16:08:40.355  6568  6573 I art     : Do full code cache collection, code=2016KB, data=1880KB
+12-14 16:08:40.356  6568  6573 I art     : After code cache collection, code=1907KB, data=1670KB
+12-14 16:08:40.434  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:40.466  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:40.547  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:40.567  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:40.744  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:40.763  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:41.716  6568  6579 I art     : Background sticky concurrent mark sweep GC freed 31217(1013KB) AllocSpace objects, 1(16KB) LOS objects, 0% free, 38MB/38MB, paused 8.087ms total 57.921ms
+12-14 16:08:42.137  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:42.152  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:42.293  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:42.312  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:42.327  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:42.590  6568  6573 I art     : Do partial code cache collection, code=1968KB, data=1772KB
+12-14 16:08:42.590  6568  6573 I art     : After code cache collection, code=1960KB, data=1766KB
+12-14 16:08:42.590  6568  6573 I art     : Increasing code cache capacity to 5MB
+12-14 16:08:42.613  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:42.632  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:42.779  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:42.792  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:43.282  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@e06d65e in: PAUSED
+12-14 16:08:43.282  6568  6568 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=in.balmitra.ai.MainActivity@e06d65e
+12-14 16:08:43.303  1310  2114 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2650112
+12-14 16:08:43.362  1851  2072 D EGL_emulation: eglMakeCurrent: 0x7f1971443be0: ver 2 0 (tinfo 0x7f197140c680)
+12-14 16:08:43.365  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:43.369  1310  1328 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8294400
+12-14 16:08:43.384  6620  6637 I OpenGLRenderer: Initialized EGL, version 1.4
+12-14 16:08:43.384  6620  6637 D OpenGLRenderer: Swap behavior 1
+12-14 16:08:43.390  6620  6637 D EGL_emulation: eglCreateContext: 0x7f197143b0a0: maj 2 min 0 rcv 2
+12-14 16:08:43.392  6620  6637 D EGL_emulation: eglMakeCurrent: 0x7f197143b0a0: ver 2 0 (tinfo 0x7f197140c360)
+12-14 16:08:43.401  6620  6637 D EGL_emulation: eglMakeCurrent: 0x7f197143b0a0: ver 2 0 (tinfo 0x7f197140c360)
+12-14 16:08:43.466  1851  2072 D EGL_emulation: eglMakeCurrent: 0x7f1971443be0: ver 2 0 (tinfo 0x7f197140c680)
+12-14 16:08:43.479  1851  2072 D EGL_emulation: eglMakeCurrent: 0x7f1971443be0: ver 2 0 (tinfo 0x7f197140c680)
+12-14 16:08:43.652  2469  2507 I OpenGLRenderer: Initialized EGL, version 1.4
+12-14 16:08:43.652  2469  2507 D OpenGLRenderer: Swap behavior 1
+12-14 16:08:43.655  2469  2507 D EGL_emulation: eglCreateContext: 0x7f1971451320: maj 2 min 0 rcv 2
+12-14 16:08:43.658  2469  2507 D EGL_emulation: eglMakeCurrent: 0x7f1971451320: ver 2 0 (tinfo 0x7f197140c740)
+12-14 16:08:43.687  2469  2507 D EGL_emulation: eglMakeCurrent: 0x7f1971451320: ver 2 0 (tinfo 0x7f197140c740)
+12-14 16:08:44.112  6620  6637 D EGL_emulation: eglMakeCurrent: 0x7f197143b0a0: ver 2 0 (tinfo 0x7f197140c360)
+12-14 16:08:44.147  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@e06d65e in: STOPPED
+12-14 16:08:44.148  6568  6568 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=in.balmitra.ai.MainActivity@e06d65e
+12-14 16:08:44.153  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@e06d65e in: DESTROYED
+12-14 16:08:44.154  6568  6568 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-14 16:08:44.156  6568  6584 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@eb46eba]
+12-14 16:08:44.167  6568  6584 I TestRunner: finished: profileIsolationAndParentDeletionWork(in.balmitra.ai.DemoJourneyTest)

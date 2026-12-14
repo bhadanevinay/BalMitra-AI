@@ -1,0 +1,6 @@
+{
+  "indexes": [
+    { "collectionGroup": "lessons", "queryScope": "COLLECTION_GROUP", "fields": [{"fieldPath":"expiresAt","order":"ASCENDING"},{"fieldPath":"createdAt","order":"ASCENDING"}] }
+  ],
+  "fieldOverrides": [{"collectionGroup":"lessons","fieldPath":"expiresAt","indexes":[{"order":"ASCENDING","queryScope":"COLLECTION"},{"order":"ASCENDING","queryScope":"COLLECTION_GROUP"}]}]
+}

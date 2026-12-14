@@ -1,0 +1,31 @@
+12-14 16:17:01.601  5472  5573 I TestRunner: started: imageEncodingIsBoundedAndRotatable(in.balmitra.ai.LocalDataTest)
+12-14 16:17:01.625  3091  3695 I AiAiEcho: Settings changed for uri: content://settings/secure/show_qr_code_scanner_setting
+12-14 16:17:01.638  5003  5787 I PlatformConfigurator: updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
+12-14 16:17:01.651  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:01.651  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:01.652  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:01.658  3091  3164 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 16:17:01.658  3091  3164 I AiAiEcho: EchoTargets:
+12-14 16:17:01.658  3091  3164 I AiAiEcho: Filtered by AiAi flag check:
+12-14 16:17:01.658  3091  3164 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 16:17:01.659  3091  3164 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 16:17:01.669  3091  3164 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 16:17:01.674  3091  3164 I AiAiEcho: EchoTargets:
+12-14 16:17:01.674  3091  3164 I AiAiEcho: Filtered by AiAi flag check:
+12-14 16:17:01.674  3091  3164 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 16:17:01.680  3091  3164 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 16:17:01.687  3091  3164 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 16:17:01.693  1060  1060 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 16:17:01.701  3091  3164 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 16:17:01.709  1308  1308 D SsBaseTemplateCard: No text view can be set up
+12-14 16:17:01.709  1308  1308 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:17:01.711  1308  1308 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:17:01.711  1308  1308 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:17:01.711  1308  1308 I SsBaseTemplateCard: Secondary card pane is null
+12-14 16:17:01.731  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:01.732  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:01.732  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:01.744   667  1190 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET
+12-14 16:17:01.754  5472  5573 W HWUI    : Image decoding logging dropped!
+12-14 16:17:01.775   667  1190 I system_server: AssetManager2(0x7b9d847d3a38) locale list changing from [] to [en-US]
+12-14 16:17:01.805  5472  5573 I TestRunner: finished: imageEncodingIsBoundedAndRotatable(in.balmitra.ai.LocalDataTest)

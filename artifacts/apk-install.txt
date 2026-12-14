@@ -1,0 +1,9 @@
+﻿Performing Streamed Install
+Success
+Starting: Intent { cmp=in.balmitra.ai/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: in.balmitra.ai/.MainActivity
+TotalTime: 4359
+WaitTime: 4381
+Complete

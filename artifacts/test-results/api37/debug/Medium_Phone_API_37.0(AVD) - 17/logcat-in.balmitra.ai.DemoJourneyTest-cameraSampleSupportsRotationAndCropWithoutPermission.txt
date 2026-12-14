@@ -1,0 +1,714 @@
+12-14 16:03:09.198  6035  6050 I TestRunner: started: cameraSampleSupportsRotationAndCropWithoutPermission(in.balmitra.ai.DemoJourneyTest)
+12-14 16:03:09.214  6035  6053 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=b180bb98-1059-42a9-89e4-e32364d06be7, tags={ in.balmitra.ai.ExpiryWorker } ]
+12-14 16:03:09.220  6035  6035 D WM-Processor: Processor b180bb98-1059-42a9-89e4-e32364d06be7 executed; reschedule = false
+12-14 16:03:09.223  6035  6035 D WM-SystemJobService: b180bb98-1059-42a9-89e4-e32364d06be7 executed on JobScheduler
+12-14 16:03:09.232  6035  6049 D WM-GreedyScheduler: Cancelling work ID b180bb98-1059-42a9-89e4-e32364d06be7
+12-14 16:03:09.245  6035  6049 D WM-SystemJobScheduler: Scheduling work ID b180bb98-1059-42a9-89e4-e32364d06be7Job ID 1
+12-14 16:03:09.369  6035  6050 I Tracing : Tracer added: class androidx.test.platform.tracing.AndroidXTracer
+12-14 16:03:09.428  6035  6050 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@34d1e77]
+12-14 16:03:09.477  6035  6050 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-14 16:03:09.485  1597  5948 I AiAiEcho: AppIndexer Package:[in.balmitra.ai] UserProfile:[0] Enabled:[true].
+12-14 16:03:09.486  1597  5948 I AiAiEcho: AppFetcherImplV2 updateApps package:[in.balmitra.ai], userId:[0], reason:[package is updated.].
+12-14 16:03:09.506  1111  1283 I SatelliteAppTracker: onPackageModified : in.balmitra.ai
+12-14 16:03:09.508  1111  1111 D CarrierSvcBindHelper: onPackageModified: in.balmitra.ai
+12-14 16:03:09.519   709   809 I RoleService: Granting default roles...
+12-14 16:03:09.523  1111  1283 D SatelliteAppTracker: packageName: in.balmitra.ai, value: null
+12-14 16:03:09.542   973   973 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-14 16:03:09.550  1111  1111 D CarrierSvcBindHelper: No carrier app for: 0
+12-14 16:03:09.550  1392  5827 I PermissionControllerServiceImpl: Updating user sensitive for uid 10242
+12-14 16:03:09.556   709  1527 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@3c9c08c2 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-14 16:03:09.559  1115  1192 D AlphabeticIndexCompat: computeSectionName: cs: BalMitra AI sectionName: B
+12-14 16:03:09.562  1115  1115 D AllAppsStore: setApps: apps.length=25
+12-14 16:03:09.562  1115  1115 D AllAppsStore: notifyUpdate: notifying listeners
+12-14 16:03:09.563  1115  1115 D AllAppsStore: setApps: apps.length=25
+12-14 16:03:09.563  1115  1115 D AllAppsStore: notifyUpdate: notifying listeners
+12-14 16:03:09.563  1115  1115 D ActivityAllAppsContainerView: onAppsUpdated; number of apps: 25
+12-14 16:03:09.563  1115  1115 D ActivityAllAppsContainerView: rebindAdapters: force: false
+12-14 16:03:09.565  1115  1115 D ActivityAllAppsContainerView: rebindAdapters: Not needed.
+12-14 16:03:09.565  1115  1115 D StatsLog: LAUNCHER_ALLAPPS_COUNT
+12-14 16:03:09.565  1115  1115 D AlphabeticalAppsList: Clearing FastScrollerSections.
+12-14 16:03:09.566  1115  1115 D AlphabeticalAppsList: Adding apps with sections. HasPrivateApps: false
+12-14 16:03:09.566  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: B with appInfoTitle: BalMitra AI
+12-14 16:03:09.567  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: C with appInfoTitle: Calendar
+12-14 16:03:09.567  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: D with appInfoTitle: Drive
+12-14 16:03:09.567  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: F with appInfoTitle: Files
+12-14 16:03:09.568  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: G with appInfoTitle: Gemini
+12-14 16:03:09.568  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: KendraSathi
+12-14 16:03:09.568  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: M with appInfoTitle: Maps
+12-14 16:03:09.568  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: P with appInfoTitle: PayScope
+12-14 16:03:09.568  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: S with appInfoTitle: Safety
+12-14 16:03:09.570  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: T with appInfoTitle: TMoble
+12-14 16:03:09.571  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: V with appInfoTitle: Voice Access
+12-14 16:03:09.573  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: Y with appInfoTitle: YouTube
+12-14 16:03:09.573  1115  1115 D AlphabeticalAppsList: Adding FastScrollSection duplicate to scroll to the bottom.
+12-14 16:03:09.574  1115  1115 D AlphabeticalAppsList: Clearing FastScrollerSections.
+12-14 16:03:09.574  1115  1115 D AlphabeticalAppsList: Adding apps with sections. HasPrivateApps: false
+12-14 16:03:09.574  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: B with appInfoTitle: BalMitra AI
+12-14 16:03:09.574  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: C with appInfoTitle: Calendar
+12-14 16:03:09.574  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: D with appInfoTitle: Drive
+12-14 16:03:09.574  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: F with appInfoTitle: Files
+12-14 16:03:09.574  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: G with appInfoTitle: Gemini
+12-14 16:03:09.574  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: KendraSathi
+12-14 16:03:09.574  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: M with appInfoTitle: Maps
+12-14 16:03:09.574  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: P with appInfoTitle: PayScope
+12-14 16:03:09.575  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: S with appInfoTitle: Safety
+12-14 16:03:09.575  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: T with appInfoTitle: TMoble
+12-14 16:03:09.575  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: V with appInfoTitle: Voice Access
+12-14 16:03:09.575  1115  1115 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: Y with appInfoTitle: YouTube
+12-14 16:03:09.575  1115  1115 D AlphabeticalAppsList: Adding FastScrollSection duplicate to scroll to the bottom.
+12-14 16:03:09.578  1115  1115 D RecentsView: onTaskDisplayChanged: 120, new displayId = 0
+12-14 16:03:09.584   560   598 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x70682be246c0) with descriptor: '(not cached)'
+12-14 16:03:09.588   709  1806 W ApplicationInfo: Large ApplicationInfo parcel: size=19840 package=com.google.android.googlequicksearchbox splits=2 sharedLibs=3 resDirs=1 overlayPaths=1
+12-14 16:03:09.612  1115  1115 D b/387844520: getOutlineOffsetX: measured width = 173, mNormalizedIconSize = 159, last updated width = 173
+12-14 16:03:09.617   709  3083 W SignedPackage: Package doesn't have required signing certificate: com.google.android.retaildemo
+12-14 16:03:09.620   709  3083 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION, user: 0
+12-14 16:03:09.635  1115  1115 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused|state_user_active] -[]
+12-14 16:03:09.635   973  1045 W DisconnectHandler: No disconnect change found in the transition, not handling request.
+12-14 16:03:09.637  1247  5878 I NearbySharing: Network state changed: NetworkState(isRestricted=false, isOnline=true, isCongested=false, isMetered=false, isWifiConnected=true)
+12-14 16:03:09.640   709  3083 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mFlags='0', mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMetaData=[], mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0} Requirement{mFeatureFlag=null, mMinTargetSdkVersion=1}
+12-14 16:03:09.641   709  3083 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING, user: 0
+12-14 16:03:09.641   709  3083 W SignedPackage: Package doesn't have required signing certificate: com.google.android.apps.work.clouddpc
+12-14 16:03:09.643  1392  5827 I PermissionControllerServiceImpl: Updating user sensitive for uid 10242
+12-14 16:03:09.655  1115  1115 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused] -[state_user_active]
+12-14 16:03:09.655  1115  1115 D BaseActivity: Launcher flags updated: [state_started|state_window_focused] -[state_resumed|state_deferred_resumed]
+12-14 16:03:09.655  1115  1115 W SplitSelectStateCtor: Missing session instanceIds
+12-14 16:03:09.655  1115  1115 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-14 16:03:09.661   709  1806 W InputChannel-JNI: Channel already disposed.
+12-14 16:03:09.696  1115  1115 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 16:03:09.705   973  1078 I Surface : Creating surface for consumer unnamed-973-17 with slotExpansion=1 for 64 slots
+12-14 16:03:09.706   973  1078 I Surface : Creating surface for consumer VRI[ai]#17(BLAST Consumer)17 with slotExpansion=1 for 64 slots
+12-14 16:03:09.709  1111  1345 D ImsResolver: maybeAddedImsService, packageName: in.balmitra.ai
+12-14 16:03:09.709  1111  1345 V ImsResolver: searchForImsServices: package=in.balmitra.ai, users=[UserHandle{0}]
+12-14 16:03:09.710  1111  1345 V ImsResolver: searchForImsServices: package=in.balmitra.ai, users=[UserHandle{0}]
+12-14 16:03:09.735   709  3083 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_DEPENDENCY_INSTALLER due to missing RequiredComponent{mFlags='0', mIntentFilterData=IntentFilterData{mAction='android.content.pm.action.INSTALL_DEPENDENCY', mCategories='[]', mDataScheme='null', mDataType='null'}, mMetaData=[], mPermission='android.permission.BIND_DEPENDENCY_INSTALLER', mQueryFlags=0} Requirement{mFeatureFlag=null, mMinTargetSdkVersion=1}
+12-14 16:03:09.736   709  3083 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_DEPENDENCY_INSTALLER, user: 0
+12-14 16:03:09.742   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:09.744   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:09.744   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:09.748   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:09.759  1111  1111 D SatelliteController: packageStateChanged: package:in.balmitra.ai defaultSmsPackageName: com.google.android.apps.messaging satelliteGatewayServicePackageName:
+12-14 16:03:09.762   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:09.763   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:09.772  1115  1115 D BaseActivity: Launcher flags updated: [state_started] -[state_window_focused]
+12-14 16:03:09.780   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:09.780   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:09.842  6035  6035 D DesktopExperienceFlags: Toggle override initialized to: false
+12-14 16:03:09.845  1111  1356 D SatelliteAccessController: Current default SMS app:ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.shared.receiver.SmsDeliverReceiver}
+12-14 16:03:09.858  1111  1356 D SatelliteController: getSelectedSatelliteSubId: subId=-1
+12-14 16:03:09.863  1115  1190 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=106 windowingMode=0 user=0 lastActiveTime=37946] null, [id=120 windowingMode=1 user=0 lastActiveTime=1000618] null]
+12-14 16:03:09.866  1115  1115 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 16:03:09.867  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@1f67cb9 in: PRE_ON_CREATE
+12-14 16:03:09.869  6035  6035 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-14 16:03:09.877   709  3083 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET, user: 0
+12-14 16:03:09.888  1111  1356 D SatelliteAccessController: supportedMsgApps:com.google.android.apps.messaging
+12-14 16:03:09.892  1115  1115 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 16:03:09.900  6035  6063 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-14 16:03:09.906   709  3083 W system_server: Unknown chunk type '200'.
+12-14 16:03:09.907   709  3083 W system_server: Unknown chunk type '200'.
+12-14 16:03:09.907  6035  6063 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-14 16:03:09.909  6035  6063 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-14 16:03:09.918   709  3083 W SignedPackage: Cannot get ApplicationInfo for package: com.google.android.devicelockcontroller
+12-14 16:03:09.920  6035  6063 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-14 16:03:09.927  6035  6035 D CompatChangeReporter: Compat change id reported: 377864165; UID 10242; state: ENABLED
+12-14 16:03:09.947   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:09.947   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:10.025  1247  5959 I FraudProtectUtils: Not in testing population, skipping local test bank apps. [CONTEXT service_id=469 ]
+12-14 16:03:10.026  1247  5959 I FraudProtectUtils: (REDACTED) Latest bank app list size: %d, %s isBankApp: false
+12-14 16:03:10.026  1247  5959 W ComponentChangedIO: No package name in intent data or package is not a bank app [CONTEXT service_id=469 ]
+12-14 16:03:10.062  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@1f67cb9 in: CREATED
+12-14 16:03:10.062  6035  6035 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=in.balmitra.ai.MainActivity@1f67cb9
+12-14 16:03:10.066  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@1f67cb9 in: STARTED
+12-14 16:03:10.066  6035  6035 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=in.balmitra.ai.MainActivity@1f67cb9
+12-14 16:03:10.079   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:10.080   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:10.209  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@1f67cb9 in: RESUMED
+12-14 16:03:10.210  6035  6035 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=in.balmitra.ai.MainActivity@1f67cb9
+12-14 16:03:10.224   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:10.224   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:10.233  1115  1115 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-14 16:03:10.239   973  1238 D WallpaperService: onVisibilityChanged(false): com.android.systemui.wallpapers.ImageWallpaper$CanvasEngine@3571449
+12-14 16:03:10.254  1115  1115 D SmartspaceInteractor: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-14 16:03:10.259  6035  6035 W HWUI    : Unknown dataspace 0
+12-14 16:03:10.285   709  5798 W InputChannel-JNI: Channel already disposed.
+12-14 16:03:10.330   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:10.330  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@e43226a
+12-14 16:03:10.398  6035  6069 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-14 16:03:10.428   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:10.544   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:10.624  1247  1247 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-14 16:03:11.257  6035  6040 I in.balmitra.ai: Compiler allocated 5250KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-14 16:03:11.468  6035  6035 D VRI[MainActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84]
+12-14 16:03:11.477   560   816 W libbinder.ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10242 pid=6035
+12-14 16:03:11.478   560   816 D libbinder.PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10242 => denied (756 us)
+12-14 16:03:11.478   560   816 W libbinder.ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10242 pid=6035
+12-14 16:03:11.478   560   816 D libbinder.PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10242 => denied (805 us)
+12-14 16:03:11.480   560   816 W libbinder.ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10242 pid=6035
+12-14 16:03:11.480   560   816 D libbinder.PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10242 => denied (1925 us)
+12-14 16:03:11.481   560   816 W libbinder.ServiceManagerCppClient: Permission failure: android.permission.READ_FRAME_BUFFER from uid=10242 pid=6035
+12-14 16:03:11.482   560   816 D libbinder.PermissionCache: checking android.permission.READ_FRAME_BUFFER for uid=10242 => denied (1162 us)
+12-14 16:03:11.495   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:11.504  6035  6035 I Surface : Creating surface for consumer unnamed-6035-0 with slotExpansion=1 for 64 slots
+12-14 16:03:11.508  6035  6035 I Surface : Creating surface for consumer VRI[MainActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+12-14 16:03:11.613   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:11.796   709  5798 W libbinder.ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10242 pid=0
+12-14 16:03:11.796   709  5798 D libbinder.PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10242 => denied (244 us)
+12-14 16:03:11.796   709  5798 W libbinder.ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10242 pid=0
+12-14 16:03:11.796   709  5798 D libbinder.PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10242 => denied (108 us)
+12-14 16:03:11.797   709  5798 W libbinder.ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10242 pid=0
+12-14 16:03:11.797   709  5798 D libbinder.PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10242 => denied (97 us)
+12-14 16:03:11.797   709  5798 W libbinder.ServiceManagerCppClient: Permission failure: android.permission.READ_FRAME_BUFFER from uid=10242 pid=0
+12-14 16:03:11.797   709  5798 D libbinder.PermissionCache: checking android.permission.READ_FRAME_BUFFER for uid=10242 => denied (93 us)
+12-14 16:03:11.802   709   729 I ActivityTaskManager: Displayed in.balmitra.ai/.MainActivity for user 0: +2s270ms
+12-14 16:03:11.819   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:11.819  6035  6046 I HWUI    : Davey! duration=1509ms; Flags=1, FrameTimelineVsyncId=73577, IntendedVsync=1001232104374, Vsync=1001265437706, InputEventId=0, HandleInputStart=1001270241400, AnimationStart=1001270443100, PerformTraversalsStart=1001270584000, DrawStart=1002498899000, FrameDeadline=1001248771040, FrameStartTime=1001270179400, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=1001265437706, SyncQueued=1002511138100, SyncStart=1002511478500, IssueDrawCommandsStart=1002511589200, SwapBuffers=1002534031900, FrameCompleted=1002741809300, DequeueBufferDuration=62100, QueueBufferDuration=518700, GpuCompleted=1002741513300, SwapBuffersCompleted=1002741809300, DisplayPresentTime=0, CommandSubmissionCompleted=1002534031900,
+12-14 16:03:11.834  6035  6035 I Choreographer: Skipped 87 frames!  The application may be doing too much work on its main thread.
+12-14 16:03:11.887  1444  1444 I SubtypeOperator: SubtypeOperator$1.onUnbindInput():64
+12-14 16:03:11.888  1115  1115 D BaseActivity: Launcher flags updated: [] -[state_started]
+12-14 16:03:11.888  1115  1115 D BaseDepthController: setSurface:
+12-14 16:03:11.888  1115  1115 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-14 16:03:11.888  1115  1115 D BaseDepthController: 	mBaseSurface: null
+12-14 16:03:11.907  1444  1444 I SubtypeOperator: SubtypeOperator$1.onBindInput():53
+12-14 16:03:11.910  1444  1444 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2477
+12-14 16:03:11.910   709  1527 W InputChannel-JNI: Channel already disposed.
+12-14 16:03:11.912  1115  1115 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-14 16:03:11.917  1115  1115 D LauncherStateManager: StateManager.goToState: fromState: Normal, toState: Normal, partial trace:
+12-14 16:03:11.917  1115  1115 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:26)
+12-14 16:03:11.917  1115  1115 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:35)
+12-14 16:03:11.917  1115  1115 D LauncherStateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:31)
+12-14 16:03:11.917  1115  1115 D LauncherStateManager: StateManager.onRepeatStateSetAborted: state: Normal
+12-14 16:03:11.917  1115  1115 D KeyboardStateManager: hideKeyboard
+12-14 16:03:11.917  1115  1115 D KeyboardStateManager: isImeShown: false
+12-14 16:03:11.918  1115  1115 D StatsLog: LAUNCHER_ONSTOP
+12-14 16:03:11.926  1444  5687 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 0, locked = false
+12-14 16:03:11.930  1444  1444 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1614 onStartInput(EditorInfo{EditorInfo{packageName=in.balmitra.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[], initialToolType=0}}, false)
+12-14 16:03:11.930  1444  1444 I LatinInputMethodServiceBase: LatinInputMethodServiceBase.updateInputViewCoverNavigation():364 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-14 16:03:11.952  1115  1115 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-14 16:03:11.960  1444  5635 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 1, locked = false
+12-14 16:03:12.043   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:12.043   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:12.075  1247  1256 I FontLog : (REDACTED) Received query %s, URI %s
+12-14 16:03:12.075  1247  1256 I FontLog : (REDACTED) Query [%s] resolved to %s
+12-14 16:03:12.098  1247  1256 I FontLog : (REDACTED) Fetch %s end status %s
+12-14 16:03:12.120  1115  1139 W System  : A resource failed to call release.
+12-14 16:03:12.120  1115  1139 W System  : A resource failed to call release.
+12-14 16:03:12.120  1115  1139 W System  : A resource failed to call release.
+12-14 16:03:12.132   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:12.132   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:12.173   709   868 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-14 16:03:12.190  1247  1256 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-14 16:03:12.202  6035  6073 I HWUI    : Using FreeType backend (prop=Auto)
+12-14 16:03:12.208  1247  1256 I FontLog : (REDACTED) Pulling font file for id = %d, cache size = %d
+12-14 16:03:12.218   973  1078 W FrameTracker: Missed App frame:jankTypeLegacy: UNKNOWN: 3, jankTypeExperimental: UNKNOWN: 3, vsyncId: 73791, totalDuration: 96064754, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:03:12.218   973  1078 W FrameTracker: Missed SF frame:jankTypeLegacy: UNKNOWN: 3, jankTypeExperimental: UNKNOWN: 3, vsyncId: 73791, totalDuration: 96064754, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:03:12.218   973  1078 W FrameTracker: Missed App frame:jankTypeLegacy: UNKNOWN: 3, jankTypeExperimental: UNKNOWN: 3, vsyncId: 73813, totalDuration: 152734388, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:03:12.218   973  1078 W FrameTracker: Missed SF frame:jankTypeLegacy: UNKNOWN: 3, jankTypeExperimental: UNKNOWN: 3, vsyncId: 73813, totalDuration: 152734388, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:03:12.218   973  1078 W FrameTracker: Missed App frame:jankTypeLegacy: UNKNOWN: 3, jankTypeExperimental: JANK_APPLICATION, vsyncId: 73821, totalDuration: 171659522, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:03:12.218   973  1078 W FrameTracker: Missed SF frame:jankTypeLegacy: UNKNOWN: 3, jankTypeExperimental: JANK_APPLICATION, vsyncId: 73821, totalDuration: 171659522, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:03:12.218   973  1078 W FrameTracker: Missed App frame:jankTypeLegacy: UNKNOWN: 3, jankTypeExperimental: JANK_APPLICATION, vsyncId: 73843, totalDuration: 132429792, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:03:12.218   973  1078 W FrameTracker: Missed SF frame:jankTypeLegacy: UNKNOWN: 3, jankTypeExperimental: JANK_APPLICATION, vsyncId: 73843, totalDuration: 132429792, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:03:12.218   973  1078 W FrameTracker: Missed SF frame:jankTypeLegacy: JANK_COMPOSER, jankTypeExperimental: UNKNOWN: 3, vsyncId: 73873, totalDuration: 83207728, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:03:12.218   973  1078 W FrameTracker: Missed App frame:jankTypeLegacy: UNKNOWN: 3, jankTypeExperimental: JANK_APPLICATION, vsyncId: 73881, totalDuration: 85501130, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:03:12.218   973  1078 W FrameTracker: Missed SF frame:jankTypeLegacy: UNKNOWN: 3, jankTypeExperimental: JANK_APPLICATION, vsyncId: 73881, totalDuration: 85501130, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:03:12.218   973  1078 W FrameTracker: Missed SF frame:jankTypeLegacy: JANK_COMPOSER, jankTypeExperimental: JANK_COMPOSER, vsyncId: 73897, totalDuration: 41341766, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:03:12.288   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:12.289   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:12.458   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:12.494   973   981 W System  : A resource failed to call release.
+12-14 16:03:12.494   973   981 W System  : A resource failed to call release.
+12-14 16:03:12.494   973   981 W System  : A resource failed to call release.
+12-14 16:03:12.507  6035  6035 I ActivityThread: Schedule relaunch activity: in.balmitra.ai.MainActivity
+12-14 16:03:12.512  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@1f67cb9 in: PAUSED
+12-14 16:03:12.512  6035  6035 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=in.balmitra.ai.MainActivity@1f67cb9
+12-14 16:03:12.518  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@1f67cb9 in: STOPPED
+12-14 16:03:12.522  6035  6035 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=in.balmitra.ai.MainActivity@1f67cb9
+12-14 16:03:12.538  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-14 16:03:12.542  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@1f67cb9 in: DESTROYED
+12-14 16:03:12.542  6035  6035 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-14 16:03:12.562  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@aa738a8 in: PRE_ON_CREATE
+12-14 16:03:12.562  6035  6035 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was DESTROYED
+12-14 16:03:12.565  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@6667fc1
+12-14 16:03:12.567   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:12.832  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@aa738a8 in: CREATED
+12-14 16:03:12.833  6035  6035 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=in.balmitra.ai.MainActivity@aa738a8
+12-14 16:03:12.838  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@aa738a8 in: STARTED
+12-14 16:03:12.838  6035  6035 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=in.balmitra.ai.MainActivity@aa738a8
+12-14 16:03:12.844  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@aa738a8 in: RESUMED
+12-14 16:03:12.844  6035  6035 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=in.balmitra.ai.MainActivity@aa738a8
+12-14 16:03:13.714   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:14.237  6035  6035 I Choreographer: Skipped 70 frames!  The application may be doing too much work on its main thread.
+12-14 16:03:14.264  6035  6047 I HWUI    : Davey! duration=1683ms; Flags=0, FrameTimelineVsyncId=74081, IntendedVsync=1003498770950, Vsync=1003815437604, InputEventId=0, HandleInputStart=1003824309400, AnimationStart=1003824373600, PerformTraversalsStart=1003826337400, DrawStart=1004675806400, FrameDeadline=1003515437616, FrameStartTime=1003821517700, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=1003815437604, SyncQueued=1004711401200, SyncStart=1004711755100, IssueDrawCommandsStart=1004712066800, SwapBuffers=1005084786200, FrameCompleted=1005182381500, DequeueBufferDuration=161500, QueueBufferDuration=701200, GpuCompleted=1005181987500, SwapBuffersCompleted=1005182381500, DisplayPresentTime=0, CommandSubmissionCompleted=1005084786200,
+12-14 16:03:14.264   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:14.580  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@e5a7f2a
+12-14 16:03:14.585   709   874 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:03:14.586   709   874 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:03:14.587   709   874 D InetDiagMessage: Destroyed live tcp sockets for uids={10116} in 2ms
+12-14 16:03:14.747   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:14.891   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:14.990   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:15.008  6035  6076 D ProfileInstaller: Installing profile for in.balmitra.ai
+12-14 16:03:15.103   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:15.186   709   868 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-14 16:03:15.346   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:15.464   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:15.577   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:15.683   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:15.790   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:15.947   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:16.109   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:16.223   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:16.327  1111  1283 D SatelliteController: isInCarrierRoamingNbIotNtn: satellite is disabled
+12-14 16:03:16.327  1111  1283 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+12-14 16:03:16.327  1111  1283 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-14 16:03:16.327  1111  1283 V SatelliteController: satelliteConfigParser is not ready
+12-14 16:03:16.327  1111  1283 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-14 16:03:16.327   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:16.333   709  1780 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:16.341  1111  1283 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+12-14 16:03:16.341  1111  1283 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+12-14 16:03:16.341  1111  1283 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-14 16:03:16.341  1111  1283 V SatelliteController: satelliteConfigParser is not ready
+12-14 16:03:16.341  1111  1283 D SatelliteController: getCarrierRoamingNtnConnectTypeViaConfigUpdater: return null (satelliteConfig is null)
+12-14 16:03:16.344  1111  1283 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+12-14 16:03:16.345  1111  1283 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-14 16:03:16.345  1111  1283 V SatelliteController: satelliteConfigParser is not ready
+12-14 16:03:16.345  1111  1283 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-14 16:03:16.346  1111  1283 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+12-14 16:03:16.347  1111  1283 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-14 16:03:16.348  1111  1283 V SatelliteController: satelliteConfigParser is not ready
+12-14 16:03:16.348  1111  1283 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-14 16:03:16.356  1111  1283 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+12-14 16:03:16.356  1111  1283 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+12-14 16:03:16.356  1111  1283 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-14 16:03:16.357  1111  1283 V SatelliteController: satelliteConfigParser is not ready
+12-14 16:03:16.357  1111  1283 D SatelliteController: getCarrierRoamingNtnConnectTypeViaConfigUpdater: return null (satelliteConfig is null)
+12-14 16:03:16.359  1111  1283 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+12-14 16:03:16.359  1111  1283 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-14 16:03:16.359  1111  1283 V SatelliteController: satelliteConfigParser is not ready
+12-14 16:03:16.360  1111  1283 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-14 16:03:16.432   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:16.535   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:16.549  6035  6041 W in.balmitra.ai: Cleared Reference was only reachable from finalizer (only reported once)
+12-14 16:03:16.597  6035  6041 I in.balmitra.ai: Background concurrent mark compact GC freed 8367KB AllocSpace bytes, 3(112KB) LOS objects, 49% free, 6403KB/12MB, paused 1.250ms,6.556ms total 87.801ms
+12-14 16:03:16.650   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:16.697   709   874 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:03:16.709   709   874 D InetDiagMessage: Destroyed 4 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:03:16.710   709   874 D InetDiagMessage: Destroyed live tcp sockets for uids={10157} in 13ms
+12-14 16:03:16.745   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:16.867   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:17.001   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:17.076  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@6667fc1
+12-14 16:03:17.136   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:17.250   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:17.269   709   874 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:03:17.276   709   874 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:03:17.276   709   874 D InetDiagMessage: Destroyed live tcp sockets for uids={10163} in 8ms
+12-14 16:03:17.277   709   874 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:03:17.278   709   874 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:03:17.278   709   874 D InetDiagMessage: Destroyed live tcp sockets for uids={20163} in 2ms
+12-14 16:03:17.359   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:17.480   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:17.553  6035  6035 I Choreographer: Skipped 30 frames!  The application may be doing too much work on its main thread.
+12-14 16:03:17.598   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:17.734   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:17.849   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:17.963   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:18.068   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:18.198   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:18.208   709   868 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-14 16:03:18.219  1247  1256 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+12-14 16:03:18.220  1247  1256 W libbinder.Binder: Large reply transaction of 1056768 bytes, interface descriptor , function: UNKNOWN_FUNCTION_NAME, code: 1, flags: 17
+12-14 16:03:18.227   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:18.228   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:18.228   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:18.233   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:18.235   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:18.237   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:18.237   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:18.247   709   874 D ConnectivityService: NetReassign [no changes] [c 0] [a 5] [i 1]
+12-14 16:03:18.252  1247  1247 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-14 16:03:18.255  1247  5878 I NearbyMediums: Wifi changed new SSID: "AndroidWifi"
+12-14 16:03:18.258  1247  5878 I NearbyMediums: WifiLanConnectivityInfo is not changed, skip notify.
+12-14 16:03:18.317   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:18.413   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:18.518   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:18.623   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:18.729   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:18.735  1247  5878 I NearbySharing: Network state changed: NetworkState(isRestricted=false, isOnline=true, isCongested=false, isMetered=false, isWifiConnected=true)
+12-14 16:03:18.913   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:18.913  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@e5a7f2a
+12-14 16:03:19.032  6035  6035 D QuirkSettingsLoader: QuirkSettings$MetadataHolderService is not found.
+12-14 16:03:19.034  6035  6035 D CameraX : QuirkSettings from app metadata: null
+12-14 16:03:19.037   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:19.041  6035  6035 D CameraX : QuirkSettings by default: QuirkSettings{enabledWhenDeviceHasQuirk=true, forceEnabledQuirks=[], forceDisabledQuirks=[]}
+12-14 16:03:19.108  6035  6078 D DeviceQuirks: camera2 DeviceQuirks = CaptureSessionShouldUseMrirQuirk
+12-14 16:03:19.109  6035  6078 I CameraManagerGlobal: Connecting to camera service
+12-14 16:03:19.143   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:19.210  6035  6078 D CameraRepository: Added camera: 1
+12-14 16:03:19.245   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:19.278  6035  6078 D CameraQuirks: camera2 CameraQuirks =
+12-14 16:03:19.365   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:19.391  6035  6078 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_FULL
+12-14 16:03:19.416  6035  6078 D CameraRepository: Added camera: 10
+12-14 16:03:19.417  6035  6078 D CameraQuirks: camera2 CameraQuirks =
+12-14 16:03:19.418  6035  6078 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_LIMITED
+12-14 16:03:19.424  6035  6078 D CameraValidator: Verifying camera lens facing on emu64xa, lensFacingInteger: null
+12-14 16:03:19.498   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:19.608   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:19.711   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:19.820   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:19.928   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:20.080   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:20.186   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:20.294   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:20.410   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:20.527   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:20.627  6035  6050 I UiAutomation: Initialized for user 0 on display 0
+12-14 16:03:20.633   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:20.637  1597  1611 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-14 16:03:20.643  1597  1840 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 16:03:20.644  1597  1840 I AiAiEcho: EchoTargets:
+12-14 16:03:20.644  1597  1840 I AiAiEcho: Filtered by AiAi flag check:
+12-14 16:03:20.644  1597  1840 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 16:03:20.647  1597  1840 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 16:03:20.648  1597  1840 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 16:03:20.649  1597  1840 I AiAiEcho: EchoTargets:
+12-14 16:03:20.649  1597  1840 I AiAiEcho: Filtered by AiAi flag check:
+12-14 16:03:20.649  1597  1840 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 16:03:20.650  1597  1840 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 16:03:20.651   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:20.652   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:20.652   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:20.653   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:20.653   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:20.653   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:20.655  1597  1840 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 16:03:20.655  1597  1840 I AiAiEcho: EchoTargets:
+12-14 16:03:20.655  1597  1840 I AiAiEcho: Filtered by AiAi flag check:
+12-14 16:03:20.655  1597  1840 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 16:03:20.657  1597  1840 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 16:03:20.657  1597  1840 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface ambientcue with targets# 0 (types=[])
+12-14 16:03:20.658  1597  1840 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 16:03:20.662   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:20.664   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:20.666   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:20.667   973  1102 I AmbientCueRepository: Receiving SmartSpace targets # 0
+12-14 16:03:20.667  1597  1840 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 16:03:20.670   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:20.671   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:20.675   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:20.675   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:20.685   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:20.685   709   709 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:20.695   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:20.695   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:20.695   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:20.732   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:20.862   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:20.962   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:21.065   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:21.174   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:21.222   709   868 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-14 16:03:21.318   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:21.423   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:21.545   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:21.656   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:21.675  6035  6035 I TextToSpeech: Sucessfully bound to com.google.android.tts
+12-14 16:03:21.680   552   578 D AudioFlinger: onStateChanged: pid:2434  uid:10170  state:unfrozen - no freeze activity
+12-14 16:03:21.810   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:21.878  2434  2434 I GoogleTtsServicePeer: Creating Google TTS service, version googletts.google-speech-apk_20261109.02_p1.1039299754
+12-14 16:03:21.883  6035  6035 W TextToSpeech: stop failed: not bound to TTS engine
+12-14 16:03:21.883  2434  2434 I VoiceDataManager: checkData: Refreshing list of all available voices...
+12-14 16:03:21.923  6035  6045 I TextToSpeech: Connected to TTS engine
+12-14 16:03:21.945  2434  2677 I VoiceDataDownloader: getAvailableVoicesInfo en-us
+12-14 16:03:21.947  2434  2677 I VoiceGenerator: Cache cleared
+12-14 16:03:21.947  2434  2677 I VoiceDataManager: Calling onVoicesDataChange: updated voices
+12-14 16:03:22.046   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:22.124  2434  2648 I LocalSynthesizer: Attempting to load synthesizer for voice: en-us-x-iog-seanet-embedded
+12-14 16:03:22.131  2434  2648 I ExoPlayerImpl: Init 33261cc [AndroidXMedia3/1.12.0-beta01] [emu64xa, sdk_gphone64_x86_64, Google, 37] [Canary:ON]
+12-14 16:03:22.149  2434  2648 I ExoPlayerImpl: Init 607fc15 [AndroidXMedia3/1.12.0-beta01] [emu64xa, sdk_gphone64_x86_64, Google, 37] [Canary:ON]
+12-14 16:03:22.157  2434  2648 I LocalSynthesizer: Voice en-us-x-iog-seanet-embedded is not supported by any existing synthesizers.
+12-14 16:03:22.160  2434  2648 I ComposerWrapperImpl: Initializing new monolithic pipeline. New voice: en-us-x-iog-seanet-embedded
+12-14 16:03:22.167  2434  2648 I PipelineReaderImpl: Initializing monolithic pipeline from disk: /data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/pipeline.pb
+12-14 16:03:22.197  2434  6082 I GoogleTTSServiceImpl: currentLocale = en-US
+12-14 16:03:22.253  2434  2648 I native  : I0000 00:00:1797244402.242332    2648 android_resource_loader.cc:109] Loading resources for en_us_x_embedded_havoc/15398401804307691974
+12-14 16:03:22.263  2434  2648 I native  : I0000 00:00:1797244402.260814    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/burdock_frame_config.pb" (as: FILE) ...
+12-14 16:03:22.266  2434  2648 I native  : I0000 00:00:1797244402.266261    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/burdock_frame_config.pb" of size 68
+12-14 16:03:22.281  2434  6082 I GoogleTTSServiceImpl: For default lang en-us is name en-US-language (en-us-x-iog-server)
+12-14 16:03:22.282  2434  2648 I native  : I0000 00:00:1797244402.282376    2648 android_resource_loader.cc:100] Built resource acoustic_frame_config
+12-14 16:03:22.283  2434  2648 I native  : I0000 00:00:1797244402.283192    2648 android_resource_loader.cc:116] Loaded resource:acoustic_frame_config
+12-14 16:03:22.283  6035  6085 I TextToSpeech: Setting up the connection to TTS engine...
+12-14 16:03:22.286  2434  2648 I native  : I0000 00:00:1797244402.286056    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/affixes_en_us_android.far" (as: FILE) ...
+12-14 16:03:22.287  2434  2648 I native  : I0000 00:00:1797244402.287099    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/affixes_en_us_android.far" of size 36782
+12-14 16:03:22.323  2434  2590 I gle.android.tts: Waiting for a blocking GC ProfileSaver
+12-14 16:03:22.332  2434  2648 I native  : I0000 00:00:1797244402.332812    2648 android_resource_loader.cc:100] Built resource affix_word_splitter_grm
+12-14 16:03:22.332  2434  2648 I native  : I0000 00:00:1797244402.332934    2648 android_resource_loader.cc:116] Loaded resource:affix_word_splitter_grm
+12-14 16:03:22.336  2434  2648 I native  : I0000 00:00:1797244402.336539    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/affixes_params_en_us.pb" (as: FILE) ...
+12-14 16:03:22.337  2434  2648 I native  : I0000 00:00:1797244402.337154    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/affixes_params_en_us.pb" of size 420
+12-14 16:03:22.341  2434  2648 I native  : I0000 00:00:1797244402.341685    2648 affix_word_splitter_data.cc:33] Ambiguous affix entries for spelling ['s] -- their grammars should disambiguate them.
+12-14 16:03:22.342  2434  2648 I native  : I0000 00:00:1797244402.342203    2648 affix_word_splitter_data.cc:33] Ambiguous affix entries for spelling ['s] -- their grammars should disambiguate them.
+12-14 16:03:22.342  2434  2648 I native  : I0000 00:00:1797244402.342326    2648 affix_word_splitter_data.cc:33] Ambiguous affix entries for spelling ['s] -- their grammars should disambiguate them.
+12-14 16:03:22.342  2434  2648 I native  : I0000 00:00:1797244402.342458    2648 affix_word_splitter_data.cc:33] Ambiguous affix entries for spelling [s] -- their grammars should disambiguate them.
+12-14 16:03:22.342  2434  2648 I native  : I0000 00:00:1797244402.342496    2648 affix_word_splitter_data.cc:33] Ambiguous affix entries for spelling [s] -- their grammars should disambiguate them.
+12-14 16:03:22.342  2434  2648 I native  : I0000 00:00:1797244402.342537    2648 affix_word_splitter_data.cc:33] Ambiguous affix entries for spelling [s] -- their grammars should disambiguate them.
+12-14 16:03:22.342  2434  2648 I native  : I0000 00:00:1797244402.342618    2648 affix_word_splitter_data.cc:33] Ambiguous affix entries for spelling [ed] -- their grammars should disambiguate them.
+12-14 16:03:22.342  2434  2648 I native  : I0000 00:00:1797244402.342662    2648 affix_word_splitter_data.cc:33] Ambiguous affix entries for spelling [ed] -- their grammars should disambiguate them.
+12-14 16:03:22.342  2434  2648 I native  : I0000 00:00:1797244402.342705    2648 affix_word_splitter_data.cc:33] Ambiguous affix entries for spelling [ed] -- their grammars should disambiguate them.
+12-14 16:03:22.342  2434  2648 I native  : I0000 00:00:1797244402.342791    2648 affix_word_splitter_data.cc:89] Loaded affixes in [/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/affixes_params_en_us.pb].
+12-14 16:03:22.346  2434  2648 I native  : I0000 00:00:1797244402.346406    2648 android_resource_loader.cc:100] Built resource affix_word_splitter
+12-14 16:03:22.348  2434  2648 I native  : I0000 00:00:1797244402.348165    2648 android_resource_loader.cc:116] Loaded resource:affix_word_splitter
+12-14 16:03:22.348  2434  2648 I native  : I0000 00:00:1797244402.348325    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/roman_numeral_android.far" (as: FILE) ...
+12-14 16:03:22.349  2434  2648 I native  : I0000 00:00:1797244402.349210    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/roman_numeral_android.far" of size 5112
+12-14 16:03:22.357  2434  2648 I native  : I0000 00:00:1797244402.357762    2648 android_resource_loader.cc:100] Built resource classify_roman_numerals_grm_fst
+12-14 16:03:22.358  2434  2648 I native  : I0000 00:00:1797244402.358152    2648 android_resource_loader.cc:116] Loaded resource:classify_roman_numerals_grm_fst
+12-14 16:03:22.358  2434  2648 I native  : I0000 00:00:1797244402.358555    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/en_us_pronounce.far" (as: FILE) ...
+12-14 16:03:22.360  2434  2648 I native  : I0000 00:00:1797244402.360521    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/en_us_pronounce.far" of size 5040
+12-14 16:03:22.363  2434  2648 I native  : I0000 00:00:1797244402.363020    2648 android_resource_loader.cc:100] Built resource compound_pronounce_grm_fst
+12-14 16:03:22.363  2434  2648 I native  : I0000 00:00:1797244402.363267    2648 android_resource_loader.cc:116] Loaded resource:compound_pronounce_grm_fst
+12-14 16:03:22.365  2434  2648 I native  : I0000 00:00:1797244402.365444    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/disambiguation_rules_en_us.pb" (as: FILE) ...
+12-14 16:03:22.366  2434  2648 I native  : I0000 00:00:1797244402.366519    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/disambiguation_rules_en_us.pb" of size 317746
+12-14 16:03:22.453  2434  6082 I GoogleTTSServiceImpl: currentLocale = en-US
+12-14 16:03:22.462  2434  6082 I GoogleTTSServiceImpl: currentLocale = en-US
+12-14 16:03:22.467  2434  2648 I native  : I0000 00:00:1797244402.467031    2648 android_resource_loader.cc:100] Built resource disambiguation_rules
+12-14 16:03:22.469  2434  6082 I GoogleTTSServiceImpl: currentLocale = en-US
+12-14 16:03:22.470  2434  2648 I native  : I0000 00:00:1797244402.470037    2648 android_resource_loader.cc:116] Loaded resource:disambiguation_rules
+12-14 16:03:22.474  2434  2648 I native  : I0000 00:00:1797244402.473921    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/en_us_x_embedded_havoc_backend_engine_config.pb" (as: FILE) ...
+12-14 16:03:22.475  2434  2648 I native  : I0000 00:00:1797244402.475888    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/en_us_x_embedded_havoc_backend_engine_config.pb" of size 54
+12-14 16:03:22.478  2434  2648 I native  : I0000 00:00:1797244402.478037    2648 android_resource_loader.cc:100] Built resource engine_config
+12-14 16:03:22.478  2434  2648 I native  : I0000 00:00:1797244402.478565    2648 android_resource_loader.cc:116] Loaded resource:engine_config
+12-14 16:03:22.481  2434  6082 I GoogleTTSServiceImpl: For default lang en- is name en-US-language (en-us-x-iog-server)
+12-14 16:03:22.483  2434  2648 I native  : I0000 00:00:1797244402.483737    2648 android_resource_loader.cc:100] Built resource guided_synthesis
+12-14 16:03:22.484  2434  2648 I native  : I0000 00:00:1797244402.484050    2648 android_resource_loader.cc:116] Loaded resource:guided_synthesis
+12-14 16:03:22.484  2434  2648 I native  : I0000 00:00:1797244402.484145    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/mapping_grammar_en.far" (as: FILE) ...
+12-14 16:03:22.485  2434  2648 I native  : I0000 00:00:1797244402.484380    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/mapping_grammar_en.far" of size 863
+12-14 16:03:22.488  2434  2648 I native  : I0000 00:00:1797244402.488905    2648 android_resource_loader.cc:100] Built resource homograph_mapping_grammar
+12-14 16:03:22.490  2434  2648 I native  : I0000 00:00:1797244402.490635    2648 android_resource_loader.cc:116] Loaded resource:homograph_mapping_grammar
+12-14 16:03:22.491  2434  2648 I native  : I0000 00:00:1797244402.491314    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/lettuce_model.fb" (as: MEMORY) ...
+12-14 16:03:22.498  2434  2648 I native  : I0000 00:00:1797244402.493533    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/lettuce_model.fb" of size 2015696
+12-14 16:03:22.512  2434  5171 I GoogleTTSServiceImpl: currentLocale = en-US
+12-14 16:03:22.526  2434  2648 I native  : I0000 00:00:1797244402.526658    2648 android_resource_loader.cc:100] Built resource lettuce_model_resource
+12-14 16:03:22.526  2434  2648 I native  : I0000 00:00:1797244402.526885    2648 android_resource_loader.cc:116] Loaded resource:lettuce_model_resource
+12-14 16:03:22.527  2434  2648 I native  : I0000 00:00:1797244402.527046    2648 android_resource_loader.cc:100] Built resource lettuce_model_scorer
+12-14 16:03:22.527  2434  2648 I native  : I0000 00:00:1797244402.527135    2648 android_resource_loader.cc:116] Loaded resource:lettuce_model_scorer
+12-14 16:03:22.527  2434  2648 I native  : I0000 00:00:1797244402.527194    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/lettuce_classify_embedded_us_generated_android.far" (as: FILE) ...
+12-14 16:03:22.527  2434  2648 I native  : I0000 00:00:1797244402.527341    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/lettuce_classify_embedded_us_generated_android.far" of size 4621001
+12-14 16:03:22.535  2434  2590 I gle.android.tts: WaitForGcToComplete blocked ProfileSaver on Background for 212.287ms
+12-14 16:03:22.600  2434  6082 I GoogleTTSServiceImpl: currentLocale = en-AU
+12-14 16:03:22.622  2434  2648 I native  : I0000 00:00:1797244402.622128    2648 android_resource_loader.cc:100] Built resource lettuce_node_generator_grm
+12-14 16:03:22.622  2434  2648 I native  : I0000 00:00:1797244402.622264    2648 android_resource_loader.cc:116] Loaded resource:lettuce_node_generator_grm
+12-14 16:03:22.622  2434  2648 I native  : I0000 00:00:1797244402.622299    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/lucid_collection_android.far" (as: FILE) ...
+12-14 16:03:22.622  2434  2648 I native  : I0000 00:00:1797244402.622645    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/lucid_collection_android.far" of size 307960
+12-14 16:03:22.630  2434  2648 I native  : I0000 00:00:1797244402.630177    2648 android_resource_loader.cc:100] Built resource lucid_parser_grm_fst
+12-14 16:03:22.630  2434  2648 I native  : I0000 00:00:1797244402.630376    2648 android_resource_loader.cc:116] Loaded resource:lucid_parser_grm_fst
+12-14 16:03:22.631  2434  2648 I native  : I0000 00:00:1797244402.631072    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/markup_triggers.pb" (as: FILE) ...
+12-14 16:03:22.632  2434  2648 I native  : I0000 00:00:1797244402.631333    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/markup_triggers.pb" of size 930
+12-14 16:03:22.634  2434  2648 I native  : I0000 00:00:1797244402.633941    2648 android_resource_loader.cc:100] Built resource markup_triggers
+12-14 16:03:22.634  2434  2648 I native  : I0000 00:00:1797244402.634159    2648 android_resource_loader.cc:116] Loaded resource:markup_triggers
+12-14 16:03:22.634  2434  2648 I native  : I0000 00:00:1797244402.634917    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/morphosyntactic_mapping.pb" (as: FILE) ...
+12-14 16:03:22.635  2434  2648 I native  : I0000 00:00:1797244402.635304    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/morphosyntactic_mapping.pb" of size 6
+12-14 16:03:22.639  2434  2648 I native  : I0000 00:00:1797244402.638911    2648 android_resource_loader.cc:100] Built resource morph_analyzer_attribute_map
+12-14 16:03:22.639  2434  2648 I native  : I0000 00:00:1797244402.639260    2648 android_resource_loader.cc:116] Loaded resource:morph_analyzer_attribute_map
+12-14 16:03:22.641  2434  2648 I native  : I0000 00:00:1797244402.641923    2648 android_resource_loader.cc:100] Built resource multilingual_capabilities
+12-14 16:03:22.642  2434  2648 I native  : I0000 00:00:1797244402.642135    2648 android_resource_loader.cc:116] Loaded resource:multilingual_capabilities
+12-14 16:03:22.644  2434  2648 I native  : I0000 00:00:1797244402.644136    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/en_us_phonology.pb" (as: FILE) ...
+12-14 16:03:22.644  2434  2648 I native  : I0000 00:00:1797244402.644589    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/en_us_phonology.pb" of size 2214
+12-14 16:03:22.649  2434  2648 W native  : W0000 00:00:1797244402.649481    2648 phonology.cc:80] Phonemes @, @` have non-distinctive features. See b/111971558.
+12-14 16:03:22.649  2434  2648 W native  : W0000 00:00:1797244402.649592    2648 phonology.cc:80] Phonemes l, r\ have non-distinctive features. See b/111971558.
+12-14 16:03:22.653  2434  2648 I native  : I0000 00:00:1797244402.653659    2648 android_resource_loader.cc:100] Built resource phonology
+12-14 16:03:22.653  2434  2648 I native  : I0000 00:00:1797244402.653763    2648 android_resource_loader.cc:116] Loaded resource:phonology
+12-14 16:03:22.654  2434  2648 I native  : I0000 00:00:1797244402.654014    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/en_morphology" (as: FILE) ...
+12-14 16:03:22.654  2434  2648 I native  : I0000 00:00:1797244402.654215    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/en_morphology" of size 2753822
+12-14 16:03:22.668  2434  2648 I native  : I0000 00:00:1797244402.668915    2648 model-api.cc:46] Registered model under key morphology
+12-14 16:03:22.676  2434  2648 I native  : I0000 00:00:1797244402.676745    2648 android_resource_loader.cc:100] Built resource analyze_morphology_saft_portable_algo
+12-14 16:03:22.676  2434  2648 I native  : I0000 00:00:1797244402.676854    2648 android_resource_loader.cc:116] Loaded resource:analyze_morphology_saft_portable_algo
+12-14 16:03:22.678  2434  2648 I native  : I0000 00:00:1797244402.678528    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/ipa_to_tts_to-en_us.far" (as: FILE) ...
+12-14 16:03:22.678  2434  2648 I native  : I0000 00:00:1797244402.678836    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/ipa_to_tts_to-en_us.far" of size 511570
+12-14 16:03:22.686  2434  2648 I native  : I0000 00:00:1797244402.686437    2648 android_resource_loader.cc:100] Built resource ipa_to_tts_phoneme_mapper
+12-14 16:03:22.686  2434  2648 I native  : I0000 00:00:1797244402.686537    2648 android_resource_loader.cc:116] Loaded resource:ipa_to_tts_phoneme_mapper
+12-14 16:03:22.686  2434  2648 I native  : I0000 00:00:1797244402.686731    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/en_us.hlex.bin" (as: MEMORY) ...
+12-14 16:03:22.686  2434  2648 I native  : I0000 00:00:1797244402.686841    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/en_us.hlex.bin" of size 5118800
+12-14 16:03:22.706  2434  2648 I native  : I0000 00:00:1797244402.706778    2648 android_resource_loader.cc:100] Built resource lexicon
+12-14 16:03:22.706  2434  2648 I native  : I0000 00:00:1797244402.706875    2648 android_resource_loader.cc:116] Loaded resource:lexicon
+12-14 16:03:22.706  2434  2648 I native  : I0000 00:00:1797244402.706943    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/homographs_model_en_us_embedded.bin" (as: MEMORY) ...
+12-14 16:03:22.707  2434  2648 I native  : I0000 00:00:1797244402.707147    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/homographs_model_en_us_embedded.bin" of size 398472
+12-14 16:03:22.732  2434  2648 I native  : I0000 00:00:1797244402.732542    2648 android_resource_loader.cc:100] Built resource homograph_classifier_model_resource
+12-14 16:03:22.732  2434  2648 I native  : I0000 00:00:1797244402.732645    2648 android_resource_loader.cc:116] Loaded resource:homograph_classifier_model_resource
+12-14 16:03:22.732  2434  2648 I native  : I0000 00:00:1797244402.732822    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/lettuce_node_generator_params_embedded_us_runtime.pb" (as: FILE) ...
+12-14 16:03:22.733  2434  2648 I native  : I0000 00:00:1797244402.732983    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/lettuce_node_generator_params_embedded_us_runtime.pb" of size 2697
+12-14 16:03:22.743   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:22.810   709  1271 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@3e50e161 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-14 16:03:22.821  1115  1115 D RecentsView: onTaskDisplayChanged: 121, new displayId = 0
+12-14 16:03:22.826   560   597 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x70682be1e1b0) with descriptor: '(not cached)'
+12-14 16:03:22.856   973  1045 W DisconnectHandler: No disconnect change found in the transition, not handling request.
+12-14 16:03:22.864   709   732 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@3e50e161 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-14 16:03:22.872  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@aa738a8 in: PAUSED
+12-14 16:03:22.872  6035  6035 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=in.balmitra.ai.MainActivity@aa738a8
+12-14 16:03:22.876   709  1271 W InputChannel-JNI: Channel already disposed.
+12-14 16:03:22.881  1115  1115 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 16:03:22.906   497   497 D Zygote  : Forked child process 6091
+12-14 16:03:22.931   973  1078 I Surface : Creating surface for consumer unnamed-973-18 with slotExpansion=1 for 64 slots
+12-14 16:03:22.933   973  1078 I Surface : Creating surface for consumer VRI[test]#18(BLAST Consumer)18 with slotExpansion=1 for 64 slots
+12-14 16:03:22.972  6091  6091 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10243
+12-14 16:03:22.982  6091  6091 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10243/pid_6091
+12-14 16:03:22.998  1115  1115 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 16:03:23.027   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:23.028  6091  6091 I Zygote  : Process 6091 created for in.balmitra.ai.test
+12-14 16:03:23.029  6091  6091 I almitra.ai.test: Late-enabling -Xcheck:jni
+12-14 16:03:23.085  6091  6091 I almitra.ai.test: Using generational CollectorTypeCMC GC.
+12-14 16:03:23.087  1115  1190 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=106 windowingMode=0 user=0 lastActiveTime=37946] null, [id=120 windowingMode=1 user=0 lastActiveTime=1013778] null, [id=121 windowingMode=1 user=0 lastActiveTime=1013800] null]
+12-14 16:03:23.089  6091  6091 W almitra.ai.test: Unexpected CPU variant for x86: x86_64.
+12-14 16:03:23.089  6091  6091 W almitra.ai.test: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-14 16:03:23.106   572   610 I adbd    : jdwp connection from 6091
+12-14 16:03:23.134  1115  1115 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 16:03:23.140  6091  6091 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-14 16:03:23.218   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:23.266  6091  6091 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+12-14 16:03:23.282   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:23.285   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:23.289  6091  6091 D nativeloader: Configuring clns-9 for other apk /system/framework/android.test.mock.jar. target_sdk_version=36, uses_libraries=ALL, library_path=/data/app/~~ed7mNf2-MYWPkTLqDk7toQ==/in.balmitra.ai.test-NyFMgDMTcarMAjLsbTnEuA==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/in.balmitra.ai.test
+12-14 16:03:23.302  6091  6091 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+12-14 16:03:23.322   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:23.333  6091  6091 D nativeloader: Configuring clns-10 for other apk /system/framework/android.test.runner.jar. target_sdk_version=36, uses_libraries=ALL, library_path=/data/app/~~ed7mNf2-MYWPkTLqDk7toQ==/in.balmitra.ai.test-NyFMgDMTcarMAjLsbTnEuA==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/in.balmitra.ai.test
+12-14 16:03:23.338  1247  1247 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-14 16:03:23.414  6091  6091 D nativeloader: Configuring clns-11 for other apk /data/app/~~ed7mNf2-MYWPkTLqDk7toQ==/in.balmitra.ai.test-NyFMgDMTcarMAjLsbTnEuA==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~ed7mNf2-MYWPkTLqDk7toQ==/in.balmitra.ai.test-NyFMgDMTcarMAjLsbTnEuA==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/in.balmitra.ai.test
+12-14 16:03:23.428   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:23.487  6091  6091 V GraphicsEnvironment: Currently set values for:
+12-14 16:03:23.488  6091  6091 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-14 16:03:23.488  6091  6091 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-14 16:03:23.488  6091  6091 V GraphicsEnvironment: in.balmitra.ai.test is not listed in per-application setting
+12-14 16:03:23.489  6091  6091 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-14 16:03:23.509  6091  6091 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-14 16:03:23.529   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:23.586  3232  3232 I Finsky  : [2] SCH: job service start with id 9953.
+12-14 16:03:23.629   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:23.669  6035  6035 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-14 16:03:23.676   709   950 I Surface : Creating surface for consumer unnamed-709-10 with slotExpansion=1 for 64 slots
+12-14 16:03:23.676   709   950 I Surface : Creating surface for consumer ImageReader-864x1920f1m1-709-10 with slotExpansion=1 for 64 slots
+12-14 16:03:23.679   709   950 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+12-14 16:03:23.698  6091  6091 D CompatChangeReporter: Compat change id reported: 377864165; UID 10243; state: ENABLED
+12-14 16:03:23.707  6091  6106 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-14 16:03:23.711  6091  6106 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-14 16:03:23.714  6091  6106 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-14 16:03:23.727  6091  6106 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-14 16:03:23.731   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:23.739  3232  5991 I Finsky  : [281] SCH: Satisfied jobs for 9953 are: 12-1
+12-14 16:03:23.743   709   950 E ConsumerBase: [ImageReader-864x1920f1m1-709-10] abandonLocked: ConsumerBase is abandoned!
+12-14 16:03:23.766  3232  6024 I Finsky  : [292] SCH: Job 12-1 starting
+12-14 16:03:23.769  3232  3232 I Finsky  : [2] WM::SCH: Logging work start for 12-1
+12-14 16:03:23.770  3232  3232 I Finsky  : [2] [ContentSync] job started
+12-14 16:03:23.789  6091  6091 W HWUI    : Unknown dataspace 0
+12-14 16:03:23.808   709  1780 W InputChannel-JNI: Channel already disposed.
+12-14 16:03:23.809  6091  6111 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-14 16:03:23.833   973  1045 W DisconnectHandler: No disconnect change found in the transition, not handling request.
+12-14 16:03:23.835   560   816 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x70682be251c0) with descriptor: '(not cached)'
+12-14 16:03:23.850  6091  6091 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@263b4d5
+12-14 16:03:23.853  6091  6091 D VRI[InstrumentationActivityInvoker$EmptyActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84]
+12-14 16:03:23.862   560   597 W libbinder.ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10243 pid=6091
+12-14 16:03:23.862   560   597 D libbinder.PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10243 => denied (936 us)
+12-14 16:03:23.863   560   597 W libbinder.ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10243 pid=6091
+12-14 16:03:23.863   560   597 D libbinder.PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10243 => denied (592 us)
+12-14 16:03:23.864   560   597 W libbinder.ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10243 pid=6091
+12-14 16:03:23.864   560   597 D libbinder.PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10243 => denied (944 us)
+12-14 16:03:23.865   560   597 W libbinder.ServiceManagerCppClient: Permission failure: android.permission.READ_FRAME_BUFFER from uid=10243 pid=6091
+12-14 16:03:23.865   560   597 D libbinder.PermissionCache: checking android.permission.READ_FRAME_BUFFER for uid=10243 => denied (935 us)
+12-14 16:03:23.878  6091  6091 I Surface : Creating surface for consumer unnamed-6091-0 with slotExpansion=1 for 64 slots
+12-14 16:03:23.882  6091  6091 I Surface : Creating surface for consumer VRI[InstrumentationActivityInvoker$EmptyActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+12-14 16:03:23.967  2434  2648 I native  : I0000 00:00:1797244403.967651    2648 exl_node_generator.cc:58] Setting legal word grammar as macro_only: true
+12-14 16:03:23.968  2434  2648 I native  : I0000 00:00:1797244403.968074    2648 android_resource_loader.cc:100] Built resource lettuce_node_generator
+12-14 16:03:23.968  2434  2648 I native  : I0000 00:00:1797244403.968104    2648 android_resource_loader.cc:116] Loaded resource:lettuce_node_generator
+12-14 16:03:23.968  2434  2648 I native  : I0000 00:00:1797244403.968200    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/burdock_model.params.pb" (as: FILE) ...
+12-14 16:03:23.968  2434  2648 I native  : I0000 00:00:1797244403.968300    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/burdock_model.params.pb" of size 8875
+12-14 16:03:24.018   709  1806 W libbinder.ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10243 pid=0
+12-14 16:03:24.018   709  1806 D libbinder.PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10243 => denied (287 us)
+12-14 16:03:24.018   709  1806 W libbinder.ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10243 pid=0
+12-14 16:03:24.018   709  1806 D libbinder.PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10243 => denied (171 us)
+12-14 16:03:24.019   709  1806 W libbinder.ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10243 pid=0
+12-14 16:03:24.019   709  1806 D libbinder.PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10243 => denied (243 us)
+12-14 16:03:24.019  2434  2648 I native  : I0000 00:00:1797244404.020835    2648 android_resource_loader.cc:100] Built resource lstm_add_specification_resource
+12-14 16:03:24.019  2434  2648 I native  : I0000 00:00:1797244404.020960    2648 android_resource_loader.cc:116] Loaded resource:lstm_add_specification_resource
+12-14 16:03:24.019   709  1806 W libbinder.ServiceManagerCppClient: Permission failure: android.permission.READ_FRAME_BUFFER from uid=10243 pid=0
+12-14 16:03:24.019   709  1806 D libbinder.PermissionCache: checking android.permission.READ_FRAME_BUFFER for uid=10243 => denied (273 us)
+12-14 16:03:24.025  2434  2648 I native  : I0000 00:00:1797244404.026945    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/chive_model_fused.pb" (as: FILE) ...
+12-14 16:03:24.026  2434  2648 I native  : I0000 00:00:1797244404.027665    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/chive_model_fused.pb" of size 1281
+12-14 16:03:24.027  2434  2648 I native  : I0000 00:00:1797244404.029174    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/burdock_valerian_model.tflite" (as: MEMORY) ...
+12-14 16:03:24.028  2434  2648 I native  : I0000 00:00:1797244404.030029    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/burdock_valerian_model.tflite" of size 1790608
+12-14 16:03:24.046  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@6667fc1
+12-14 16:03:24.067  1115  1115 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 16:03:24.069  1115  1115 D ViewRootImpl: Skipping stats log for color mode
+12-14 16:03:24.070  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@aa738a8 in: STOPPED
+12-14 16:03:24.070  6035  6035 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=in.balmitra.ai.MainActivity@aa738a8
+12-14 16:03:24.073  1115  1115 D BaseActivity: Launcher flags updated: [state_started] +[state_started]
+12-14 16:03:24.075  1115  1115 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_user_active] +[state_resumed|state_user_active]
+12-14 16:03:24.077  1115  1115 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_user_active] +[]
+12-14 16:03:24.080  1115  1115 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_user_active] +[state_deferred_resumed]
+12-14 16:03:24.080  1115  1115 D StatsLog: LAUNCHER_ONRESUME
+12-14 16:03:24.085  1115  1115 D SmartspaceInteractor: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-14 16:03:24.088  1597  1840 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 16:03:24.089  1597  1840 I AiAiEcho: EchoTargets:
+12-14 16:03:24.089  1597  1840 I AiAiEcho: Filtered by AiAi flag check:
+12-14 16:03:24.089  1597  1840 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 16:03:24.090  1597  1840 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 16:03:24.093  1115  1115 I Surface : Creating surface for consumer unnamed-1115-51 with slotExpansion=1 for 64 slots
+12-14 16:03:24.095  1115  1115 I Surface : Creating surface for consumer VRI[NexusLauncherActivity]#11(BLAST Consumer)11 with slotExpansion=1 for 64 slots
+12-14 16:03:24.096  1597  1840 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 16:03:24.099  1115  1115 D ShortcutAndWidgetContainer: appWidgetScale - [x,y]: [1.0,1.0]
+12-14 16:03:24.099  1115  1115 D NavigableAppWidgetHostView: updateScale - [fitScale,bounceScale]: [1.0,1.0]
+12-14 16:03:24.103  1115  1192 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-14 16:03:24.118  1115  1115 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:03:24.124  1115  1115 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:03:24.125  1115  1115 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:03:24.125  1115  1115 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:03:24.125  1115  1115 I SsBaseTemplateCard: Secondary card pane is null
+12-14 16:03:24.139  1115  1115 D BaseDepthController: setSurface:
+12-14 16:03:24.139  1115  1115 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-14 16:03:24.139  1115  1115 D BaseDepthController: 	mBaseSurface: Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#442)/@0xd963a34
+12-14 16:03:24.139  1115  1115 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#442)/@0xd963a34 applyImmediately: false
+12-14 16:03:24.140  1115  1115 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{34b4c69 V.ED..... ......ID 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{a8db6ee V.ED..... .......D 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-14 16:03:24.147  2434  2648 E tflite  : third_party/tensorflow/lite/core/subgraph.cc:1144 tensor.data.raw != nullptr was not true.
+12-14 16:03:24.147   973  1238 D WallpaperService: onVisibilityChanged(true): com.android.systemui.wallpapers.ImageWallpaper$CanvasEngine@3571449
+12-14 16:03:24.147  2434  2648 I native  : I0000 00:00:1797244404.145064    2648 chive_inference_resource.cc:233] Creating new CHiVE model [model graph]:
+12-14 16:03:24.148  2434  2648 I native  : I0000 00:00:1797244404.145159    2648 chive_model.cc:179] Creating a single pass CHiVE model
+12-14 16:03:24.150  2434  2648 I native  : I0000 00:00:1797244404.147443    2648 android_resource_loader.cc:100] Built resource chive_inference_config
+12-14 16:03:24.196  1115  1190 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=106 windowingMode=0 user=0 lastActiveTime=37946] null, [id=120 windowingMode=1 user=0 lastActiveTime=1013778] null, [id=121 windowingMode=1 user=0 lastActiveTime=1014782] null]
+12-14 16:03:24.201  1115  1115 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 16:03:24.202  2434  2434 I GoogleTtsServicePeer: onUnbind() called for Google TTS service.
+12-14 16:03:24.203  1115  1115 D ShortcutAndWidgetContainer: appWidgetScale - [x,y]: [1.0,1.0]
+12-14 16:03:24.203  1115  1115 D NavigableAppWidgetHostView: updateScale - [fitScale,bounceScale]: [1.0,1.0]
+12-14 16:03:24.213  1115  1115 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:03:24.214  1115  1115 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:03:24.214  1115  1115 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:03:24.214  1115  1115 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:03:24.214  1115  1115 I SsBaseTemplateCard: Secondary card pane is null
+12-14 16:03:24.216   709   709 W TextToSpeechManagerPerUserService$TextToSpeechSessionConnection: mayInterruptIfRunning not supported - ignoring
+12-14 16:03:24.218  6035  6074 I TextToSpeech: Disconnected from TTS engine
+12-14 16:03:24.218  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-14 16:03:24.219  3232  3232 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.threadnetwork' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-14 16:03:24.219  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@aa738a8 in: DESTROYED
+12-14 16:03:24.219  6035  6035 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-14 16:03:24.229  2434  2648 I native  : I0000 00:00:1797244405.918675    2648 android_resource_loader.cc:116] Loaded resource:chive_inference_config
+12-14 16:03:24.229  2434  2648 I native  : I0000 00:00:1797244405.918857    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/converter_en_us_android.far" (as: FILE) ...
+12-14 16:03:24.229  2434  2648 I native  : I0000 00:00:1797244405.919010    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/converter_en_us_android.far" of size 1521
+12-14 16:03:24.232  2434  2648 I native  : I0000 00:00:1797244405.922138    2648 android_resource_loader.cc:100] Built resource pron_buffet_to_tts_converter
+12-14 16:03:24.232  2434  2648 I native  : I0000 00:00:1797244405.922316    2648 android_resource_loader.cc:116] Loaded resource:pron_buffet_to_tts_converter
+12-14 16:03:24.232  2434  2648 I native  : I0000 00:00:1797244405.922439    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/regexp_rewrite_embedded.pb" (as: FILE) ...
+12-14 16:03:24.232  2434  2648 I native  : I0000 00:00:1797244405.922554    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/regexp_rewrite_embedded.pb" of size 6111
+12-14 16:03:24.236  2434  2648 I native  : I0000 00:00:1797244405.926423    2648 data_source.cc:95] Opening data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/punctuation.pb" (as: FILE) ...
+12-14 16:03:24.236  2434  2648 I native  : I0000 00:00:1797244405.926577    2648 data_source.cc:99] ... Opened data source "/data/user_de/0/com.google.android.tts/files/superpacks/en-us/en-us-x-multi-seanet-r85/../en-us-x-multi-r85/punctuation.pb" of size 452
+12-14 16:03:24.241   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:24.242   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:24.274  1115  1115 D LauncherStateManager: StateManager.cancelAnimation: animation ongoing: false, partial trace:
+12-14 16:03:24.274  1115  1115 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.setCurrentAnimation(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:59)
+12-14 16:03:24.274  1115  1115 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:712)
+12-14 16:03:24.274  1115  1115 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager$WallpaperOpenLauncherAnimationRunner.onAnimationStart(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:135)
+12-14 16:03:24.274  1115  1115 D LauncherStateManager: StateManager.createAtomicAnimation: fromState: Normal, toState: Normal, partial trace:
+12-14 16:03:24.274  1115  1115 D LauncherStateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:19)
+12-14 16:03:24.274  1115  1115 D LauncherStateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:10)
+12-14 16:03:24.274  1115  1115 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:753)
+12-14 16:03:24.274  1115  1115 D AllAppsTransitionController: shouldProtectHeader: false skipScrim: true state: Normal stateManager.getState(): Normal
+12-14 16:03:24.275  1115  1115 D KeyboardInsetsHandler: removePendingImeController: pendingImeController=null
+12-14 16:03:24.275  1115  1115 D b/311077782: LauncherAnimationRunner.setAnimation
+12-14 16:03:24.284  6035  6035 D ViewRootImpl: Skipping stats log for color mode
+12-14 16:03:24.295  6035  6050 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@34d1e77]
+12-14 16:03:24.296   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:24.296   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:24.304   709   868 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-14 16:03:24.367  6035  6050 I TestRunner: finished: cameraSampleSupportsRotationAndCropWithoutPermission(in.balmitra.ai.DemoJourneyTest)

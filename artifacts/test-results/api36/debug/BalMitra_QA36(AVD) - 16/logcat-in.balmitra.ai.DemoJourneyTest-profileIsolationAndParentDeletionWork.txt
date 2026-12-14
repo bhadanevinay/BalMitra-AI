@@ -1,0 +1,1129 @@
+12-14 16:16:41.862  5472  5573 I TestRunner: started: profileIsolationAndParentDeletionWork(in.balmitra.ai.DemoJourneyTest)
+12-14 16:16:41.870  1308  1308 D RecentsView: onTaskRemoved: 17, not handling task stack changes
+12-14 16:16:41.871  1308  1308 D RecentsView: onTaskRemoved: 17, not handling task stack changes
+12-14 16:16:41.878  1308  1308 D WorkspaceRevealAnim: onAnimationEnd: workspace alpha = 1.0
+12-14 16:16:41.893  5472  5573 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@39d2576]
+12-14 16:16:41.922  5003  5003 I GmsCoreXrpcWrapper: Returning a channel provider with trafficStatsTag=67127556 trafficStatsUid=-1
+12-14 16:16:41.999  5677  5677 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-14 16:16:42.026  4841  5014 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:47 Impression: VVM_SYNC_STARTED
+12-14 16:16:42.032  1308  1308 W FrameTracker: Missed App frame:UNKNOWN: 3, 72832, 70026100, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:42.032  1308  1308 W FrameTracker: Missed SF frame:UNKNOWN: 3, 72832, 70026100, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:42.032  1308  1308 W FrameTracker: Missed App frame:JANK_APPLICATION, 72840, 105744734, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:42.032  1308  1308 W FrameTracker: Missed App frame:JANK_APPLICATION, 72865, 65432570, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:42.032  1308  1308 W FrameTracker: Missed App frame:JANK_APPLICATION, 72880, 87542738, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:42.032  1308  1308 W FrameTracker: Missed App frame:UNKNOWN: 3, 72894, 130621372, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:42.032  1308  1308 W FrameTracker: Missed SF frame:UNKNOWN: 3, 72894, 130621372, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:42.036  1308  1308 W FrameTracker: Missed App frame:UNKNOWN: 3, 72917, 104334774, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:42.038  1308  1308 W FrameTracker: Missed SF frame:UNKNOWN: 3, 72917, 104334774, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:42.038  1308  1308 W FrameTracker: Missed App frame:JANK_APPLICATION, 72947, 149522542, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:42.038  1308  1308 W FrameTracker: Missed App frame:UNKNOWN: 3, 73006, 115668412, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:42.040  1308  1308 W FrameTracker: Missed SF frame:UNKNOWN: 3, 73006, 115668412, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:42.046  1308  1321 V PerfettoTrigger: Not triggering com.android.telemetry.interaction-jank-monitor-78 - not enough time since last trigger
+12-14 16:16:42.054  4841  5014 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: TELEPHONY_BOOTSTRAP_AUTHENTICATION_REQUEST, function parameters: [], return value: Default
+12-14 16:16:42.056  4841  4951 W DialerGbaCredentialProvider: com.android.dialer.voicemail.service.impl.vvmclients.rest.GbaCredentialProvider$1.onAuthenticationFailure:93 GBA failed with reason: 1 [CONTEXT disable_client_error_logging=true ]
+12-14 16:16:42.081  4841  5014 W DialerVvmExecutorImpl: com.android.dialer.voicemail.service.impl.scheduler.VvmExecutorImpl.executeWorkOnCarrierService:444 Could not complete vvm work with action: SYNC. Error: [GeneralFailureReason: UNSPECIFIED, RestFailureReason: GBA_AUTHENTICATION_FAILURE_FEATURE_NOT_SUPPORTED, OmtpFailureReason: OMTP_UNSPECIFIED] for ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} [CONTEXT disable_client_error_logging=true enable_persistent_logger=true ]
+12-14 16:16:42.095  5677  5677 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Activity$$ExternalSyntheticLambda0@33eb337
+12-14 16:16:42.101  4841  5014 I DialerVvmExecutorImpl: com.android.dialer.voicemail.service.impl.scheduler.VvmExecutorImpl.executeWork:204 VvmResult is: # pug@1db0ddb for ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}
+12-14 16:16:42.138  4841  4951 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: TIKTOK_WORK_EXECUTION_MONITOR_ON_WORK_FINISHED, function parameters: [750b57c7-d487-4e49-9606-07ecc45bd5ef,com.android.dialer.voicemail.service.impl.VvmTaskWorker], return value: Retry
+12-14 16:16:42.150  5677  5677 D ViewRootImpl: Skipping stats log for color mode
+12-14 16:16:42.157  4841  4912 I WM-WorkerWrapper: Worker result RETRY for Work [ id=750b57c7-d487-4e49-9606-07ecc45bd5ef, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker,1,SYNC,TikTokWorker#com.android.dialer.voicemail.service.impl.VvmTaskWorker } ]
+12-14 16:16:42.169  1308  1308 D RecentsView: onTaskRemoved: 18, not handling task stack changes
+12-14 16:16:42.169  4841  4841 D WM-Processor: fgy 750b57c7-d487-4e49-9606-07ecc45bd5ef executed; reschedule = true
+12-14 16:16:42.169  4841  4841 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=750b57c7-d487-4e49-9606-07ecc45bd5ef, generation=0)
+12-14 16:16:42.169  4841  4841 D WM-SystemJobService: 750b57c7-d487-4e49-9606-07ecc45bd5ef executed on JobScheduler
+12-14 16:16:42.181  1308  1308 D RecentsView: onTaskRemoved: 18, not handling task stack changes
+12-14 16:16:42.224  5472  5573 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-14 16:16:42.235   667  2236 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10218, packageName = null, attributionTag = null, token = android.os.Binder@a6df88c, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-14 16:16:42.240  4841  4912 D WM-GreedyScheduler: Cancelling work ID 750b57c7-d487-4e49-9606-07ecc45bd5ef
+12-14 16:16:42.248  4841  4912 D WM-SystemJobScheduler: Scheduling work ID d8ca2717-1c06-46bf-88e2-8c950f47ed6cJob ID 24
+12-14 16:16:42.253  1060  1184 D SplashScreenView: Build android.window.SplashScreenView{5cb43b4 V.E...... ......ID 0,0-0,0}
+12-14 16:16:42.253  1060  1184 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-14 16:16:42.253  1060  1184 D SplashScreenView: Branding: view: android.view.View{764dbdd G.ED..... ......I. 0,0-0,0 #1020541 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-14 16:16:42.262  4841  5014 I DialerLoggingConsentCheckerImpl: com.google.android.dialershared.logging.consent.impl.LoggingConsentCheckerImpl.getConsent:72 timer stop with success, timer present: false
+12-14 16:16:42.274  4841  4912 D WM-GreedyScheduler: Ignoring {WorkSpec: 45ff2a56-9124-429e-8b9f-d969a8d9d835}. Requires device idle.
+12-14 16:16:42.275  4841  4912 D WM-GreedyScheduler: Ignoring {WorkSpec: ea4c9141-ab65-4661-8b13-c25d8d7eee55}. Requires device idle.
+12-14 16:16:42.275  4841  4912 D WM-GreedyScheduler: Ignoring {WorkSpec: c8a437e8-6d46-41eb-a53a-38ca1fddeea2}. Requires device idle.
+12-14 16:16:42.275  1308  1308 W SplitSelectStateCtor: Missing session instanceIds
+12-14 16:16:42.275  1308  1308 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-14 16:16:42.275  4841  4912 D WM-GreedyScheduler: Ignoring {WorkSpec: ffe4f05c-b948-4d88-9a16-cbbc8f48acbf}. Requires device idle.
+12-14 16:16:42.280  4841  4912 D WM-GreedyScheduler: Ignoring {WorkSpec: c49c7e9d-6375-48b3-af96-0bbfea64f8c8}. Requires device idle.
+12-14 16:16:42.284  4841  4912 D WM-NetworkStateTracker: Unregistering network callback
+12-14 16:16:42.300   533   533 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-14 16:16:42.314  4841  5014 I DialerLoggingConsentCheckerImpl: com.google.android.dialershared.logging.consent.impl.LoggingConsentCheckerImpl.getConsent:72 timer stop with success, timer present: false
+12-14 16:16:42.315   533   556 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-14 16:16:42.316  4841  5014 I DialerLoggingConsentCheckerImpl: com.google.android.dialershared.logging.consent.impl.LoggingConsentCheckerImpl.getConsent:72 timer stop with success, timer present: false
+12-14 16:16:42.324  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@77d826 in: PRE_ON_CREATE
+12-14 16:16:42.324  5472  5472 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-14 16:16:42.327  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@77d826 in: CREATED
+12-14 16:16:42.327  5472  5472 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=in.balmitra.ai.MainActivity@77d826
+12-14 16:16:42.327  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@77d826 in: STARTED
+12-14 16:16:42.328  5472  5472 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=in.balmitra.ai.MainActivity@77d826
+12-14 16:16:42.328  5472  5472 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-14 16:16:42.350   457   480 I netd    : tetherGetStats() -> {[]} <0.53ms>
+12-14 16:16:42.356  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@77d826 in: RESUMED
+12-14 16:16:42.356  5472  5472 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=in.balmitra.ai.MainActivity@77d826
+12-14 16:16:42.386  4841  5014 I DialerLoggingConsentCheckerImpl: com.google.android.dialershared.logging.consent.impl.LoggingConsentCheckerImpl.getConsent:72 timer stop with success, timer present: false
+12-14 16:16:42.433  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:42.678   667   718 I ActivityTaskManager: Displayed in.balmitra.ai/.MainActivity for user 0: +405ms
+12-14 16:16:42.784  5003  5003 D WearableService: Creating wearable service asynchronously.
+12-14 16:16:42.798  1308  1308 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-14 16:16:42.829  5003  5072 D WearableService: onGetService: waiting for onCreate to be completed.
+12-14 16:16:42.842  5003  5029 I Wear_Controller: Wearable module requires a companion app to be installed.
+12-14 16:16:42.842  5003  5029 I WearableService: onCreate: Wearable Services not starting. Wear is not available on this device.
+12-14 16:16:42.844  1308  1308 D BaseDepthController: setSurface:
+12-14 16:16:42.844  1308  1308 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-14 16:16:42.844  1308  1308 D BaseDepthController: 	mBaseSurface: null
+12-14 16:16:42.844  1308  1308 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-14 16:16:42.844  1308  1308 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-14 16:16:42.844  1308  1308 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:4)
+12-14 16:16:42.844  1308  1308 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:1)
+12-14 16:16:42.844  1308  1308 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:34)
+12-14 16:16:42.850  1308  1308 D StatsLog: LAUNCHER_ONSTOP
+12-14 16:16:42.854  5003  5072 W WearableService: onGetService: Wear is not available on this device.
+12-14 16:16:42.889  1308  1308 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-14 16:16:42.893  1308  1308 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-14 16:16:42.918  1308  1308 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-14 16:16:43.575  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:43.706  5003  5676 I SQLiteConnection: Long db operation: /data/user/0/com.google.android.gms/databases/phenotype.db
+12-14 16:16:43.715  5003  5676 I HeterodyneSyncer: Sync completed. fetchReason: NEW_APPLICATION, fetchPackageName: com.google.android.gms.checkin.binary, syncErrorType: UNSET, individual sync errors: . [CONTEXT service_id=51 ]
+12-14 16:16:43.728  5003  5676 I .gms.persistent: AssetManager2(0x7b9d8479a058) locale list changing from [] to [en-US]
+12-14 16:16:43.761  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:43.767  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:43.767  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:43.791   457   480 I netd    : tetherGetStats() -> {[]} <0.56ms>
+12-14 16:16:43.794  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:43.795  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:43.795  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:43.837  2598  2615 W gle.android.tts: Suspending all threads took: 10.695ms
+12-14 16:16:43.841  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:43.846  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:43.847  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:43.945  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:43.947  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:43.957  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:44.003  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:44.005  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:44.005  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:44.005  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:44.015  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:44.016  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:44.026  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:44.029  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:44.029  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:44.036  1506  1792 W UsageLimitServiceImpl: <DWB> Migrating limits: delete 0 obsolete limits, add 0 new limits
+12-14 16:16:44.100  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:44.100  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:44.101  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:44.141  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:44.142  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:44.142  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:44.225  1591  1709 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:44.225  1591  1709 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread fg]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:44.227  1591  1709 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:44.227  1591  1709 D PickerDataLayer: Cloud provider allowlist was changed, and the current cloud provider is no longer on the allowlist. Allowlist: [] Current Provider: null
+12-14 16:16:44.228  1591  1709 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:44.231  1591  1709 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread fg]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:44.231  1591  1709 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:44.241  1591  1629 I MediaProvider: Changed PhotoPickerGetContentActivity component state to STATE_ENABLED ( 1 )
+12-14 16:16:44.261  1591  1629 I MediaProvider: Changed PhotoPickerActivity component state to STATE_ENABLED ( 1 )
+12-14 16:16:44.263  1591  1629 I MediaProvider: Changed PhotoPickerUserSelectActivity component state to STATE_ENABLED ( 1 )
+12-14 16:16:44.266  1591  1629 I TranscodeHelper: Empty transcode compat stale
+12-14 16:16:44.284  2536  2536 I oid.photopicker: AssetManager2(0x7b9d84798118) locale list changing from [] to [en-US]
+12-14 16:16:44.286  2536  2536 D PhotopickerDeviceConfigReceiver: onReceive: will evaluate Photopicker components with new DeviceConfig.
+12-14 16:16:44.288  2536  2536 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-14 16:16:44.291   667   971 D WifiClientModeImpl[92462:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=6 freq=2437 RxLinkSpeed=2
+12-14 16:16:44.291   667   971 D WifiDataStall: tx tput in kbps: 37000
+12-14 16:16:44.291   667   971 D WifiDataStall: rx tput in kbps: 37000
+12-14 16:16:44.291   667   971 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-14 16:16:44.291   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:44.291   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:44.291   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:44.291   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:44.292   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:44.292   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:44.292   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:44.292   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:44.294  2536  2536 D PhotopickerDeviceConfigReceiver: Setting false state for com.android.photopicker.MainActivity
+12-14 16:16:44.298  2536  2536 D PhotopickerDeviceConfigReceiver: Setting false state for com.android.photopicker.PhotopickerGetContentActivity
+12-14 16:16:44.302  2536  2536 D PhotopickerDeviceConfigReceiver: Setting false state for com.android.photopicker.PhotopickerUserSelectActivity
+12-14 16:16:44.306   667   971 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 728316812 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 6Mbps, Tx Link speed: 6Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-14 16:16:44.307   667   971 D WifiScoreCard: txRate: 8 txSpeed: 6
+12-14 16:16:44.307   667   971 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 557706678 RSSI -50 txSpeed 6
+12-14 16:16:44.313  1506  1506 I PhenotypeBackgroundRecv: Skipping com.google.android.gms.kids#com.google.android.apps.wellbeing which doesn't use ProcessStable flags.
+12-14 16:16:44.314  1591  1629 I TranscodeHelper: Parsed 0 packages from resource
+12-14 16:16:44.328   667   971 D WifiClientModeImpl[92462:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 2 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=6 tx=7.4, 0.0, 0.0 rx=18.5 bcn=0 [on:0 tx:0 rx:0 period:3041] from screen [on:0 period:1948874600] score=60
+12-14 16:16:44.347  1591  1629 I TranscodeHelper: Parsed 8 packages from device config
+12-14 16:16:44.347  1591  1629 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:44.347  1591  1629 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:44.352  1591  1629 D PickerSyncController: Cloud-Media-in-Photo-Picker feature is disabled during PickerSyncController construction.
+12-14 16:16:44.356  1591  1629 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:44.356  1591  1629 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:44.356  1591  1629 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:44.357  1591  1629 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:44.357  1591  1629 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:44.382  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:44.382  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:44.382  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:44.406  1591  1629 D PickerSyncController: Updated cloud provider to: null
+12-14 16:16:44.408  1591  1629 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+12-14 16:16:44.423  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:44.427  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:44.428  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:44.433  1591  1629 D PickerNotificationSender: Sending a notification for available providers update
+12-14 16:16:44.442  1591  1629 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:44.443  1591  1629 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:44.463  1591  1629 I MediaApplication: PhotoPickerSettingsActivity is now disabled.
+12-14 16:16:44.494  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:44.495  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:44.495  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:44.498  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:44.499  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:44.499  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:44.522  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:44.529  5003  5791 I PlatformConfigurator: updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
+12-14 16:16:44.557  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:44.557  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:44.557  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:44.558  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:44.558  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:44.559  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:44.576  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:44.617  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:44.627  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:44.627  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:44.632  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:44.634  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:44.635  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:44.663  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:44.663  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:44.663  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:44.703  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:44.703  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:44.703  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:44.815  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:44.816  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:44.816  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:44.848  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:44.851  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:44.856  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:44.898  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:44.904  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:44.904  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:44.928  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:44.931  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:44.935  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:44.988  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:44.998  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:45.000  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:45.026  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:45.027  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:45.027  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:45.073  5003  5765 I TapAndPay: deviceSupportsHce has detected emulator [CONTEXT service_id=79 ]
+12-14 16:16:45.075  5003  5765 I .gms.persistent: AssetManager2(0x7b9d847b0498) locale list changing from [] to [en-US]
+12-14 16:16:45.076  5003  5765 I TapAndPay: NfcAdapter is null while obtaining CardEmulation instance. [CONTEXT service_id=79 ]
+12-14 16:16:45.079  5003  5701 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 423 [CONTEXT service_id=218 ]
+12-14 16:16:45.125  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:45.132  5003  5701 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 47 uptime_millis: 47 exec_start_elapsed_seconds: 423 [CONTEXT service_id=218 ]
+12-14 16:16:45.134  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:45.139  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:45.143  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:45.143  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:45.183  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:45.215  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:45.229  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:45.229  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:45.287  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:45.311  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:45.311  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:45.391  4608  5246 W abht    : (REDACTED) [%s] response code: %d
+12-14 16:16:45.407  5003  5063 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 424 [CONTEXT service_id=218 ]
+12-14 16:16:45.433  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:45.434  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:45.434  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:45.461  5003  5089 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 195 uptime_millis: 195 exec_start_elapsed_seconds: 424 [CONTEXT service_id=218 ]
+12-14 16:16:45.492  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:45.494  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:45.498  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:45.559  5472  5472 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@7b8d12a
+12-14 16:16:45.596  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:45.615  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:45.617  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:45.638  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:45.648  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:45.657  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:45.661  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:45.662  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:45.689  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:45.697  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:45.715  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:45.716  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:45.763   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:16:45.764   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:16:45.764   667   977 D InetDiagMessage: Destroyed live tcp sockets for uids={10140} in 2ms
+12-14 16:16:45.765   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:16:45.766   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:16:45.766   667   977 D InetDiagMessage: Destroyed live tcp sockets for uids={10105} in 2ms
+12-14 16:16:45.853  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:45.853  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:45.854  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:45.972  5472  5472 I Choreographer: Skipped 30 frames!  The application may be doing too much work on its main thread.
+12-14 16:16:46.022  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:46.026  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:46.026  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:46.048  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:46.049  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:46.049  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:46.070  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:46.070  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:46.070  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:46.071  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:46.080  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:46.121  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:46.122  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:46.209  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:46.214   667   977 I system_server: AssetManager2(0x7b9d847c1158) locale list changing from [] to [en-US]
+12-14 16:16:46.219  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:46.220  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:46.229  1628  2049 I bbax    : (REDACTED) getHotwordActive::active query: %s, watch: %s, devices connected: %s
+12-14 16:16:46.249  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:46.254  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:46.254  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:46.285  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:46.291  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:46.292  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:46.376  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:46.377  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:46.392  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:46.398  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:46.403  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:46.407  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:46.423  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:46.437  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:46.450  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:46.450  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:46.450  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:46.455  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:46.471  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:46.505  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:46.507  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:46.509  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:46.552  2077  5785 I GmscoreIpa: Starting mediastore instant index [CONTEXT service_id=255 ]
+12-14 16:16:46.633  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:46.633  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:46.633  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:46.654  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:46.654  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:46.654  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:46.732  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:46.733  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:46.733  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:46.739  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:46.743  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:46.743  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:46.781  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:46.784  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:46.786  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:46.791  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:46.792  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:46.792  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:46.826  5472  5472 I Choreographer: Skipped 33 frames!  The application may be doing too much work on its main thread.
+12-14 16:16:46.868   667   707 W system_server: Suspending all threads took: 7.408ms
+12-14 16:16:46.950  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:46.950  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:46.950  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:46.985  5472  5477 I in.balmitra.ai: Compiler allocated 5680KB to compile void in.balmitra.ai.ui.AppUiKt$HomeScreen$1.invoke(androidx.compose.foundation.layout.ColumnScope, androidx.compose.runtime.Composer, int)
+12-14 16:16:47.022  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:47.022  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.022  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:47.025   667   707 I system_server: Background concurrent mark compact GC freed 25MB AllocSpace bytes, 4(80KB) LOS objects, 45% free, 29MB/53MB, paused 18.347ms,2.762ms total 582.285ms
+12-14 16:16:47.054  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:47.055  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.055  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:47.097  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:47.099  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.099  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:47.118  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:47.120  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.123  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.124  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.124  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:47.148  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:47.150  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.151  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:47.166  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:47.168  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.170  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:47.191  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:47.191  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.193  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.193  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:47.198  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:47.199  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.199  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:47.210   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:16:47.211   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:16:47.212   667   977 D InetDiagMessage: Destroyed live tcp sockets for uids={10136} in 3ms
+12-14 16:16:47.214   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:16:47.220   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:16:47.221   667   977 D InetDiagMessage: Destroyed live tcp sockets for uids={20136} in 8ms
+12-14 16:16:47.245  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:47.245  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.245  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:47.253  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:47.254  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.254  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:47.315  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:47.316  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.316  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:47.339   667   971 D WifiClientModeImpl[92462:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=2 freq=2437 RxLinkSpeed=2
+12-14 16:16:47.353   667   971 D WifiDataStall: tx tput in kbps: 37000
+12-14 16:16:47.361   667   971 D WifiDataStall: rx tput in kbps: 37000
+12-14 16:16:47.362   667   971 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-14 16:16:47.363   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:47.364   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:47.364   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:47.364   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:47.364   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:47.364   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:47.364   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:47.365   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:47.368   667   971 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 728316812 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 2Mbps, Tx Link speed: 2Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-14 16:16:47.368   667   971 D WifiScoreCard: txRate: 5 txSpeed: 2
+12-14 16:16:47.370   667   971 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 557706678 RSSI -50 txSpeed 2
+12-14 16:16:47.370   667   971 D WifiClientModeImpl[92462:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 2 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=2 tx=4.3, 0.0, 0.0 rx=8.4 bcn=0 [on:0 tx:0 rx:0 period:3042] from screen [on:0 period:1948877642] score=60
+12-14 16:16:47.388  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:47.389  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.392  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:47.404  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:47.415  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.415  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:47.449  3173  3492 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-14 16:16:47.497  3091  3978 I IPCThreadState: oneway function results for code 2 on binder at 0x7b9ec47bdf30 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-14 16:16:47.502   457   480 I netd    : tetherGetStats() -> {[]} <0.52ms>
+12-14 16:16:47.533  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:47.537  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.538  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:47.547  5677  5686 W almitra.ai.test: Cleared Reference was only reachable from finalizer (only reported once)
+12-14 16:16:47.614  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:47.620  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.621  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:47.672  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:47.675  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.683  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:47.716  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:47.720  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.720  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:47.797  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:47.812  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.813  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:47.860  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:47.861  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.861  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:47.929  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:47.929  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:47.929  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:48.014  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:48.014  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:48.016  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:48.050  5003  5003 D WearableService: Creating wearable service asynchronously.
+12-14 16:16:48.076  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:48.078  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:48.079  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:48.090  5003  5048 D WearableService: onGetService: waiting for onCreate to be completed.
+12-14 16:16:48.110  5003  5029 I Wear_Controller: Wearable module requires a companion app to be installed.
+12-14 16:16:48.140  5003  5029 I WearableService: onCreate: Wearable Services not starting. Wear is not available on this device.
+12-14 16:16:48.146  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:48.148  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:48.149  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:48.162  5003  5048 W WearableService: onGetService: Wear is not available on this device.
+12-14 16:16:48.231  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:48.234  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:48.234  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:48.267  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:48.267  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:48.267  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:48.334  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:48.335  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:48.335  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:48.447  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:48.450  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:48.451  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:48.452  5472  5472 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@5b51557
+12-14 16:16:48.460  5472  5600 D HWUI    : endAllActiveAnimators on 0x7b9eb4864040 (UnprojectedRipple) with handle 0x7b9ec481aba0
+12-14 16:16:48.482  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:48.482  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:48.482  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:48.598  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:48.599  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:48.604  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:48.604  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:48.645  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:48.645  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:48.645  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:48.664  2077  2077 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.service.START xflg=0x4 pkg=com.google.android.gms }
+12-14 16:16:48.703  5472  5472 W in.balmitra.ai: Verification of void in.balmitra.ai.ui.AppUiKt$ParentScreen$1.invoke(androidx.compose.foundation.layout.ColumnScope, androidx.compose.runtime.Composer, int) took 129.640ms (7520.77 bytecodes/s) (0B arena alloc)
+12-14 16:16:48.747   667   667 D SdkSandboxManager: Property sdksandbox_next_activity_allowlist is empty.
+12-14 16:16:48.748   667   667 D SdkSandboxManager: Property sdksandbox_next_contentprovider_allowlist is empty.
+12-14 16:16:48.748   667   667 D SdkSandboxManager: Property sdksandbox_activity_allowlist_per_targetSdkVersion is empty.
+12-14 16:16:48.748   667   667 D SdkSandboxManager: Property contentprovider_allowlist_per_targetSdkVersion is empty.
+12-14 16:16:48.749   667   667 D SdkSandboxManager: Property services_allowlist_per_targetSdkVersion is empty.
+12-14 16:16:48.842  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:48.843  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:48.843  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:48.903   457   480 I netd    : tetherGetStats() -> {[]} <3.79ms>
+12-14 16:16:49.007  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.008  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.008  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.032  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.036  5472  5472 I Choreographer: Skipped 38 frames!  The application may be doing too much work on its main thread.
+12-14 16:16:49.064  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.067  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.070  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.076  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.082  5472  5478 I in.balmitra.ai: Background concurrent mark compact GC freed 6615KB AllocSpace bytes, 4(156KB) LOS objects, 49% free, 10188KB/19MB, paused 1.285ms,94.129ms total 633.224ms
+12-14 16:16:49.085  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.085  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.085  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.094  1591  1709 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:49.094  1591  1709 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread fg]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:49.094  1591  1709 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:49.094  1591  1709 D PickerDataLayer: Cloud provider allowlist was changed, and the current cloud provider is no longer on the allowlist. Allowlist: [] Current Provider: null
+12-14 16:16:49.095  1591  1709 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:49.095  1591  1709 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread fg]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:49.095  1591  1709 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:49.099  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.101  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.105  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.109  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.109  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.115  2536  2536 D PhotopickerDeviceConfigReceiver: onReceive: will evaluate Photopicker components with new DeviceConfig.
+12-14 16:16:49.115  2536  2536 D PhotopickerDeviceConfigReceiver: Setting false state for com.android.photopicker.MainActivity
+12-14 16:16:49.126  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.131  1591  1629 I MediaProvider: Changed PhotoPickerGetContentActivity component state to STATE_ENABLED ( 1 )
+12-14 16:16:49.131  1591  1629 I MediaProvider: Changed PhotoPickerActivity component state to STATE_ENABLED ( 1 )
+12-14 16:16:49.134  2536  2536 D PhotopickerDeviceConfigReceiver: Setting false state for com.android.photopicker.PhotopickerGetContentActivity
+12-14 16:16:49.135  2536  2536 D PhotopickerDeviceConfigReceiver: Setting false state for com.android.photopicker.PhotopickerUserSelectActivity
+12-14 16:16:49.137  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.139  1591  1629 I MediaProvider: Changed PhotoPickerUserSelectActivity component state to STATE_ENABLED ( 1 )
+12-14 16:16:49.139  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.142  1591  1629 I TranscodeHelper: Empty transcode compat stale
+12-14 16:16:49.142  1591  1629 I TranscodeHelper: Parsed 0 packages from resource
+12-14 16:16:49.143  1591  1629 I TranscodeHelper: Parsed 8 packages from device config
+12-14 16:16:49.143  1591  1629 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:49.143  1591  1629 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:49.143  1591  1629 D PickerSyncController: Cloud-Media-in-Photo-Picker feature is disabled during PickerSyncController construction.
+12-14 16:16:49.143  1591  1629 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:49.143  1591  1629 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:49.143  1591  1629 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:49.143  1591  1629 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:49.143  1591  1629 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:49.149  1591  1629 D PickerSyncController: Updated cloud provider to: null
+12-14 16:16:49.149  1591  1629 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+12-14 16:16:49.161  1591  1629 D PickerNotificationSender: Sending a notification for available providers update
+12-14 16:16:49.163  1591  1629 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:49.164  1591  1629 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:49.168  1591  1629 I MediaApplication: PhotoPickerSettingsActivity is now disabled.
+12-14 16:16:49.189  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.198  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.198  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.208  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:49.221  5003  5787 I PlatformConfigurator: updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
+12-14 16:16:49.224  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.224  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.224  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.244  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:49.248  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.251  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.251  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.260  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:49.274  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:49.283  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.289  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.289  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.322  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.323  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.323  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.344  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.348  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.349  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.361  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.362  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.362  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.425  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.425  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.427  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.427  2077  5784 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.448  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.450  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.450  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.483  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.484  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.485  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.516  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.519  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.519  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.535  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.537  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.537  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.584  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.585  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.585  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.661  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.662  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.664  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.667  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.678  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.680  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.681  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.684  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.685  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.694  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.695  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.695  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.717  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.719  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.719  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.737  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.740  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.742  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.753  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.755  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.755  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.772  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.773  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.773  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.796  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.797  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.797  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.825  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.829  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.829  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.842   667   977 I system_server: AssetManager2(0x7b9d8479e1f8) locale list changing from [] to [en-US]
+12-14 16:16:49.858  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.859  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.859  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.905  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.905  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.916  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.939  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.939  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.948  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:49.969  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:49.971  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:49.971  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.017  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.028  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.029  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.052  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.055  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.055  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.062  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.065  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.069  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.118  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.119  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.126  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.142  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.154  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.172  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.174  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.217  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.227  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.227  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.283  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.297  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.299  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.308  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.314  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.328  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.330  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.332  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.357  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.358  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.358  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.363  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.364  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.364  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.386   667   971 D WifiClientModeImpl[92462:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=2 freq=2437 RxLinkSpeed=2
+12-14 16:16:50.388   667   971 D WifiDataStall: tx tput in kbps: 37000
+12-14 16:16:50.388   667   971 D WifiDataStall: rx tput in kbps: 37000
+12-14 16:16:50.398   667   971 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-14 16:16:50.398   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:50.398   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:50.398   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:50.398   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:50.401   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:50.401   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:50.401   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:50.401   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:50.402   667   971 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 728316812 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 2Mbps, Tx Link speed: 2Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-14 16:16:50.402   667   971 D WifiScoreCard: txRate: 3 txSpeed: 2
+12-14 16:16:50.402   667   971 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 557706678 RSSI -50 txSpeed -1
+12-14 16:16:50.402   667   971 D WifiClientModeImpl[92462:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 2 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=2 tx=2.0, 0.0, 0.0 rx=3.4 bcn=0 [on:0 tx:0 rx:0 period:3032] from screen [on:0 period:1948880674] score=60
+12-14 16:16:50.460  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.461  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.461  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.513  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.514  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.514  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.542  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.543  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.543  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.547  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.556  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.556  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.570  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.585  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.585  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.603  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.612  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.612  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.626  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:50.631  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.658  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.659  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.664  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.668  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.668  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.700  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.710  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.715  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.715  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.738  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.740  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.740  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.753  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.757  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.757  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.776  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.779  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.779  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.836  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.843  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.850  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.850  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.858  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.859  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.861  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:50.928  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:50.934  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:50.934  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.036  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.037  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.037  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.041  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.044  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.044  2077  5780 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.062  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.063  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.063  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.091  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.092  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.092  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.108   667   667 D SdkSandboxManager: Property sdksandbox_next_activity_allowlist is empty.
+12-14 16:16:51.128   667   667 D SdkSandboxManager: Property sdksandbox_next_contentprovider_allowlist is empty.
+12-14 16:16:51.128   667   667 D SdkSandboxManager: Property sdksandbox_activity_allowlist_per_targetSdkVersion is empty.
+12-14 16:16:51.128   667   667 D SdkSandboxManager: Property contentprovider_allowlist_per_targetSdkVersion is empty.
+12-14 16:16:51.129   667   667 D SdkSandboxManager: Property services_allowlist_per_targetSdkVersion is empty.
+12-14 16:16:51.168  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.180  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.180  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.284  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.289  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.290  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.301  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.302  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.302  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.333  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.334  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.334  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.376  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.397  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.399  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.402  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.405  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.405  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.418  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.420  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.421  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.497  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.497  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.498  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.524  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.538  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.542  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.599  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.601  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.606  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.618  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.619  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.620  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.633  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.644  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.645  1060  1148 E FrameTracker: force finish cuj, time out: J<DEFAULT_TASK_TO_TASK_ANIMATION>
+12-14 16:16:51.652  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.677  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.678  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.679  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.693  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.696  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.701  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.717  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.718  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.719  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.749  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.752  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.755  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.795  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.797  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.797  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.798  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.803  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.804  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.836  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.837  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.837  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.880  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.885  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.886  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:51.945  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:51.946  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:51.946  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:52.025  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:52.031  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:52.031  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:52.102  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:52.109  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:52.109  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:52.120  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:52.120  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:52.120  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:52.161  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:52.162  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:52.162  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:52.165   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:16:52.202   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:16:52.202   667   977 D InetDiagMessage: Destroyed live tcp sockets for uids={10219} in 52ms
+12-14 16:16:52.229  5472  5472 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@c2f532f
+12-14 16:16:52.271  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:52.278  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:52.279  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:52.284  5472  5600 D HWUI    : endAllActiveAnimators on 0x7b9eb47a9bb0 (UnprojectedRipple) with handle 0x7b9ec47fa8f0
+12-14 16:16:52.356   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:16:52.359   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:16:52.362  1060  1176 E FrameTracker: force finish cuj, time out: J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:52.362  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 72902, 68085006, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:52.362  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 72902, 68085006, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:52.362  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 72910, 69715274, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:52.362  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 72910, 69715274, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:52.362  1060  1176 W FrameTracker: Missed App frame:JANK_APPLICATION, 72932, 86428708, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:52.362  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 72969, 59864644, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:52.362  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 72969, 59864644, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:52.362  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 72991, 87835778, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:52.363  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 72991, 87835778, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:52.363  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 72999, 124909312, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:52.363  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 72999, 124909312, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:52.363  1060  1176 W FrameTracker: Missed SF frame:JANK_COMPOSER, 73014, 107794380, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:52.363  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 73037, 129209182, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:52.363  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 73037, 129209182, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:52.363   667   977 D InetDiagMessage: Destroyed live tcp sockets for uids={10136} in 8ms
+12-14 16:16:52.364  1060  1138 V PerfettoTrigger: Not triggering com.android.telemetry.interaction-jank-monitor-39 - not enough time since last trigger
+12-14 16:16:52.385  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:52.419  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:52.420  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:52.430  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:52.431  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:52.431  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:52.508   213   213 I lowmemorykiller: lmkd data connection established
+12-14 16:16:52.546   213   213 I lowmemorykiller: Wakeup counter is reset from 36 to 0
+12-14 16:16:52.546   213   213 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-14 16:16:52.546   213   213 I lowmemorykiller: Properties reinitilized
+12-14 16:16:52.546  5823  5823 I lowmemorykiller: lmkd updated properties successfully
+12-14 16:16:52.547   213   213 I lowmemorykiller: lmkd data connection dropped
+12-14 16:16:52.547   213   213 I lowmemorykiller: closing lmkd data connection
+12-14 16:16:52.579   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:16:52.582   667   977 D InetDiagMessage: Destroyed 1 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:16:52.582   667   977 D InetDiagMessage: Destroyed live tcp sockets for uids={10142} in 5ms
+12-14 16:16:52.586   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:16:52.595   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:16:52.600   667   977 D InetDiagMessage: Destroyed live tcp sockets for uids={20142} in 15ms
+12-14 16:16:52.667  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:52.667  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:52.668  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:52.733  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:52.741  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:52.743  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:52.753  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:52.754  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:52.754  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:52.802  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:52.803  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:52.803  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:52.852  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:52.854  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:52.859  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:52.861  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:52.871  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:52.900  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:52.911  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:52.937  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:52.946  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:52.946  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:52.985  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:53.011  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:53.017  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:53.029  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:53.035  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:53.035  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:53.063  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:53.066  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:53.067  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:53.082  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:53.091  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:53.097  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:53.097  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:53.129  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:53.131  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:53.131  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:53.193  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:53.205  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:53.206  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:53.282  1060  1176 E FrameTracker: force finish cuj, time out: J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:53.282  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 73603, 57868314, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:53.282  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 73603, 57868314, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:53.284  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 73611, 61255382, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:53.284  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 73611, 61255382, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:53.294  1060  1176 W FrameTracker: Missed SF frame:JANK_COMPOSER, 73625, 75615016, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:53.297  1060  1176 W FrameTracker: Missed SF frame:JANK_COMPOSER, 73640, 81492250, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:53.300  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:53.300  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:53.300  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:53.303  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 73663, 70988518, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:53.303  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 73663, 70988518, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:53.303  1060  1176 W FrameTracker: Missed SF frame:JANK_COMPOSER, 73679, 34923120, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:53.304  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 73686, 64227054, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:53.304  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 73686, 64227054, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:53.304  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 73702, 70367422, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:53.304  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 73702, 70367422, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:53.304  1060  1176 W FrameTracker: Missed SF frame:JANK_COMPOSER, 73716, 62591456, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:53.306  1060  1138 V PerfettoTrigger: Not triggering com.android.telemetry.interaction-jank-monitor-39 - not enough time since last trigger
+12-14 16:16:53.317  5472  5472 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@e11c819
+12-14 16:16:53.359  5003  5003 D WearableService: Creating wearable service asynchronously.
+12-14 16:16:53.370  5003  5028 D WearableService: onGetService: waiting for onCreate to be completed.
+12-14 16:16:53.372  5472  5600 D HWUI    : endAllActiveAnimators on 0x7b9eb4898b90 (UnprojectedRipple) with handle 0x7b9ec47e5290
+12-14 16:16:53.385  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:53.385  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:53.385  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:53.406   667   971 D WifiClientModeImpl[92462:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=2 freq=2437 RxLinkSpeed=2
+12-14 16:16:53.406   667   971 D WifiDataStall: tx tput in kbps: 37000
+12-14 16:16:53.406   667   971 D WifiDataStall: rx tput in kbps: 37000
+12-14 16:16:53.406   667   971 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-14 16:16:53.407   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:53.407   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:53.407   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:53.407   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:53.408   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:53.408   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:53.408   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:53.408   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:53.417   667   971 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 728316812 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 2Mbps, Tx Link speed: 2Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-14 16:16:53.418   667   971 D WifiScoreCard: txRate: 1 txSpeed: 2
+12-14 16:16:53.418   667   971 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 557706678 RSSI -50 txSpeed -1
+12-14 16:16:53.420   667   971 D WifiClientModeImpl[92462:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 2 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=2 tx=0.9, 0.0, 0.0 rx=1.4 bcn=0 [on:0 tx:0 rx:0 period:3018] from screen [on:0 period:1948883692] score=60
+12-14 16:16:53.430  5003  5029 I Wear_Controller: Wearable module requires a companion app to be installed.
+12-14 16:16:53.431  5003  5029 I WearableService: onCreate: Wearable Services not starting. Wear is not available on this device.
+12-14 16:16:53.461  5003  5028 W WearableService: onGetService: Wear is not available on this device.
+12-14 16:16:53.507  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:53.510  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:53.510  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:53.570  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:53.570  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:53.570  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:53.598  5472  5472 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@7b8d12a
+12-14 16:16:53.638   667   667 I system_server: AssetManager2(0x7b9d847c7558) locale list changing from [] to [en-US]
+12-14 16:16:53.639  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:53.641  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:53.643  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:53.645  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:53.653  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:53.660  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:53.667  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:53.671  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:53.671  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:53.680   667   667 W ServiceConnector.Impl: mayInterruptIfRunning not supported - ignoring
+12-14 16:16:53.683  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:53.683  3091  3091 D AugmentedAutofillService: onUnbind(): no proxy to destroy
+12-14 16:16:53.698  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:53.706  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:53.715  3091  3091 I AiAiAutofill: Created AiAiAugmentedAutofillService.
+12-14 16:16:53.719  3091  3091 D AugmentedAutofillService: handleOnConnected(): debug=true, verbose=false
+12-14 16:16:53.720  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:53.732  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:53.744  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:53.748  3091  3412 I AiAiAutofill: Disconnected AiAiAugmentedAutofillService.
+12-14 16:16:53.837  3091  3412 I AiAiAutofill: Connected AiAiAugmentedAutofillService.
+12-14 16:16:53.854  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:53.863  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:53.864  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:53.896  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:53.913  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:53.918  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:53.929  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:53.929  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:53.929  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:53.972  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:53.980  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:54.001  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:54.007  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:54.007  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:54.021  5003  5003 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.scheduler.ACTION_PROXY_SCHEDULE dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+12-14 16:16:54.069  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:54.070  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:54.090  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:54.126   667  2243 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10219, packageName = null, attributionTag = null, token = android.os.Binder@a6df88c, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-14 16:16:54.129  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:54.130  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:54.130  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:54.156   533   911 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-14 16:16:54.166  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@77d826 in: PAUSED
+12-14 16:16:54.167  5472  5472 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=in.balmitra.ai.MainActivity@77d826
+12-14 16:16:54.178  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:54.179  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:54.180  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:54.186   667  1048 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.202  5677  5695 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-14 16:16:54.205  5677  5695 I EGL_emulation: Opening libGLESv2_emulation.so
+12-14 16:16:54.214  1060  1184 D SplashScreenView: Build android.window.SplashScreenView{d769ac V.E...... ......ID 0,0-0,0}
+12-14 16:16:54.214  1060  1184 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-14 16:16:54.214  1060  1184 D SplashScreenView: Branding: view: android.view.View{4f29675 G.ED..... ......I. 0,0-0,0 #1020541 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-14 16:16:54.220   533   533 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-14 16:16:54.231  5677  5677 I almitra.ai.test: AssetManager2(0x7b9d84798118) locale list changing from [] to [en-US]
+12-14 16:16:54.241  5677  5695 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-14 16:16:54.274   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.275   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.292   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.293   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.294   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.295   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.295   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.296   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.297   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.298   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.299   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.301   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.302   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.302   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.304   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.304   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.306   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.306   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.306   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.306   457   480 I netd    : tetherGetStats() -> {[]} <0.65ms>
+12-14 16:16:54.306   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.307   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.307   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.312   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.312   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.313   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.313   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.313   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.313   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.313   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.314   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.319   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.320   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.321   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.323   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.323   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.325   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.326   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.326   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.327   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.328   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:54.371  5677  5677 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-14 16:16:54.390  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:54.391  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:54.392  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:54.393  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:54.395  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:54.398  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:54.399  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:54.571  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:54.572  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:54.572  2077  5816 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:54.580  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:54.649   667   718 I ActivityTaskManager: Displayed in.balmitra.ai.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +494ms
+12-14 16:16:54.651  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:54.708  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:54.712  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:54.713  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:54.748  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:54.749  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:54.749  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:54.769   533   911 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-14 16:16:54.783  1308  1308 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-14 16:16:54.822  1308  1308 D BaseDepthController: setSurface:
+12-14 16:16:54.822  1308  1308 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-14 16:16:54.822  1308  1308 D BaseDepthController: 	mBaseSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0x6ad030c
+12-14 16:16:54.893  1308  1308 D StatsLog: LAUNCHER_ONRESUME
+12-14 16:16:54.961  1060  1066 I ndroid.systemui: NativeAlloc concurrent mark compact GC freed 2690KB AllocSpace bytes, 5(100KB) LOS objects, 49% free, 21MB/42MB, paused 1.596ms,997us total 571.637ms
+12-14 16:16:54.976  1308  1328 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-14 16:16:54.988  5472  5472 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-14 16:16:55.004  3091  3164 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 16:16:55.004  3091  3164 I AiAiEcho: EchoTargets:
+12-14 16:16:55.004  3091  3164 I AiAiEcho: Filtered by AiAi flag check:
+12-14 16:16:55.004  3091  3164 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 16:16:55.005  3091  3164 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 16:16:55.017  3091  3164 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 16:16:55.030  1308  1308 D StateManager: createAtomicAnimation - fromState: Background, toState: Normal, partial trace:
+12-14 16:16:55.030  1308  1308 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:22)
+12-14 16:16:55.030  1308  1308 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:11)
+12-14 16:16:55.030  1308  1308 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:339)
+12-14 16:16:55.033  1308  1308 D b/311077782: LauncherAnimationRunner.setAnimation
+12-14 16:16:55.045  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:55.045  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:55.046  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:55.057  5472  5600 D HWUI    : endAllActiveAnimators on 0x7b9eb4834f10 (UnprojectedRipple) with handle 0x7b9ec47c2e50
+12-14 16:16:55.069  1308  1308 D SsBaseTemplateCard: No text view can be set up
+12-14 16:16:55.069  1308  1308 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:16:55.069  1308  1308 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:16:55.069  1308  1308 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:16:55.070  1308  1308 I SsBaseTemplateCard: Secondary card pane is null
+12-14 16:16:55.372  1308  1308 D WorkspaceRevealAnim: onAnimationEnd: workspace alpha = 1.0
+12-14 16:16:55.378  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:55.378  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:55.378  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:55.414  5677  5677 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-14 16:16:55.448  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:55.451   457   480 I netd    : tetherGetStats() -> {[]} <16.61ms>
+12-14 16:16:55.464  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:55.466  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:55.479  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:55.480  2077  5817 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:55.485  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@77d826 in: STOPPED
+12-14 16:16:55.487  2077  5782 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:55.490  2077  5785 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:55.499  5472  5472 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=in.balmitra.ai.MainActivity@77d826
+12-14 16:16:55.501  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:55.510  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:55.518  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:55.518  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:55.520  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:55.530  5677  5677 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Activity$$ExternalSyntheticLambda0@da61917
+12-14 16:16:55.535  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:55.536  5677  5677 D ViewRootImpl: Skipping stats log for color mode
+12-14 16:16:55.537  5472  5472 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Activity$$ExternalSyntheticLambda0@2bb9af1
+12-14 16:16:55.550  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@77d826 in: DESTROYED
+12-14 16:16:55.550  5472  5472 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-14 16:16:55.582  5472  5573 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@39d2576]
+12-14 16:16:55.584  5472  5472 D ViewRootImpl: Skipping stats log for color mode
+12-14 16:16:55.589  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:55.590  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:55.604  5003  5072 W .gms.persistent: Long monitor contention with owner highpool[1] (5054) at boolean android.os.MessageQueue.enqueueMessageLegacy(android.os.Message, long)(MessageQueue.java:1388) waiters=0 in boolean android.os.MessageQueue.enqueueMessageLegacy(android.os.Message, long) for 330ms
+12-14 16:16:55.614  1308  1308 D RecentsView: onTaskRemoved: 20, not handling task stack changes
+12-14 16:16:55.616  1308  1308 D RecentsView: onTaskRemoved: 20, not handling task stack changes
+12-14 16:16:55.624   667   971 D WifiNetworkSelector: Current connected network: 0
+12-14 16:16:55.625   667   971 V WifiConnectivityManager: No full band scan because current network is sufficient
+12-14 16:16:55.633  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:55.640  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:55.643  5472  5573 I TestRunner: finished: profileIsolationAndParentDeletionWork(in.balmitra.ai.DemoJourneyTest)

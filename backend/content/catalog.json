@@ -1,0 +1,3162 @@
+[
+  {
+    "key": "water_cycle",
+    "subject": "science",
+    "aliases": [
+      "water cycle",
+      "water_cycle",
+      "Water cycle",
+      "जल चक्र",
+      "जलचक्र"
+    ],
+    "translations": {
+      "en": {
+        "topic": "Water cycle",
+        "levels": {
+          "young": {
+            "status": "ok",
+            "topic": "Water cycle",
+            "subject": "science",
+            "language": "en",
+            "standard": 1,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "Let’s understand",
+                "body": "Imagine a little drop in a pond. The Sun warms it, and some water becomes invisible water vapour. High in the cooler sky, vapour becomes tiny drops that gather into clouds. When the drops grow heavy, rain falls. The water returns to ponds, rivers and soil. Our little drop can begin its journey again!"
+              }
+            ],
+            "example": "A cool lid above warm water gathers drops on its underside. Water vapour cools and condenses on the lid. Watch a safe kitchen example with an adult; never touch hot water.",
+            "recap": [
+              "The Sun powers evaporation.",
+              "Cooling causes condensation.",
+              "Rain and other precipitation return water to the ground."
+            ],
+            "speechText": "Water cycle Imagine a little drop in a pond. The Sun warms it, and some water becomes invisible water vapour. High in the cooler sky, vapour becomes tiny drops that gather into clouds. When the drops grow heavy, rain falls. The water returns to ponds, rivers and soil. Our little drop can begin its journey again! A cool lid above warm water gathers drops on its underside. Water vapour cools and condenses on the lid. Watch a safe kitchen example with an adult; never touch hot water. The Sun powers evaporation. Cooling causes condensation. Rain and other precipitation return water to the ground.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "What supplies much of the energy for evaporation?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "The Sun"
+                  },
+                  {
+                    "id": "b",
+                    "text": "The Moon"
+                  },
+                  {
+                    "id": "c",
+                    "text": "A rock"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "The Sun warms water and provides energy for evaporation."
+              },
+              {
+                "id": "q2",
+                "question": "What is condensation?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "Ice melting"
+                  },
+                  {
+                    "id": "b",
+                    "text": "Water vapour turning into liquid"
+                  },
+                  {
+                    "id": "c",
+                    "text": "Rain flowing downhill"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "Cooling water vapour can turn into tiny liquid droplets."
+              },
+              {
+                "id": "q3",
+                "question": "Which is precipitation?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "A dry leaf"
+                  },
+                  {
+                    "id": "b",
+                    "text": "A warm stone"
+                  },
+                  {
+                    "id": "c",
+                    "text": "Rain"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "Rain is water falling from clouds."
+              }
+            ]
+          },
+          "middle": {
+            "status": "ok",
+            "topic": "Water cycle",
+            "subject": "science",
+            "language": "en",
+            "standard": 5,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "Let’s understand",
+                "body": "The water cycle is the movement of water between the ground and the air. Energy from the Sun makes liquid water evaporate into water vapour. The vapour cools higher in the air and condenses into small liquid droplets. Many droplets together form a cloud. When droplets grow large enough, they fall as precipitation, such as rain. Water collects in rivers, lakes and oceans, or soaks into the ground. Plants also release water vapour from their leaves, a process called transpiration."
+              }
+            ],
+            "example": "A cool lid above warm water gathers drops on its underside. Water vapour cools and condenses on the lid. Watch a safe kitchen example with an adult; never touch hot water.",
+            "recap": [
+              "The Sun powers evaporation.",
+              "Cooling causes condensation.",
+              "Rain and other precipitation return water to the ground."
+            ],
+            "speechText": "Water cycle The water cycle is the movement of water between the ground and the air. Energy from the Sun makes liquid water evaporate into water vapour. The vapour cools higher in the air and condenses into small liquid droplets. Many droplets together form a cloud. When droplets grow large enough, they fall as precipitation, such as rain. Water collects in rivers, lakes and oceans, or soaks into the ground. Plants also release water vapour from their leaves, a process called transpiration. A cool lid above warm water gathers drops on its underside. Water vapour cools and condenses on the lid. Watch a safe kitchen example with an adult; never touch hot water. The Sun powers evaporation. Cooling causes condensation. Rain and other precipitation return water to the ground.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "What supplies much of the energy for evaporation?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "The Sun"
+                  },
+                  {
+                    "id": "b",
+                    "text": "The Moon"
+                  },
+                  {
+                    "id": "c",
+                    "text": "A rock"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "The Sun warms water and provides energy for evaporation."
+              },
+              {
+                "id": "q2",
+                "question": "What is condensation?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "Ice melting"
+                  },
+                  {
+                    "id": "b",
+                    "text": "Water vapour turning into liquid"
+                  },
+                  {
+                    "id": "c",
+                    "text": "Rain flowing downhill"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "Cooling water vapour can turn into tiny liquid droplets."
+              },
+              {
+                "id": "q3",
+                "question": "Which is precipitation?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "A dry leaf"
+                  },
+                  {
+                    "id": "b",
+                    "text": "A warm stone"
+                  },
+                  {
+                    "id": "c",
+                    "text": "Rain"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "Rain is water falling from clouds."
+              }
+            ]
+          },
+          "senior": {
+            "status": "ok",
+            "topic": "Water cycle",
+            "subject": "science",
+            "language": "en",
+            "standard": 10,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "Let’s understand",
+                "body": "The water cycle transfers water among the atmosphere, surface water and groundwater. Solar energy drives evaporation: molecules escape from a liquid surface as water vapour. Transpiration from plants adds more vapour. As moist air rises and cools, water vapour may reach saturation and condense on tiny airborne particles. Cloud droplets and ice crystals grow; sufficiently large particles fall as precipitation. Some precipitation flows over land as runoff, some infiltrates soil and may replenish groundwater, and some returns to the air. Gravity moves water downhill, while the Sun supplies much of the energy for its upward transfer."
+              },
+              {
+                "heading": "A closer look",
+                "body": "Evaporation is a change from liquid to gas; condensation is a change from gas to liquid. Clouds contain tiny liquid droplets or ice crystals, not just invisible vapour. The cycle has no single starting point. Water can remain in a store, such as a lake or underground, for very different lengths of time. Think of the cycle as connected pathways rather than a perfectly regular circle. In a simple water balance, incoming water minus outgoing water equals the change in stored water. These pathways explain why local rainfall, soil and vegetation affect water availability. Conserving water still matters: the existence of a cycle does not mean clean fresh water is unlimited."
+              }
+            ],
+            "example": "A cool lid above warm water gathers drops on its underside. Water vapour cools and condenses on the lid. Watch a safe kitchen example with an adult; never touch hot water.",
+            "recap": [
+              "The Sun powers evaporation.",
+              "Cooling causes condensation.",
+              "Rain and other precipitation return water to the ground."
+            ],
+            "speechText": "Water cycle The water cycle transfers water among the atmosphere, surface water and groundwater. Solar energy drives evaporation: molecules escape from a liquid surface as water vapour. Transpiration from plants adds more vapour. As moist air rises and cools, water vapour may reach saturation and condense on tiny airborne particles. Cloud droplets and ice crystals grow; sufficiently large particles fall as precipitation. Some precipitation flows over land as runoff, some infiltrates soil and may replenish groundwater, and some returns to the air. Gravity moves water downhill, while the Sun supplies much of the energy for its upward transfer. Evaporation is a change from liquid to gas; condensation is a change from gas to liquid. Clouds contain tiny liquid droplets or ice crystals, not just invisible vapour. The cycle has no single starting point. Water can remain in a store, such as a lake or underground, for very different lengths of time. Think of the cycle as connected pathways rather than a perfectly regular circle. In a simple water balance, incoming water minus outgoing water equals the change in stored water. These pathways explain why local rainfall, soil and vegetation affect water availability. Conserving water still matters: the existence of a cycle does not mean clean fresh water is unlimited. A cool lid above warm water gathers drops on its underside. Water vapour cools and condenses on the lid. Watch a safe kitchen example with an adult; never touch hot water. The Sun powers evaporation. Cooling causes condensation. Rain and other precipitation return water to the ground.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "What supplies much of the energy for evaporation?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "The Sun"
+                  },
+                  {
+                    "id": "b",
+                    "text": "The Moon"
+                  },
+                  {
+                    "id": "c",
+                    "text": "A rock"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "The Sun warms water and provides energy for evaporation."
+              },
+              {
+                "id": "q2",
+                "question": "What is condensation?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "Ice melting"
+                  },
+                  {
+                    "id": "b",
+                    "text": "Water vapour turning into liquid"
+                  },
+                  {
+                    "id": "c",
+                    "text": "Rain flowing downhill"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "Cooling water vapour can turn into tiny liquid droplets."
+              },
+              {
+                "id": "q3",
+                "question": "Which is precipitation?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "A dry leaf"
+                  },
+                  {
+                    "id": "b",
+                    "text": "A warm stone"
+                  },
+                  {
+                    "id": "c",
+                    "text": "Rain"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "Rain is water falling from clouds."
+              }
+            ]
+          }
+        },
+        "alternateExample": "A puddle becomes smaller on a sunny day even without boiling. Some liquid water has evaporated into the air. Later, water may return from clouds as rain."
+      },
+      "hi": {
+        "topic": "जल चक्र",
+        "levels": {
+          "young": {
+            "status": "ok",
+            "topic": "जल चक्र",
+            "subject": "science",
+            "language": "hi",
+            "standard": 1,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "आइए समझें",
+                "body": "कल्पना करो कि तालाब में एक छोटी बूँद है। सूरज की गरमी से कुछ पानी अदृश्य जलवाष्प बनता है। ऊपर ठंडी हवा में जलवाष्प छोटी बूँदों में बदलता है। ये मिलकर बादल बनाती हैं। बूँदें बड़ी होती हैं तो बारिश होती है। पानी फिर मिट्टी, नदियों और तालाबों में पहुँचता है। बूँद की यात्रा फिर शुरू हो सकती है!"
+              }
+            ],
+            "example": "गरम पानी के ऊपर रखे ठंडे ढक्कन पर बूँदें बनती हैं। जलवाष्प ठंडा होकर संघनित होता है। केवल किसी बड़े के साथ सुरक्षित उदाहरण देखें। गरम पानी न छुएँ।",
+            "recap": [
+              "सूरज की ऊर्जा से वाष्पीकरण होता है।",
+              "ठंडा होने पर संघनन होता है।",
+              "वर्षा पानी को धरती पर लौटाती है।"
+            ],
+            "speechText": "जल चक्र कल्पना करो कि तालाब में एक छोटी बूँद है। सूरज की गरमी से कुछ पानी अदृश्य जलवाष्प बनता है। ऊपर ठंडी हवा में जलवाष्प छोटी बूँदों में बदलता है। ये मिलकर बादल बनाती हैं। बूँदें बड़ी होती हैं तो बारिश होती है। पानी फिर मिट्टी, नदियों और तालाबों में पहुँचता है। बूँद की यात्रा फिर शुरू हो सकती है! गरम पानी के ऊपर रखे ठंडे ढक्कन पर बूँदें बनती हैं। जलवाष्प ठंडा होकर संघनित होता है। केवल किसी बड़े के साथ सुरक्षित उदाहरण देखें। गरम पानी न छुएँ। सूरज की ऊर्जा से वाष्पीकरण होता है। ठंडा होने पर संघनन होता है। वर्षा पानी को धरती पर लौटाती है।",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "वाष्पीकरण को ऊर्जा मुख्यतः कहाँ से मिलती है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "सूरज"
+                  },
+                  {
+                    "id": "b",
+                    "text": "चाँद"
+                  },
+                  {
+                    "id": "c",
+                    "text": "पत्थर"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "सूरज पानी को गरम करके वाष्पीकरण के लिए ऊर्जा देता है।"
+              },
+              {
+                "id": "q2",
+                "question": "संघनन क्या है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "बर्फ का पिघलना"
+                  },
+                  {
+                    "id": "b",
+                    "text": "जलवाष्प का तरल बनना"
+                  },
+                  {
+                    "id": "c",
+                    "text": "पानी का नीचे बहना"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "ठंडी जलवाष्प छोटी तरल बूँदों में बदल सकती है।"
+              },
+              {
+                "id": "q3",
+                "question": "वर्षण का उदाहरण कौन सा है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "सूखी पत्ती"
+                  },
+                  {
+                    "id": "b",
+                    "text": "गरम पत्थर"
+                  },
+                  {
+                    "id": "c",
+                    "text": "बारिश"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "बारिश बादलों से गिरने वाला पानी है।"
+              }
+            ]
+          },
+          "middle": {
+            "status": "ok",
+            "topic": "जल चक्र",
+            "subject": "science",
+            "language": "hi",
+            "standard": 5,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "आइए समझें",
+                "body": "जल चक्र धरती और हवा के बीच पानी की आवाजाही है। सूरज की ऊर्जा से पानी जलवाष्प बनकर उड़ता है। इसे वाष्पीकरण कहते हैं। ऊपर ठंडा होने पर जलवाष्प छोटी तरल बूँदों में बदलता है। इसे संघनन कहते हैं। अनेक बूँदें बादल बनाती हैं। बड़ी बूँदें बारिश के रूप में गिरती हैं। पानी नदियों और समुद्र में इकट्ठा होता है या मिट्टी में रिसता है। पौधों की पत्तियाँ भी जलवाष्प छोड़ती हैं। इसे वाष्पोत्सर्जन कहते हैं।"
+              }
+            ],
+            "example": "गरम पानी के ऊपर रखे ठंडे ढक्कन पर बूँदें बनती हैं। जलवाष्प ठंडा होकर संघनित होता है। केवल किसी बड़े के साथ सुरक्षित उदाहरण देखें। गरम पानी न छुएँ।",
+            "recap": [
+              "सूरज की ऊर्जा से वाष्पीकरण होता है।",
+              "ठंडा होने पर संघनन होता है।",
+              "वर्षा पानी को धरती पर लौटाती है।"
+            ],
+            "speechText": "जल चक्र जल चक्र धरती और हवा के बीच पानी की आवाजाही है। सूरज की ऊर्जा से पानी जलवाष्प बनकर उड़ता है। इसे वाष्पीकरण कहते हैं। ऊपर ठंडा होने पर जलवाष्प छोटी तरल बूँदों में बदलता है। इसे संघनन कहते हैं। अनेक बूँदें बादल बनाती हैं। बड़ी बूँदें बारिश के रूप में गिरती हैं। पानी नदियों और समुद्र में इकट्ठा होता है या मिट्टी में रिसता है। पौधों की पत्तियाँ भी जलवाष्प छोड़ती हैं। इसे वाष्पोत्सर्जन कहते हैं। गरम पानी के ऊपर रखे ठंडे ढक्कन पर बूँदें बनती हैं। जलवाष्प ठंडा होकर संघनित होता है। केवल किसी बड़े के साथ सुरक्षित उदाहरण देखें। गरम पानी न छुएँ। सूरज की ऊर्जा से वाष्पीकरण होता है। ठंडा होने पर संघनन होता है। वर्षा पानी को धरती पर लौटाती है।",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "वाष्पीकरण को ऊर्जा मुख्यतः कहाँ से मिलती है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "सूरज"
+                  },
+                  {
+                    "id": "b",
+                    "text": "चाँद"
+                  },
+                  {
+                    "id": "c",
+                    "text": "पत्थर"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "सूरज पानी को गरम करके वाष्पीकरण के लिए ऊर्जा देता है।"
+              },
+              {
+                "id": "q2",
+                "question": "संघनन क्या है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "बर्फ का पिघलना"
+                  },
+                  {
+                    "id": "b",
+                    "text": "जलवाष्प का तरल बनना"
+                  },
+                  {
+                    "id": "c",
+                    "text": "पानी का नीचे बहना"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "ठंडी जलवाष्प छोटी तरल बूँदों में बदल सकती है।"
+              },
+              {
+                "id": "q3",
+                "question": "वर्षण का उदाहरण कौन सा है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "सूखी पत्ती"
+                  },
+                  {
+                    "id": "b",
+                    "text": "गरम पत्थर"
+                  },
+                  {
+                    "id": "c",
+                    "text": "बारिश"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "बारिश बादलों से गिरने वाला पानी है।"
+              }
+            ]
+          },
+          "senior": {
+            "status": "ok",
+            "topic": "जल चक्र",
+            "subject": "science",
+            "language": "hi",
+            "standard": 10,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "आइए समझें",
+                "body": "जल चक्र वायुमंडल, सतही जल और भूजल के बीच पानी का स्थानांतरण है। सौर ऊर्जा वाष्पीकरण को चलाती है। द्रव की सतह से अणु जलवाष्प के रूप में निकलते हैं। पौधों का वाष्पोत्सर्जन भी हवा में नमी बढ़ाता है। नम हवा ऊपर जाकर ठंडी होती है। संतृप्ति के पास जलवाष्प हवा के सूक्ष्म कणों पर संघनित हो सकता है। बादलों की बूँदें और बर्फ के कण बढ़कर वर्षण के रूप में गिरते हैं। कुछ पानी सतह पर बहता है, कुछ मिट्टी में रिसकर भूजल भरता है और कुछ दोबारा हवा में जाता है। गुरुत्वाकर्षण पानी को नीचे ले जाता है।"
+              },
+              {
+                "heading": "थोड़ा विस्तार से",
+                "body": "वाष्पीकरण में द्रव गैस बनता है। संघनन में गैस द्रव बनती है। बादल केवल अदृश्य जलवाष्प नहीं, बल्कि छोटी बूँदों या बर्फ के कणों से बनते हैं। चक्र का कोई निश्चित शुरुआती स्थान नहीं है। पानी किसी तालाब या भूमिगत भंडार में अलग-अलग समय तक रह सकता है। यह एक नियमित गोला नहीं, जुड़े हुए रास्तों का जाल है। सरल जल संतुलन में आने वाला पानी घटा बाहर जाने वाला पानी, जमा पानी के बदलाव के बराबर है। मिट्टी, वनस्पति और स्थानीय वर्षा से पानी की उपलब्धता बदलती है। जल चक्र होने का अर्थ यह नहीं कि साफ़ मीठा पानी असीमित है।"
+              }
+            ],
+            "example": "गरम पानी के ऊपर रखे ठंडे ढक्कन पर बूँदें बनती हैं। जलवाष्प ठंडा होकर संघनित होता है। केवल किसी बड़े के साथ सुरक्षित उदाहरण देखें। गरम पानी न छुएँ।",
+            "recap": [
+              "सूरज की ऊर्जा से वाष्पीकरण होता है।",
+              "ठंडा होने पर संघनन होता है।",
+              "वर्षा पानी को धरती पर लौटाती है।"
+            ],
+            "speechText": "जल चक्र जल चक्र वायुमंडल, सतही जल और भूजल के बीच पानी का स्थानांतरण है। सौर ऊर्जा वाष्पीकरण को चलाती है। द्रव की सतह से अणु जलवाष्प के रूप में निकलते हैं। पौधों का वाष्पोत्सर्जन भी हवा में नमी बढ़ाता है। नम हवा ऊपर जाकर ठंडी होती है। संतृप्ति के पास जलवाष्प हवा के सूक्ष्म कणों पर संघनित हो सकता है। बादलों की बूँदें और बर्फ के कण बढ़कर वर्षण के रूप में गिरते हैं। कुछ पानी सतह पर बहता है, कुछ मिट्टी में रिसकर भूजल भरता है और कुछ दोबारा हवा में जाता है। गुरुत्वाकर्षण पानी को नीचे ले जाता है। वाष्पीकरण में द्रव गैस बनता है। संघनन में गैस द्रव बनती है। बादल केवल अदृश्य जलवाष्प नहीं, बल्कि छोटी बूँदों या बर्फ के कणों से बनते हैं। चक्र का कोई निश्चित शुरुआती स्थान नहीं है। पानी किसी तालाब या भूमिगत भंडार में अलग-अलग समय तक रह सकता है। यह एक नियमित गोला नहीं, जुड़े हुए रास्तों का जाल है। सरल जल संतुलन में आने वाला पानी घटा बाहर जाने वाला पानी, जमा पानी के बदलाव के बराबर है। मिट्टी, वनस्पति और स्थानीय वर्षा से पानी की उपलब्धता बदलती है। जल चक्र होने का अर्थ यह नहीं कि साफ़ मीठा पानी असीमित है। गरम पानी के ऊपर रखे ठंडे ढक्कन पर बूँदें बनती हैं। जलवाष्प ठंडा होकर संघनित होता है। केवल किसी बड़े के साथ सुरक्षित उदाहरण देखें। गरम पानी न छुएँ। सूरज की ऊर्जा से वाष्पीकरण होता है। ठंडा होने पर संघनन होता है। वर्षा पानी को धरती पर लौटाती है।",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "वाष्पीकरण को ऊर्जा मुख्यतः कहाँ से मिलती है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "सूरज"
+                  },
+                  {
+                    "id": "b",
+                    "text": "चाँद"
+                  },
+                  {
+                    "id": "c",
+                    "text": "पत्थर"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "सूरज पानी को गरम करके वाष्पीकरण के लिए ऊर्जा देता है।"
+              },
+              {
+                "id": "q2",
+                "question": "संघनन क्या है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "बर्फ का पिघलना"
+                  },
+                  {
+                    "id": "b",
+                    "text": "जलवाष्प का तरल बनना"
+                  },
+                  {
+                    "id": "c",
+                    "text": "पानी का नीचे बहना"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "ठंडी जलवाष्प छोटी तरल बूँदों में बदल सकती है।"
+              },
+              {
+                "id": "q3",
+                "question": "वर्षण का उदाहरण कौन सा है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "सूखी पत्ती"
+                  },
+                  {
+                    "id": "b",
+                    "text": "गरम पत्थर"
+                  },
+                  {
+                    "id": "c",
+                    "text": "बारिश"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "बारिश बादलों से गिरने वाला पानी है।"
+              }
+            ]
+          }
+        },
+        "alternateExample": "धूप में बिना उबले भी पानी का गड्ढा छोटा हो जाता है। कुछ पानी वाष्प बनकर हवा में जाता है। बाद में बादलों से बारिश हो सकती है।"
+      },
+      "mr": {
+        "topic": "जलचक्र",
+        "levels": {
+          "young": {
+            "status": "ok",
+            "topic": "जलचक्र",
+            "subject": "science",
+            "language": "mr",
+            "standard": 1,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "समजून घेऊया",
+                "body": "कल्पना कर, तळ्यात पाण्याचा एक थेंब आहे. सूर्याच्या उष्णतेने काही पाण्याची अदृश्य वाफ होते. वरच्या थंड हवेत वाफेचे छोटे थेंब बनतात. ते एकत्र येऊन ढग बनवतात. थेंब मोठे झाले की पाऊस पडतो. पाणी पुन्हा माती, नद्या आणि तळ्यांत जाते. आपल्या थेंबाचा प्रवास पुन्हा सुरू होऊ शकतो!"
+              }
+            ],
+            "example": "गरम पाण्यावरच्या थंड झाकणावर थेंब जमा होतात. वाफ थंड होऊन संघनित होते. हा सुरक्षित अनुभव मोठ्यांच्या मदतीनेच पाहा. गरम पाण्याला हात लावू नका.",
+            "recap": [
+              "सूर्याच्या ऊर्जेमुळे बाष्पीभवन होते.",
+              "थंड झाल्यावर संघनन होते.",
+              "पाऊस पाणी जमिनीवर परत आणतो."
+            ],
+            "speechText": "जलचक्र कल्पना कर, तळ्यात पाण्याचा एक थेंब आहे. सूर्याच्या उष्णतेने काही पाण्याची अदृश्य वाफ होते. वरच्या थंड हवेत वाफेचे छोटे थेंब बनतात. ते एकत्र येऊन ढग बनवतात. थेंब मोठे झाले की पाऊस पडतो. पाणी पुन्हा माती, नद्या आणि तळ्यांत जाते. आपल्या थेंबाचा प्रवास पुन्हा सुरू होऊ शकतो! गरम पाण्यावरच्या थंड झाकणावर थेंब जमा होतात. वाफ थंड होऊन संघनित होते. हा सुरक्षित अनुभव मोठ्यांच्या मदतीनेच पाहा. गरम पाण्याला हात लावू नका. सूर्याच्या ऊर्जेमुळे बाष्पीभवन होते. थंड झाल्यावर संघनन होते. पाऊस पाणी जमिनीवर परत आणतो.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "बाष्पीभवनासाठी मुख्य ऊर्जा कोण देतो?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "सूर्य"
+                  },
+                  {
+                    "id": "b",
+                    "text": "चंद्र"
+                  },
+                  {
+                    "id": "c",
+                    "text": "दगड"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "सूर्य पाण्याला उष्णता देऊन बाष्पीभवनासाठी ऊर्जा पुरवतो."
+              },
+              {
+                "id": "q2",
+                "question": "संघनन म्हणजे काय?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "बर्फ वितळणे"
+                  },
+                  {
+                    "id": "b",
+                    "text": "वाफेचे पाण्यात रूपांतर"
+                  },
+                  {
+                    "id": "c",
+                    "text": "पाणी उतारावर वाहणे"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "थंड झालेल्या वाफेचे छोटे द्रव थेंब होऊ शकतात."
+              },
+              {
+                "id": "q3",
+                "question": "वर्षावाचे उदाहरण कोणते?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "वाळलेले पान"
+                  },
+                  {
+                    "id": "b",
+                    "text": "गरम दगड"
+                  },
+                  {
+                    "id": "c",
+                    "text": "पाऊस"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "पाऊस म्हणजे ढगांतून खाली पडणारे पाणी."
+              }
+            ]
+          },
+          "middle": {
+            "status": "ok",
+            "topic": "जलचक्र",
+            "subject": "science",
+            "language": "mr",
+            "standard": 5,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "समजून घेऊया",
+                "body": "जलचक्र म्हणजे जमीन आणि हवा यांच्यात होणारा पाण्याचा प्रवास. सूर्याच्या ऊर्जेमुळे पाण्याची वाफ होते. याला बाष्पीभवन म्हणतात. वर गेल्यावर वाफ थंड होते आणि तिचे लहान थेंब बनतात. याला संघनन म्हणतात. अनेक थेंब मिळून ढग बनतो. मोठे थेंब पावसाच्या रूपाने खाली पडतात. पाणी नद्या, तळी आणि समुद्रात साठते किंवा मातीत मुरते. झाडांच्या पानांतूनही वाफ बाहेर पडते. याला बाष्पोत्सर्जन म्हणतात."
+              }
+            ],
+            "example": "गरम पाण्यावरच्या थंड झाकणावर थेंब जमा होतात. वाफ थंड होऊन संघनित होते. हा सुरक्षित अनुभव मोठ्यांच्या मदतीनेच पाहा. गरम पाण्याला हात लावू नका.",
+            "recap": [
+              "सूर्याच्या ऊर्जेमुळे बाष्पीभवन होते.",
+              "थंड झाल्यावर संघनन होते.",
+              "पाऊस पाणी जमिनीवर परत आणतो."
+            ],
+            "speechText": "जलचक्र जलचक्र म्हणजे जमीन आणि हवा यांच्यात होणारा पाण्याचा प्रवास. सूर्याच्या ऊर्जेमुळे पाण्याची वाफ होते. याला बाष्पीभवन म्हणतात. वर गेल्यावर वाफ थंड होते आणि तिचे लहान थेंब बनतात. याला संघनन म्हणतात. अनेक थेंब मिळून ढग बनतो. मोठे थेंब पावसाच्या रूपाने खाली पडतात. पाणी नद्या, तळी आणि समुद्रात साठते किंवा मातीत मुरते. झाडांच्या पानांतूनही वाफ बाहेर पडते. याला बाष्पोत्सर्जन म्हणतात. गरम पाण्यावरच्या थंड झाकणावर थेंब जमा होतात. वाफ थंड होऊन संघनित होते. हा सुरक्षित अनुभव मोठ्यांच्या मदतीनेच पाहा. गरम पाण्याला हात लावू नका. सूर्याच्या ऊर्जेमुळे बाष्पीभवन होते. थंड झाल्यावर संघनन होते. पाऊस पाणी जमिनीवर परत आणतो.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "बाष्पीभवनासाठी मुख्य ऊर्जा कोण देतो?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "सूर्य"
+                  },
+                  {
+                    "id": "b",
+                    "text": "चंद्र"
+                  },
+                  {
+                    "id": "c",
+                    "text": "दगड"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "सूर्य पाण्याला उष्णता देऊन बाष्पीभवनासाठी ऊर्जा पुरवतो."
+              },
+              {
+                "id": "q2",
+                "question": "संघनन म्हणजे काय?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "बर्फ वितळणे"
+                  },
+                  {
+                    "id": "b",
+                    "text": "वाफेचे पाण्यात रूपांतर"
+                  },
+                  {
+                    "id": "c",
+                    "text": "पाणी उतारावर वाहणे"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "थंड झालेल्या वाफेचे छोटे द्रव थेंब होऊ शकतात."
+              },
+              {
+                "id": "q3",
+                "question": "वर्षावाचे उदाहरण कोणते?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "वाळलेले पान"
+                  },
+                  {
+                    "id": "b",
+                    "text": "गरम दगड"
+                  },
+                  {
+                    "id": "c",
+                    "text": "पाऊस"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "पाऊस म्हणजे ढगांतून खाली पडणारे पाणी."
+              }
+            ]
+          },
+          "senior": {
+            "status": "ok",
+            "topic": "जलचक्र",
+            "subject": "science",
+            "language": "mr",
+            "standard": 10,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "समजून घेऊया",
+                "body": "जलचक्रातून वातावरण, भूपृष्ठावरील पाणी आणि भूजल यांच्यात पाण्याचे स्थानांतरण होते. सौर ऊर्जा बाष्पीभवन घडवते. द्रवाच्या पृष्ठभागावरून रेणू वाफेच्या रूपाने बाहेर पडतात. वनस्पतींच्या बाष्पोत्सर्जनातूनही हवा ओलसर होते. ओलसर हवा वर जाऊन थंड होते. संपृक्ततेजवळ वाफेचे सूक्ष्म कणांभोवती संघनन होऊ शकते. ढगांतील थेंब आणि हिमकण मोठे होऊन वर्षावाच्या रूपाने खाली पडतात. काही पाणी पृष्ठभागावरून वाहते, काही मातीत मुरून भूजलात जाते आणि काही पुन्हा हवेत जाते. गुरुत्वाकर्षण पाणी खाली खेचते."
+              },
+              {
+                "heading": "थोडे सविस्तर",
+                "body": "बाष्पीभवनात द्रवाचे वायूत रूपांतर होते. संघननात वायूचा द्रव होतो. ढग फक्त अदृश्य वाफेचे नसतात; त्यांत सूक्ष्म थेंब किंवा हिमकण असतात. जलचक्राला एकच सुरुवात नसते. पाणी तळ्यात किंवा भूगर्भात वेगवेगळ्या कालावधीसाठी राहू शकते. हे एक नियमित वर्तुळ नसून जोडलेल्या मार्गांचे जाळे आहे. साध्या जलसंतुलनात आलेले पाणी वजा बाहेर गेलेले पाणी म्हणजे साठ्यातील बदल. माती, वनस्पती आणि स्थानिक पावसामुळे पाण्याची उपलब्धता बदलते. जलचक्र आहे म्हणजे स्वच्छ गोडे पाणी अमर्याद आहे असे नाही. पाणी जपणे आवश्यक आहे."
+              }
+            ],
+            "example": "गरम पाण्यावरच्या थंड झाकणावर थेंब जमा होतात. वाफ थंड होऊन संघनित होते. हा सुरक्षित अनुभव मोठ्यांच्या मदतीनेच पाहा. गरम पाण्याला हात लावू नका.",
+            "recap": [
+              "सूर्याच्या ऊर्जेमुळे बाष्पीभवन होते.",
+              "थंड झाल्यावर संघनन होते.",
+              "पाऊस पाणी जमिनीवर परत आणतो."
+            ],
+            "speechText": "जलचक्र जलचक्रातून वातावरण, भूपृष्ठावरील पाणी आणि भूजल यांच्यात पाण्याचे स्थानांतरण होते. सौर ऊर्जा बाष्पीभवन घडवते. द्रवाच्या पृष्ठभागावरून रेणू वाफेच्या रूपाने बाहेर पडतात. वनस्पतींच्या बाष्पोत्सर्जनातूनही हवा ओलसर होते. ओलसर हवा वर जाऊन थंड होते. संपृक्ततेजवळ वाफेचे सूक्ष्म कणांभोवती संघनन होऊ शकते. ढगांतील थेंब आणि हिमकण मोठे होऊन वर्षावाच्या रूपाने खाली पडतात. काही पाणी पृष्ठभागावरून वाहते, काही मातीत मुरून भूजलात जाते आणि काही पुन्हा हवेत जाते. गुरुत्वाकर्षण पाणी खाली खेचते. बाष्पीभवनात द्रवाचे वायूत रूपांतर होते. संघननात वायूचा द्रव होतो. ढग फक्त अदृश्य वाफेचे नसतात; त्यांत सूक्ष्म थेंब किंवा हिमकण असतात. जलचक्राला एकच सुरुवात नसते. पाणी तळ्यात किंवा भूगर्भात वेगवेगळ्या कालावधीसाठी राहू शकते. हे एक नियमित वर्तुळ नसून जोडलेल्या मार्गांचे जाळे आहे. साध्या जलसंतुलनात आलेले पाणी वजा बाहेर गेलेले पाणी म्हणजे साठ्यातील बदल. माती, वनस्पती आणि स्थानिक पावसामुळे पाण्याची उपलब्धता बदलते. जलचक्र आहे म्हणजे स्वच्छ गोडे पाणी अमर्याद आहे असे नाही. पाणी जपणे आवश्यक आहे. गरम पाण्यावरच्या थंड झाकणावर थेंब जमा होतात. वाफ थंड होऊन संघनित होते. हा सुरक्षित अनुभव मोठ्यांच्या मदतीनेच पाहा. गरम पाण्याला हात लावू नका. सूर्याच्या ऊर्जेमुळे बाष्पीभवन होते. थंड झाल्यावर संघनन होते. पाऊस पाणी जमिनीवर परत आणतो.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "बाष्पीभवनासाठी मुख्य ऊर्जा कोण देतो?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "सूर्य"
+                  },
+                  {
+                    "id": "b",
+                    "text": "चंद्र"
+                  },
+                  {
+                    "id": "c",
+                    "text": "दगड"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "सूर्य पाण्याला उष्णता देऊन बाष्पीभवनासाठी ऊर्जा पुरवतो."
+              },
+              {
+                "id": "q2",
+                "question": "संघनन म्हणजे काय?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "बर्फ वितळणे"
+                  },
+                  {
+                    "id": "b",
+                    "text": "वाफेचे पाण्यात रूपांतर"
+                  },
+                  {
+                    "id": "c",
+                    "text": "पाणी उतारावर वाहणे"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "थंड झालेल्या वाफेचे छोटे द्रव थेंब होऊ शकतात."
+              },
+              {
+                "id": "q3",
+                "question": "वर्षावाचे उदाहरण कोणते?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "वाळलेले पान"
+                  },
+                  {
+                    "id": "b",
+                    "text": "गरम दगड"
+                  },
+                  {
+                    "id": "c",
+                    "text": "पाऊस"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "पाऊस म्हणजे ढगांतून खाली पडणारे पाणी."
+              }
+            ]
+          }
+        },
+        "alternateExample": "उन्हात न उकळताही डबक्यातील पाणी कमी होते. काही पाण्याची वाफ हवेत जाते. नंतर ढगांतून पाऊस पडू शकतो."
+      }
+    }
+  },
+  {
+    "key": "fractions",
+    "subject": "math",
+    "aliases": [
+      "fractions",
+      "fractions",
+      "Fractions",
+      "भिन्न",
+      "अपूर्णांक"
+    ],
+    "translations": {
+      "en": {
+        "topic": "Fractions",
+        "levels": {
+          "young": {
+            "status": "ok",
+            "topic": "Fractions",
+            "subject": "math",
+            "language": "en",
+            "standard": 1,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "Let’s understand",
+                "body": "Mitra shares a roti with a friend. They cut it into two equal pieces. Each gets one half. A fraction names equal parts of a whole. In 1/2, the 2 tells us there are two equal parts. The 1 tells us we chose one part. The pieces must be equal for each piece to be a half!"
+              }
+            ],
+            "example": "Cut a paper rectangle into four equal areas and shade three. The shaded amount is 3/4. If you shade one more quarter, you have 4/4, or one whole.",
+            "recap": [
+              "Parts must be equal.",
+              "The denominator names the number of equal parts.",
+              "Use a common denominator when adding unlike fractions."
+            ],
+            "speechText": "Fractions Mitra shares a roti with a friend. They cut it into two equal pieces. Each gets one half. A fraction names equal parts of a whole. In 1/2, the 2 tells us there are two equal parts. The 1 tells us we chose one part. The pieces must be equal for each piece to be a half! Cut a paper rectangle into four equal areas and shade three. The shaded amount is 3/4. If you shade one more quarter, you have 4/4, or one whole. Parts must be equal. The denominator names the number of equal parts. Use a common denominator when adding unlike fractions.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "One of two equal parts is…",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "One half"
+                  },
+                  {
+                    "id": "b",
+                    "text": "One third"
+                  },
+                  {
+                    "id": "c",
+                    "text": "One fourth"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "One out of two equal parts is 1/2."
+              },
+              {
+                "id": "q2",
+                "question": "In 3/4, which number is the denominator?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "3"
+                  },
+                  {
+                    "id": "b",
+                    "text": "4"
+                  },
+                  {
+                    "id": "c",
+                    "text": "7"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "The denominator is 4: four equal parts form the whole."
+              },
+              {
+                "id": "q3",
+                "question": "What is 1/4 + 2/4?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "3/8"
+                  },
+                  {
+                    "id": "b",
+                    "text": "2/4"
+                  },
+                  {
+                    "id": "c",
+                    "text": "3/4"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "Add the numerators because both fractions count quarters: 1 + 2 = 3."
+              }
+            ]
+          },
+          "middle": {
+            "status": "ok",
+            "topic": "Fractions",
+            "subject": "math",
+            "language": "en",
+            "standard": 5,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "Let’s understand",
+                "body": "A fraction represents a number of equal parts. The denominator, below the line, tells how many equal parts form the whole. The numerator, above the line, tells how many parts we mean. For 3/4, split one whole into four equal parts and select three. Equivalent fractions name the same amount: 1/2 = 2/4. To add fractions with the same denominator, add the numerators and keep that denominator. For example, 1/4 + 2/4 = 3/4. Always compare parts of the same-sized whole."
+              }
+            ],
+            "example": "Cut a paper rectangle into four equal areas and shade three. The shaded amount is 3/4. If you shade one more quarter, you have 4/4, or one whole.",
+            "recap": [
+              "Parts must be equal.",
+              "The denominator names the number of equal parts.",
+              "Use a common denominator when adding unlike fractions."
+            ],
+            "speechText": "Fractions A fraction represents a number of equal parts. The denominator, below the line, tells how many equal parts form the whole. The numerator, above the line, tells how many parts we mean. For 3/4, split one whole into four equal parts and select three. Equivalent fractions name the same amount: 1/2 = 2/4. To add fractions with the same denominator, add the numerators and keep that denominator. For example, 1/4 + 2/4 = 3/4. Always compare parts of the same-sized whole. Cut a paper rectangle into four equal areas and shade three. The shaded amount is 3/4. If you shade one more quarter, you have 4/4, or one whole. Parts must be equal. The denominator names the number of equal parts. Use a common denominator when adding unlike fractions.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "One of two equal parts is…",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "One half"
+                  },
+                  {
+                    "id": "b",
+                    "text": "One third"
+                  },
+                  {
+                    "id": "c",
+                    "text": "One fourth"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "One out of two equal parts is 1/2."
+              },
+              {
+                "id": "q2",
+                "question": "In 3/4, which number is the denominator?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "3"
+                  },
+                  {
+                    "id": "b",
+                    "text": "4"
+                  },
+                  {
+                    "id": "c",
+                    "text": "7"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "The denominator is 4: four equal parts form the whole."
+              },
+              {
+                "id": "q3",
+                "question": "What is 1/4 + 2/4?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "3/8"
+                  },
+                  {
+                    "id": "b",
+                    "text": "2/4"
+                  },
+                  {
+                    "id": "c",
+                    "text": "3/4"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "Add the numerators because both fractions count quarters: 1 + 2 = 3."
+              }
+            ]
+          },
+          "senior": {
+            "status": "ok",
+            "topic": "Fractions",
+            "subject": "math",
+            "language": "en",
+            "standard": 10,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "Let’s understand",
+                "body": "A fraction a/b represents the quotient of a and b, where b is not zero. It can name a part of a whole, a measurement, a ratio or a point on a number line. Multiplying numerator and denominator by the same nonzero number preserves the fraction’s value. Thus 2/3 = 4/6. To add fractions with different denominators, first express them using a common denominator. For 1/2 + 1/3, use sixths: 3/6 + 2/6 = 5/6. A common denominator does not have to be the least one, but using the least often keeps the numbers smaller."
+              },
+              {
+                "heading": "A closer look",
+                "body": "The denominator describes the unit being counted. Thirds and halves are different units, so we cannot simply add their counts and denominators. When comparing positive fractions, draw a number line or use equivalent fractions with a common denominator. Simplify by dividing numerator and denominator by a common factor. For example, 6/8 = 3/4 after dividing each by 2. A denominator of zero is undefined because division by zero does not assign a unique ordinary number. Check that an answer is reasonable: adding two positive fractions must give a result greater than either addend. In our example, five sixths is greater than both one half and one third, but less than one whole."
+              }
+            ],
+            "example": "Cut a paper rectangle into four equal areas and shade three. The shaded amount is 3/4. If you shade one more quarter, you have 4/4, or one whole.",
+            "recap": [
+              "Parts must be equal.",
+              "The denominator names the number of equal parts.",
+              "Use a common denominator when adding unlike fractions."
+            ],
+            "speechText": "Fractions A fraction a/b represents the quotient of a and b, where b is not zero. It can name a part of a whole, a measurement, a ratio or a point on a number line. Multiplying numerator and denominator by the same nonzero number preserves the fraction’s value. Thus 2/3 = 4/6. To add fractions with different denominators, first express them using a common denominator. For 1/2 + 1/3, use sixths: 3/6 + 2/6 = 5/6. A common denominator does not have to be the least one, but using the least often keeps the numbers smaller. The denominator describes the unit being counted. Thirds and halves are different units, so we cannot simply add their counts and denominators. When comparing positive fractions, draw a number line or use equivalent fractions with a common denominator. Simplify by dividing numerator and denominator by a common factor. For example, 6/8 = 3/4 after dividing each by 2. A denominator of zero is undefined because division by zero does not assign a unique ordinary number. Check that an answer is reasonable: adding two positive fractions must give a result greater than either addend. In our example, five sixths is greater than both one half and one third, but less than one whole. Cut a paper rectangle into four equal areas and shade three. The shaded amount is 3/4. If you shade one more quarter, you have 4/4, or one whole. Parts must be equal. The denominator names the number of equal parts. Use a common denominator when adding unlike fractions.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "One of two equal parts is…",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "One half"
+                  },
+                  {
+                    "id": "b",
+                    "text": "One third"
+                  },
+                  {
+                    "id": "c",
+                    "text": "One fourth"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "One out of two equal parts is 1/2."
+              },
+              {
+                "id": "q2",
+                "question": "In 3/4, which number is the denominator?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "3"
+                  },
+                  {
+                    "id": "b",
+                    "text": "4"
+                  },
+                  {
+                    "id": "c",
+                    "text": "7"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "The denominator is 4: four equal parts form the whole."
+              },
+              {
+                "id": "q3",
+                "question": "What is 1/4 + 2/4?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "3/8"
+                  },
+                  {
+                    "id": "b",
+                    "text": "2/4"
+                  },
+                  {
+                    "id": "c",
+                    "text": "3/4"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "Add the numerators because both fractions count quarters: 1 + 2 = 3."
+              }
+            ]
+          }
+        },
+        "alternateExample": "Eight equal paper strips form a whole set. Selecting four means 4/8 of the set, which is the same proportion as 1/2."
+      },
+      "hi": {
+        "topic": "भिन्न",
+        "levels": {
+          "young": {
+            "status": "ok",
+            "topic": "भिन्न",
+            "subject": "math",
+            "language": "hi",
+            "standard": 1,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "आइए समझें",
+                "body": "मित्रा ने एक रोटी दोस्त के साथ बाँटी। रोटी के दो बराबर टुकड़े किए। हर एक को आधी रोटी मिली। भिन्न किसी पूरे के बराबर भाग बताता है। 1/2 में 2 बताता है कि पूरे के दो बराबर भाग हैं। 1 बताता है कि हमने एक भाग लिया। आधा होने के लिए दोनों टुकड़े बराबर होने चाहिए!"
+              }
+            ],
+            "example": "कागज़ का आयत चार बराबर क्षेत्रों में बाँटें। तीन रंगें। रंगा भाग 3/4 है। एक चौथाई और रंगेंगे तो 4/4 यानी पूरा होगा।",
+            "recap": [
+              "भाग बराबर होने चाहिए।",
+              "हर कुल बराबर भागों की संख्या बताता है।",
+              "अलग हर वाले भिन्न जोड़ने से पहले समान हर बनाएँ।"
+            ],
+            "speechText": "भिन्न मित्रा ने एक रोटी दोस्त के साथ बाँटी। रोटी के दो बराबर टुकड़े किए। हर एक को आधी रोटी मिली। भिन्न किसी पूरे के बराबर भाग बताता है। 1/2 में 2 बताता है कि पूरे के दो बराबर भाग हैं। 1 बताता है कि हमने एक भाग लिया। आधा होने के लिए दोनों टुकड़े बराबर होने चाहिए! कागज़ का आयत चार बराबर क्षेत्रों में बाँटें। तीन रंगें। रंगा भाग 3/4 है। एक चौथाई और रंगेंगे तो 4/4 यानी पूरा होगा। भाग बराबर होने चाहिए। हर कुल बराबर भागों की संख्या बताता है। अलग हर वाले भिन्न जोड़ने से पहले समान हर बनाएँ।",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "दो बराबर भागों में से एक क्या है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "आधा"
+                  },
+                  {
+                    "id": "b",
+                    "text": "एक तिहाई"
+                  },
+                  {
+                    "id": "c",
+                    "text": "एक चौथाई"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "दो बराबर भागों में से एक को 1/2 कहते हैं।"
+              },
+              {
+                "id": "q2",
+                "question": "3/4 में हर कौन है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "3"
+                  },
+                  {
+                    "id": "b",
+                    "text": "4"
+                  },
+                  {
+                    "id": "c",
+                    "text": "7"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "हर 4 है: पूरे में चार बराबर भाग हैं।"
+              },
+              {
+                "id": "q3",
+                "question": "1/4 + 2/4 कितना है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "3/8"
+                  },
+                  {
+                    "id": "b",
+                    "text": "2/4"
+                  },
+                  {
+                    "id": "c",
+                    "text": "3/4"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "चौथाई भाग गिन रहे हैं। 1 + 2 = 3, इसलिए 3/4।"
+              }
+            ]
+          },
+          "middle": {
+            "status": "ok",
+            "topic": "भिन्न",
+            "subject": "math",
+            "language": "hi",
+            "standard": 5,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "आइए समझें",
+                "body": "भिन्न बराबर भागों की संख्या बताता है। नीचे की संख्या हर कहलाती है। वह बताती है कि पूरे में कितने बराबर भाग हैं। ऊपर की संख्या अंश है। वह चुने गए भाग बताती है। 3/4 के लिए पूरे के चार बराबर भाग करके तीन चुनते हैं। तुल्य भिन्न समान मात्रा बताते हैं: 1/2 = 2/4। समान हर वाले भिन्न जोड़ते समय अंश जोड़ते हैं और हर वही रखते हैं। जैसे 1/4 + 2/4 = 3/4। तुलना में पूरा समान आकार का होना चाहिए।"
+              }
+            ],
+            "example": "कागज़ का आयत चार बराबर क्षेत्रों में बाँटें। तीन रंगें। रंगा भाग 3/4 है। एक चौथाई और रंगेंगे तो 4/4 यानी पूरा होगा।",
+            "recap": [
+              "भाग बराबर होने चाहिए।",
+              "हर कुल बराबर भागों की संख्या बताता है।",
+              "अलग हर वाले भिन्न जोड़ने से पहले समान हर बनाएँ।"
+            ],
+            "speechText": "भिन्न भिन्न बराबर भागों की संख्या बताता है। नीचे की संख्या हर कहलाती है। वह बताती है कि पूरे में कितने बराबर भाग हैं। ऊपर की संख्या अंश है। वह चुने गए भाग बताती है। 3/4 के लिए पूरे के चार बराबर भाग करके तीन चुनते हैं। तुल्य भिन्न समान मात्रा बताते हैं: 1/2 = 2/4। समान हर वाले भिन्न जोड़ते समय अंश जोड़ते हैं और हर वही रखते हैं। जैसे 1/4 + 2/4 = 3/4। तुलना में पूरा समान आकार का होना चाहिए। कागज़ का आयत चार बराबर क्षेत्रों में बाँटें। तीन रंगें। रंगा भाग 3/4 है। एक चौथाई और रंगेंगे तो 4/4 यानी पूरा होगा। भाग बराबर होने चाहिए। हर कुल बराबर भागों की संख्या बताता है। अलग हर वाले भिन्न जोड़ने से पहले समान हर बनाएँ।",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "दो बराबर भागों में से एक क्या है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "आधा"
+                  },
+                  {
+                    "id": "b",
+                    "text": "एक तिहाई"
+                  },
+                  {
+                    "id": "c",
+                    "text": "एक चौथाई"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "दो बराबर भागों में से एक को 1/2 कहते हैं।"
+              },
+              {
+                "id": "q2",
+                "question": "3/4 में हर कौन है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "3"
+                  },
+                  {
+                    "id": "b",
+                    "text": "4"
+                  },
+                  {
+                    "id": "c",
+                    "text": "7"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "हर 4 है: पूरे में चार बराबर भाग हैं।"
+              },
+              {
+                "id": "q3",
+                "question": "1/4 + 2/4 कितना है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "3/8"
+                  },
+                  {
+                    "id": "b",
+                    "text": "2/4"
+                  },
+                  {
+                    "id": "c",
+                    "text": "3/4"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "चौथाई भाग गिन रहे हैं। 1 + 2 = 3, इसलिए 3/4।"
+              }
+            ]
+          },
+          "senior": {
+            "status": "ok",
+            "topic": "भिन्न",
+            "subject": "math",
+            "language": "hi",
+            "standard": 10,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "आइए समझें",
+                "body": "भिन्न a/b का अर्थ a को b से भाग देना है, जहाँ b शून्य नहीं है। भिन्न पूरे का भाग, माप, अनुपात या संख्या रेखा पर स्थान बता सकता है। अंश और हर दोनों को एक ही अशून्य संख्या से गुणा करने पर मान नहीं बदलता। इसलिए 2/3 = 4/6। अलग हर वाले भिन्न जोड़ने के लिए पहले समान हर बनाते हैं। 1/2 + 1/3 के लिए छठे भाग लें: 3/6 + 2/6 = 5/6। सबसे छोटा समान हर लेने से अक्सर गणना सरल रहती है।"
+              },
+              {
+                "heading": "थोड़ा विस्तार से",
+                "body": "हर उस इकाई को बताता है जिसे गिन रहे हैं। आधे और तिहाई अलग इकाइयाँ हैं। इसलिए अंश और हर सीधे जोड़ना सही नहीं है। धनात्मक भिन्नों की तुलना संख्या रेखा या समान हर से कर सकते हैं। अंश और हर को समान गुणनखंड से भाग देकर सरल करें। 6/8 = 3/4 क्योंकि दोनों को 2 से भाग दिया। शून्य हर वाला भिन्न परिभाषित नहीं है। उत्तर की जाँच करें: दो धनात्मक भिन्नों का जोड़ दोनों में से प्रत्येक से बड़ा होगा। पाँच छठा, आधे और एक तिहाई दोनों से बड़ा है, लेकिन एक पूरे से छोटा है।"
+              }
+            ],
+            "example": "कागज़ का आयत चार बराबर क्षेत्रों में बाँटें। तीन रंगें। रंगा भाग 3/4 है। एक चौथाई और रंगेंगे तो 4/4 यानी पूरा होगा।",
+            "recap": [
+              "भाग बराबर होने चाहिए।",
+              "हर कुल बराबर भागों की संख्या बताता है।",
+              "अलग हर वाले भिन्न जोड़ने से पहले समान हर बनाएँ।"
+            ],
+            "speechText": "भिन्न भिन्न a/b का अर्थ a को b से भाग देना है, जहाँ b शून्य नहीं है। भिन्न पूरे का भाग, माप, अनुपात या संख्या रेखा पर स्थान बता सकता है। अंश और हर दोनों को एक ही अशून्य संख्या से गुणा करने पर मान नहीं बदलता। इसलिए 2/3 = 4/6। अलग हर वाले भिन्न जोड़ने के लिए पहले समान हर बनाते हैं। 1/2 + 1/3 के लिए छठे भाग लें: 3/6 + 2/6 = 5/6। सबसे छोटा समान हर लेने से अक्सर गणना सरल रहती है। हर उस इकाई को बताता है जिसे गिन रहे हैं। आधे और तिहाई अलग इकाइयाँ हैं। इसलिए अंश और हर सीधे जोड़ना सही नहीं है। धनात्मक भिन्नों की तुलना संख्या रेखा या समान हर से कर सकते हैं। अंश और हर को समान गुणनखंड से भाग देकर सरल करें। 6/8 = 3/4 क्योंकि दोनों को 2 से भाग दिया। शून्य हर वाला भिन्न परिभाषित नहीं है। उत्तर की जाँच करें: दो धनात्मक भिन्नों का जोड़ दोनों में से प्रत्येक से बड़ा होगा। पाँच छठा, आधे और एक तिहाई दोनों से बड़ा है, लेकिन एक पूरे से छोटा है। कागज़ का आयत चार बराबर क्षेत्रों में बाँटें। तीन रंगें। रंगा भाग 3/4 है। एक चौथाई और रंगेंगे तो 4/4 यानी पूरा होगा। भाग बराबर होने चाहिए। हर कुल बराबर भागों की संख्या बताता है। अलग हर वाले भिन्न जोड़ने से पहले समान हर बनाएँ।",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "दो बराबर भागों में से एक क्या है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "आधा"
+                  },
+                  {
+                    "id": "b",
+                    "text": "एक तिहाई"
+                  },
+                  {
+                    "id": "c",
+                    "text": "एक चौथाई"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "दो बराबर भागों में से एक को 1/2 कहते हैं।"
+              },
+              {
+                "id": "q2",
+                "question": "3/4 में हर कौन है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "3"
+                  },
+                  {
+                    "id": "b",
+                    "text": "4"
+                  },
+                  {
+                    "id": "c",
+                    "text": "7"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "हर 4 है: पूरे में चार बराबर भाग हैं।"
+              },
+              {
+                "id": "q3",
+                "question": "1/4 + 2/4 कितना है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "3/8"
+                  },
+                  {
+                    "id": "b",
+                    "text": "2/4"
+                  },
+                  {
+                    "id": "c",
+                    "text": "3/4"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "चौथाई भाग गिन रहे हैं। 1 + 2 = 3, इसलिए 3/4।"
+              }
+            ]
+          }
+        },
+        "alternateExample": "आठ बराबर कागज़ पट्टियों का एक समूह है। चार चुनने पर 4/8 समूह लिया। यह 1/2 के बराबर अनुपात है।"
+      },
+      "mr": {
+        "topic": "अपूर्णांक",
+        "levels": {
+          "young": {
+            "status": "ok",
+            "topic": "अपूर्णांक",
+            "subject": "math",
+            "language": "mr",
+            "standard": 1,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "समजून घेऊया",
+                "body": "मित्राने एक पोळी मैत्रिणीसोबत वाटली. पोळीचे दोन समान तुकडे केले. प्रत्येकीला अर्धी पोळी मिळाली. अपूर्णांक पूर्ण वस्तूचे समान भाग सांगतो. 1/2 मधील 2 म्हणजे पूर्ण वस्तूचे दोन समान भाग. 1 म्हणजे त्यांतला एक भाग घेतला. अर्धा भाग म्हणण्यासाठी दोन्ही तुकडे समान असायला हवेत!"
+              }
+            ],
+            "example": "कागदाचा आयत चार समान क्षेत्रांत विभागा आणि तीन रंगवा. रंगवलेला भाग 3/4 आहे. आणखी एक चतुर्थांश रंगवल्यास 4/4 म्हणजे पूर्ण होईल.",
+            "recap": [
+              "भाग समान असले पाहिजेत.",
+              "छेद पूर्णाचे एकूण समान भाग सांगतो.",
+              "वेगळे छेद असतील तर बेरीज करण्याआधी समान छेद करा."
+            ],
+            "speechText": "अपूर्णांक मित्राने एक पोळी मैत्रिणीसोबत वाटली. पोळीचे दोन समान तुकडे केले. प्रत्येकीला अर्धी पोळी मिळाली. अपूर्णांक पूर्ण वस्तूचे समान भाग सांगतो. 1/2 मधील 2 म्हणजे पूर्ण वस्तूचे दोन समान भाग. 1 म्हणजे त्यांतला एक भाग घेतला. अर्धा भाग म्हणण्यासाठी दोन्ही तुकडे समान असायला हवेत! कागदाचा आयत चार समान क्षेत्रांत विभागा आणि तीन रंगवा. रंगवलेला भाग 3/4 आहे. आणखी एक चतुर्थांश रंगवल्यास 4/4 म्हणजे पूर्ण होईल. भाग समान असले पाहिजेत. छेद पूर्णाचे एकूण समान भाग सांगतो. वेगळे छेद असतील तर बेरीज करण्याआधी समान छेद करा.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "दोन समान भागांपैकी एक म्हणजे काय?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "अर्धा"
+                  },
+                  {
+                    "id": "b",
+                    "text": "एक तृतीयांश"
+                  },
+                  {
+                    "id": "c",
+                    "text": "एक चतुर्थांश"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "दोन समान भागांपैकी एक म्हणजे 1/2."
+              },
+              {
+                "id": "q2",
+                "question": "3/4 मध्ये छेद कोणता?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "3"
+                  },
+                  {
+                    "id": "b",
+                    "text": "4"
+                  },
+                  {
+                    "id": "c",
+                    "text": "7"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "छेद 4 आहे: पूर्णाचे चार समान भाग आहेत."
+              },
+              {
+                "id": "q3",
+                "question": "1/4 + 2/4 किती?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "3/8"
+                  },
+                  {
+                    "id": "b",
+                    "text": "2/4"
+                  },
+                  {
+                    "id": "c",
+                    "text": "3/4"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "चतुर्थांश भाग मोजत आहोत. 1 + 2 = 3, म्हणून 3/4."
+              }
+            ]
+          },
+          "middle": {
+            "status": "ok",
+            "topic": "अपूर्णांक",
+            "subject": "math",
+            "language": "mr",
+            "standard": 5,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "समजून घेऊया",
+                "body": "अपूर्णांक समान भागांची संख्या सांगतो. रेषेखालच्या संख्येला छेद म्हणतात. पूर्ण वस्तूचे किती समान भाग आहेत ते छेद सांगतो. वरची संख्या अंश आहे. ती निवडलेले भाग सांगते. 3/4 साठी चार समान भाग करून तीन निवडतो. सममूल्य अपूर्णांक समान प्रमाण दर्शवतात: 1/2 = 2/4. समान छेदाच्या अपूर्णांकांची बेरीज करताना अंशांची बेरीज करतो आणि छेद तसाच ठेवतो. उदाहरणार्थ, 1/4 + 2/4 = 3/4. तुलना करताना पूर्ण वस्तूचा आकार सारखा हवा."
+              }
+            ],
+            "example": "कागदाचा आयत चार समान क्षेत्रांत विभागा आणि तीन रंगवा. रंगवलेला भाग 3/4 आहे. आणखी एक चतुर्थांश रंगवल्यास 4/4 म्हणजे पूर्ण होईल.",
+            "recap": [
+              "भाग समान असले पाहिजेत.",
+              "छेद पूर्णाचे एकूण समान भाग सांगतो.",
+              "वेगळे छेद असतील तर बेरीज करण्याआधी समान छेद करा."
+            ],
+            "speechText": "अपूर्णांक अपूर्णांक समान भागांची संख्या सांगतो. रेषेखालच्या संख्येला छेद म्हणतात. पूर्ण वस्तूचे किती समान भाग आहेत ते छेद सांगतो. वरची संख्या अंश आहे. ती निवडलेले भाग सांगते. 3/4 साठी चार समान भाग करून तीन निवडतो. सममूल्य अपूर्णांक समान प्रमाण दर्शवतात: 1/2 = 2/4. समान छेदाच्या अपूर्णांकांची बेरीज करताना अंशांची बेरीज करतो आणि छेद तसाच ठेवतो. उदाहरणार्थ, 1/4 + 2/4 = 3/4. तुलना करताना पूर्ण वस्तूचा आकार सारखा हवा. कागदाचा आयत चार समान क्षेत्रांत विभागा आणि तीन रंगवा. रंगवलेला भाग 3/4 आहे. आणखी एक चतुर्थांश रंगवल्यास 4/4 म्हणजे पूर्ण होईल. भाग समान असले पाहिजेत. छेद पूर्णाचे एकूण समान भाग सांगतो. वेगळे छेद असतील तर बेरीज करण्याआधी समान छेद करा.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "दोन समान भागांपैकी एक म्हणजे काय?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "अर्धा"
+                  },
+                  {
+                    "id": "b",
+                    "text": "एक तृतीयांश"
+                  },
+                  {
+                    "id": "c",
+                    "text": "एक चतुर्थांश"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "दोन समान भागांपैकी एक म्हणजे 1/2."
+              },
+              {
+                "id": "q2",
+                "question": "3/4 मध्ये छेद कोणता?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "3"
+                  },
+                  {
+                    "id": "b",
+                    "text": "4"
+                  },
+                  {
+                    "id": "c",
+                    "text": "7"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "छेद 4 आहे: पूर्णाचे चार समान भाग आहेत."
+              },
+              {
+                "id": "q3",
+                "question": "1/4 + 2/4 किती?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "3/8"
+                  },
+                  {
+                    "id": "b",
+                    "text": "2/4"
+                  },
+                  {
+                    "id": "c",
+                    "text": "3/4"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "चतुर्थांश भाग मोजत आहोत. 1 + 2 = 3, म्हणून 3/4."
+              }
+            ]
+          },
+          "senior": {
+            "status": "ok",
+            "topic": "अपूर्णांक",
+            "subject": "math",
+            "language": "mr",
+            "standard": 10,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "समजून घेऊया",
+                "body": "a/b या अपूर्णांकाचा अर्थ a ला b ने भागणे, जेथे b शून्य नाही. अपूर्णांक पूर्णाचा भाग, माप, गुणोत्तर किंवा संख्यारेषेवरील स्थान दर्शवू शकतो. अंश आणि छेद यांना एकाच अशून्य संख्येने गुणल्यास किंमत बदलत नाही. म्हणून 2/3 = 4/6. वेगवेगळे छेद असलेल्या अपूर्णांकांची बेरीज करण्यासाठी प्रथम समान छेद बनवतो. 1/2 + 1/3 साठी सहावे भाग वापरा: 3/6 + 2/6 = 5/6. लहान समान छेद वापरल्यास गणना बहुधा सोपी होते."
+              },
+              {
+                "heading": "थोडे सविस्तर",
+                "body": "छेद आपण मोजत असलेले एकक सांगतो. अर्धे आणि तृतीयांश ही वेगळी एकके आहेत. त्यामुळे अंश आणि छेद थेट जोडणे योग्य नाही. धन अपूर्णांकांची तुलना संख्यारेषेने किंवा समान छेद वापरून करता येते. समान विभाजकाने अंश आणि छेद भागून अपूर्णांक सोपा करा. 6/8 = 3/4 कारण दोन्ही संख्यांना 2 ने भागले. शून्य छेदाचा अपूर्णांक परिभाषित नाही. उत्तर योग्य वाटते का ते तपासा: दोन धन अपूर्णांकांची बेरीज दोन्हींपेक्षा मोठी असते. पाच षष्ठांश हे अर्धा आणि एक तृतीयांश यांपेक्षा मोठे, पण एका पूर्णापेक्षा लहान आहेत."
+              }
+            ],
+            "example": "कागदाचा आयत चार समान क्षेत्रांत विभागा आणि तीन रंगवा. रंगवलेला भाग 3/4 आहे. आणखी एक चतुर्थांश रंगवल्यास 4/4 म्हणजे पूर्ण होईल.",
+            "recap": [
+              "भाग समान असले पाहिजेत.",
+              "छेद पूर्णाचे एकूण समान भाग सांगतो.",
+              "वेगळे छेद असतील तर बेरीज करण्याआधी समान छेद करा."
+            ],
+            "speechText": "अपूर्णांक a/b या अपूर्णांकाचा अर्थ a ला b ने भागणे, जेथे b शून्य नाही. अपूर्णांक पूर्णाचा भाग, माप, गुणोत्तर किंवा संख्यारेषेवरील स्थान दर्शवू शकतो. अंश आणि छेद यांना एकाच अशून्य संख्येने गुणल्यास किंमत बदलत नाही. म्हणून 2/3 = 4/6. वेगवेगळे छेद असलेल्या अपूर्णांकांची बेरीज करण्यासाठी प्रथम समान छेद बनवतो. 1/2 + 1/3 साठी सहावे भाग वापरा: 3/6 + 2/6 = 5/6. लहान समान छेद वापरल्यास गणना बहुधा सोपी होते. छेद आपण मोजत असलेले एकक सांगतो. अर्धे आणि तृतीयांश ही वेगळी एकके आहेत. त्यामुळे अंश आणि छेद थेट जोडणे योग्य नाही. धन अपूर्णांकांची तुलना संख्यारेषेने किंवा समान छेद वापरून करता येते. समान विभाजकाने अंश आणि छेद भागून अपूर्णांक सोपा करा. 6/8 = 3/4 कारण दोन्ही संख्यांना 2 ने भागले. शून्य छेदाचा अपूर्णांक परिभाषित नाही. उत्तर योग्य वाटते का ते तपासा: दोन धन अपूर्णांकांची बेरीज दोन्हींपेक्षा मोठी असते. पाच षष्ठांश हे अर्धा आणि एक तृतीयांश यांपेक्षा मोठे, पण एका पूर्णापेक्षा लहान आहेत. कागदाचा आयत चार समान क्षेत्रांत विभागा आणि तीन रंगवा. रंगवलेला भाग 3/4 आहे. आणखी एक चतुर्थांश रंगवल्यास 4/4 म्हणजे पूर्ण होईल. भाग समान असले पाहिजेत. छेद पूर्णाचे एकूण समान भाग सांगतो. वेगळे छेद असतील तर बेरीज करण्याआधी समान छेद करा.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "दोन समान भागांपैकी एक म्हणजे काय?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "अर्धा"
+                  },
+                  {
+                    "id": "b",
+                    "text": "एक तृतीयांश"
+                  },
+                  {
+                    "id": "c",
+                    "text": "एक चतुर्थांश"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "दोन समान भागांपैकी एक म्हणजे 1/2."
+              },
+              {
+                "id": "q2",
+                "question": "3/4 मध्ये छेद कोणता?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "3"
+                  },
+                  {
+                    "id": "b",
+                    "text": "4"
+                  },
+                  {
+                    "id": "c",
+                    "text": "7"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "छेद 4 आहे: पूर्णाचे चार समान भाग आहेत."
+              },
+              {
+                "id": "q3",
+                "question": "1/4 + 2/4 किती?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "3/8"
+                  },
+                  {
+                    "id": "b",
+                    "text": "2/4"
+                  },
+                  {
+                    "id": "c",
+                    "text": "3/4"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "चतुर्थांश भाग मोजत आहोत. 1 + 2 = 3, म्हणून 3/4."
+              }
+            ]
+          }
+        },
+        "alternateExample": "आठ समान कागदी पट्ट्यांचा समूह आहे. चार निवडल्यावर 4/8 भाग घेतला. हे 1/2 इतकेच प्रमाण आहे."
+      }
+    }
+  },
+  {
+    "key": "solar_system",
+    "subject": "science",
+    "aliases": [
+      "solar system",
+      "solar_system",
+      "Solar system",
+      "सौर मंडल",
+      "सूर्यमाला"
+    ],
+    "translations": {
+      "en": {
+        "topic": "Solar system",
+        "levels": {
+          "young": {
+            "status": "ok",
+            "topic": "Solar system",
+            "subject": "science",
+            "language": "en",
+            "standard": 1,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "Let’s understand",
+                "body": "Imagine the Sun as a bright lamp in space. Eight planets travel around it. Earth is our home planet. Earth turns, giving us day and night. The Moon travels around Earth. The Sun is a star and makes its own light. Planets do not make light like the Sun; we see them because they reflect sunlight."
+              }
+            ],
+            "example": "Use a torch as the Sun and a ball as Earth. Turn the ball slowly: the side lit by the torch is in daytime. This is a model, so the sizes and distances are not realistic.",
+            "recap": [
+              "The Sun is a star.",
+              "Eight planets orbit the Sun.",
+              "Earth’s rotation causes day and night."
+            ],
+            "speechText": "Solar system Imagine the Sun as a bright lamp in space. Eight planets travel around it. Earth is our home planet. Earth turns, giving us day and night. The Moon travels around Earth. The Sun is a star and makes its own light. Planets do not make light like the Sun; we see them because they reflect sunlight. Use a torch as the Sun and a ball as Earth. Turn the ball slowly: the side lit by the torch is in daytime. This is a model, so the sizes and distances are not realistic. The Sun is a star. Eight planets orbit the Sun. Earth’s rotation causes day and night.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "Which object is a star?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "The Sun"
+                  },
+                  {
+                    "id": "b",
+                    "text": "Earth"
+                  },
+                  {
+                    "id": "c",
+                    "text": "The Moon"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "The Sun produces energy and its own light."
+              },
+              {
+                "id": "q2",
+                "question": "What causes day and night?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "Earth moving closer to the Sun"
+                  },
+                  {
+                    "id": "b",
+                    "text": "Earth rotating"
+                  },
+                  {
+                    "id": "c",
+                    "text": "The Sun switching off"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "As Earth turns, different parts face the Sun."
+              },
+              {
+                "id": "q3",
+                "question": "How many planets orbit the Sun in our solar system?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "Six"
+                  },
+                  {
+                    "id": "b",
+                    "text": "Seven"
+                  },
+                  {
+                    "id": "c",
+                    "text": "Eight"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "There are eight planets; dwarf planets are classified separately."
+              }
+            ]
+          },
+          "middle": {
+            "status": "ok",
+            "topic": "Solar system",
+            "subject": "science",
+            "language": "en",
+            "standard": 5,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "Let’s understand",
+                "body": "Our solar system includes the Sun, eight planets, moons, dwarf planets and many smaller objects. Gravity keeps planets moving in paths called orbits around the Sun. From the Sun outward, the planets are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. Earth rotates on its axis about once a day and orbits the Sun about once a year. Rotation explains day and night. The side facing the Sun has daytime; the other side has nighttime. The Moon is Earth’s natural satellite."
+              }
+            ],
+            "example": "Use a torch as the Sun and a ball as Earth. Turn the ball slowly: the side lit by the torch is in daytime. This is a model, so the sizes and distances are not realistic.",
+            "recap": [
+              "The Sun is a star.",
+              "Eight planets orbit the Sun.",
+              "Earth’s rotation causes day and night."
+            ],
+            "speechText": "Solar system Our solar system includes the Sun, eight planets, moons, dwarf planets and many smaller objects. Gravity keeps planets moving in paths called orbits around the Sun. From the Sun outward, the planets are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. Earth rotates on its axis about once a day and orbits the Sun about once a year. Rotation explains day and night. The side facing the Sun has daytime; the other side has nighttime. The Moon is Earth’s natural satellite. Use a torch as the Sun and a ball as Earth. Turn the ball slowly: the side lit by the torch is in daytime. This is a model, so the sizes and distances are not realistic. The Sun is a star. Eight planets orbit the Sun. Earth’s rotation causes day and night.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "Which object is a star?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "The Sun"
+                  },
+                  {
+                    "id": "b",
+                    "text": "Earth"
+                  },
+                  {
+                    "id": "c",
+                    "text": "The Moon"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "The Sun produces energy and its own light."
+              },
+              {
+                "id": "q2",
+                "question": "What causes day and night?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "Earth moving closer to the Sun"
+                  },
+                  {
+                    "id": "b",
+                    "text": "Earth rotating"
+                  },
+                  {
+                    "id": "c",
+                    "text": "The Sun switching off"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "As Earth turns, different parts face the Sun."
+              },
+              {
+                "id": "q3",
+                "question": "How many planets orbit the Sun in our solar system?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "Six"
+                  },
+                  {
+                    "id": "b",
+                    "text": "Seven"
+                  },
+                  {
+                    "id": "c",
+                    "text": "Eight"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "There are eight planets; dwarf planets are classified separately."
+              }
+            ]
+          },
+          "senior": {
+            "status": "ok",
+            "topic": "Solar system",
+            "subject": "science",
+            "language": "en",
+            "standard": 10,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "Let’s understand",
+                "body": "The solar system is bound mainly by the Sun’s gravity. The Sun contains most of its mass and releases energy through nuclear fusion in its core. Planets orbit while rotating about their axes. An orbit is not necessarily a circle: planetary orbits are ellipses with the Sun near one focus. The inner planets are rocky. Jupiter and Saturn are gas giants, while Uranus and Neptune are often called ice giants. Asteroids, comets and dwarf planets are also members of the system. A planet’s orbital period is different from its rotation period."
+              },
+              {
+                "heading": "A closer look",
+                "body": "Earth’s rotation causes the daily pattern of day and night. Seasons arise mainly because Earth’s axis is tilted relative to its orbital plane, changing sunlight angle and day length during the year. They are not caused by Earth simply being closer to the Sun in summer. Distances in space are so large that a classroom model usually cannot show both planet sizes and spacing at a convenient scale. Treat diagrams as explanatory models and read their scale labels. Light from the Sun reaches Earth in about eight minutes, so looking into space also means seeing earlier light. Never look directly at the Sun, even through an ordinary telescope or camera."
+              }
+            ],
+            "example": "Use a torch as the Sun and a ball as Earth. Turn the ball slowly: the side lit by the torch is in daytime. This is a model, so the sizes and distances are not realistic.",
+            "recap": [
+              "The Sun is a star.",
+              "Eight planets orbit the Sun.",
+              "Earth’s rotation causes day and night."
+            ],
+            "speechText": "Solar system The solar system is bound mainly by the Sun’s gravity. The Sun contains most of its mass and releases energy through nuclear fusion in its core. Planets orbit while rotating about their axes. An orbit is not necessarily a circle: planetary orbits are ellipses with the Sun near one focus. The inner planets are rocky. Jupiter and Saturn are gas giants, while Uranus and Neptune are often called ice giants. Asteroids, comets and dwarf planets are also members of the system. A planet’s orbital period is different from its rotation period. Earth’s rotation causes the daily pattern of day and night. Seasons arise mainly because Earth’s axis is tilted relative to its orbital plane, changing sunlight angle and day length during the year. They are not caused by Earth simply being closer to the Sun in summer. Distances in space are so large that a classroom model usually cannot show both planet sizes and spacing at a convenient scale. Treat diagrams as explanatory models and read their scale labels. Light from the Sun reaches Earth in about eight minutes, so looking into space also means seeing earlier light. Never look directly at the Sun, even through an ordinary telescope or camera. Use a torch as the Sun and a ball as Earth. Turn the ball slowly: the side lit by the torch is in daytime. This is a model, so the sizes and distances are not realistic. The Sun is a star. Eight planets orbit the Sun. Earth’s rotation causes day and night.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "Which object is a star?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "The Sun"
+                  },
+                  {
+                    "id": "b",
+                    "text": "Earth"
+                  },
+                  {
+                    "id": "c",
+                    "text": "The Moon"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "The Sun produces energy and its own light."
+              },
+              {
+                "id": "q2",
+                "question": "What causes day and night?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "Earth moving closer to the Sun"
+                  },
+                  {
+                    "id": "b",
+                    "text": "Earth rotating"
+                  },
+                  {
+                    "id": "c",
+                    "text": "The Sun switching off"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "As Earth turns, different parts face the Sun."
+              },
+              {
+                "id": "q3",
+                "question": "How many planets orbit the Sun in our solar system?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "Six"
+                  },
+                  {
+                    "id": "b",
+                    "text": "Seven"
+                  },
+                  {
+                    "id": "c",
+                    "text": "Eight"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "There are eight planets; dwarf planets are classified separately."
+              }
+            ]
+          }
+        },
+        "alternateExample": "Keep one finger on a spot on a ball as you turn it under a lamp. The spot moves into and out of light while the lamp stays on, modeling day and night."
+      },
+      "hi": {
+        "topic": "सौर मंडल",
+        "levels": {
+          "young": {
+            "status": "ok",
+            "topic": "सौर मंडल",
+            "subject": "science",
+            "language": "hi",
+            "standard": 1,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "आइए समझें",
+                "body": "अंतरिक्ष में सूरज को चमकते दीपक जैसा सोचो। आठ ग्रह उसके चारों ओर घूमते हैं। पृथ्वी हमारा घर है। पृथ्वी घूमती है तो दिन और रात होते हैं। चाँद पृथ्वी के चारों ओर घूमता है। सूरज एक तारा है और अपनी रोशनी बनाता है। ग्रह सूरज जैसे रोशनी नहीं बनाते; वे सूर्य का प्रकाश लौटाते हैं।"
+              }
+            ],
+            "example": "टॉर्च को सूरज और गेंद को पृथ्वी मानें। गेंद धीरे घुमाएँ। रोशन भाग में दिन है। यह मॉडल है; आकार और दूरियाँ असली पैमाने पर नहीं हैं।",
+            "recap": [
+              "सूर्य एक तारा है।",
+              "आठ ग्रह सूर्य की परिक्रमा करते हैं।",
+              "पृथ्वी के घूर्णन से दिन और रात होते हैं।"
+            ],
+            "speechText": "सौर मंडल अंतरिक्ष में सूरज को चमकते दीपक जैसा सोचो। आठ ग्रह उसके चारों ओर घूमते हैं। पृथ्वी हमारा घर है। पृथ्वी घूमती है तो दिन और रात होते हैं। चाँद पृथ्वी के चारों ओर घूमता है। सूरज एक तारा है और अपनी रोशनी बनाता है। ग्रह सूरज जैसे रोशनी नहीं बनाते; वे सूर्य का प्रकाश लौटाते हैं। टॉर्च को सूरज और गेंद को पृथ्वी मानें। गेंद धीरे घुमाएँ। रोशन भाग में दिन है। यह मॉडल है; आकार और दूरियाँ असली पैमाने पर नहीं हैं। सूर्य एक तारा है। आठ ग्रह सूर्य की परिक्रमा करते हैं। पृथ्वी के घूर्णन से दिन और रात होते हैं।",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "इनमें तारा कौन है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "सूर्य"
+                  },
+                  {
+                    "id": "b",
+                    "text": "पृथ्वी"
+                  },
+                  {
+                    "id": "c",
+                    "text": "चाँद"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "सूर्य ऊर्जा और अपनी रोशनी बनाता है।"
+              },
+              {
+                "id": "q2",
+                "question": "दिन और रात क्यों होते हैं?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "पृथ्वी सूर्य के पास जाती है"
+                  },
+                  {
+                    "id": "b",
+                    "text": "पृथ्वी घूमती है"
+                  },
+                  {
+                    "id": "c",
+                    "text": "सूरज बंद हो जाता है"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "घूमती पृथ्वी के अलग भाग सूर्य की ओर आते हैं।"
+              },
+              {
+                "id": "q3",
+                "question": "सौर मंडल में कितने ग्रह हैं?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "छह"
+                  },
+                  {
+                    "id": "b",
+                    "text": "सात"
+                  },
+                  {
+                    "id": "c",
+                    "text": "आठ"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "आठ ग्रह हैं। बौने ग्रह अलग श्रेणी में हैं।"
+              }
+            ]
+          },
+          "middle": {
+            "status": "ok",
+            "topic": "सौर मंडल",
+            "subject": "science",
+            "language": "hi",
+            "standard": 5,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "आइए समझें",
+                "body": "सौर मंडल में सूर्य, आठ ग्रह, उपग्रह, बौने ग्रह और छोटी वस्तुएँ हैं। गुरुत्वाकर्षण ग्रहों को सूर्य के चारों ओर कक्षाओं में रखता है। सूर्य से क्रम है: बुध, शुक्र, पृथ्वी, मंगल, बृहस्पति, शनि, अरुण और वरुण। पृथ्वी लगभग एक दिन में अपनी धुरी पर घूमती है और लगभग एक साल में सूर्य की परिक्रमा करती है। घूर्णन से दिन और रात होते हैं। सूर्य की ओर वाला भाग दिन में होता है। चाँद पृथ्वी का प्राकृतिक उपग्रह है।"
+              }
+            ],
+            "example": "टॉर्च को सूरज और गेंद को पृथ्वी मानें। गेंद धीरे घुमाएँ। रोशन भाग में दिन है। यह मॉडल है; आकार और दूरियाँ असली पैमाने पर नहीं हैं।",
+            "recap": [
+              "सूर्य एक तारा है।",
+              "आठ ग्रह सूर्य की परिक्रमा करते हैं।",
+              "पृथ्वी के घूर्णन से दिन और रात होते हैं।"
+            ],
+            "speechText": "सौर मंडल सौर मंडल में सूर्य, आठ ग्रह, उपग्रह, बौने ग्रह और छोटी वस्तुएँ हैं। गुरुत्वाकर्षण ग्रहों को सूर्य के चारों ओर कक्षाओं में रखता है। सूर्य से क्रम है: बुध, शुक्र, पृथ्वी, मंगल, बृहस्पति, शनि, अरुण और वरुण। पृथ्वी लगभग एक दिन में अपनी धुरी पर घूमती है और लगभग एक साल में सूर्य की परिक्रमा करती है। घूर्णन से दिन और रात होते हैं। सूर्य की ओर वाला भाग दिन में होता है। चाँद पृथ्वी का प्राकृतिक उपग्रह है। टॉर्च को सूरज और गेंद को पृथ्वी मानें। गेंद धीरे घुमाएँ। रोशन भाग में दिन है। यह मॉडल है; आकार और दूरियाँ असली पैमाने पर नहीं हैं। सूर्य एक तारा है। आठ ग्रह सूर्य की परिक्रमा करते हैं। पृथ्वी के घूर्णन से दिन और रात होते हैं।",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "इनमें तारा कौन है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "सूर्य"
+                  },
+                  {
+                    "id": "b",
+                    "text": "पृथ्वी"
+                  },
+                  {
+                    "id": "c",
+                    "text": "चाँद"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "सूर्य ऊर्जा और अपनी रोशनी बनाता है।"
+              },
+              {
+                "id": "q2",
+                "question": "दिन और रात क्यों होते हैं?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "पृथ्वी सूर्य के पास जाती है"
+                  },
+                  {
+                    "id": "b",
+                    "text": "पृथ्वी घूमती है"
+                  },
+                  {
+                    "id": "c",
+                    "text": "सूरज बंद हो जाता है"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "घूमती पृथ्वी के अलग भाग सूर्य की ओर आते हैं।"
+              },
+              {
+                "id": "q3",
+                "question": "सौर मंडल में कितने ग्रह हैं?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "छह"
+                  },
+                  {
+                    "id": "b",
+                    "text": "सात"
+                  },
+                  {
+                    "id": "c",
+                    "text": "आठ"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "आठ ग्रह हैं। बौने ग्रह अलग श्रेणी में हैं।"
+              }
+            ]
+          },
+          "senior": {
+            "status": "ok",
+            "topic": "सौर मंडल",
+            "subject": "science",
+            "language": "hi",
+            "standard": 10,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "आइए समझें",
+                "body": "सौर मंडल मुख्यतः सूर्य के गुरुत्वाकर्षण से बँधा है। सूर्य में इसका अधिकांश द्रव्यमान है। उसके केंद्र में नाभिकीय संलयन से ऊर्जा निकलती है। ग्रह कक्षाओं में परिक्रमा करते हुए अपनी धुरी पर भी घूमते हैं। उनकी कक्षाएँ दीर्घवृत्त हैं। सूर्य एक नाभि के पास होता है। भीतरी ग्रह चट्टानी हैं। बृहस्पति और शनि गैसीय विशाल ग्रह हैं। अरुण और वरुण को बर्फीले विशाल ग्रह कहा जाता है। क्षुद्रग्रह, धूमकेतु और बौने ग्रह भी सौर मंडल के सदस्य हैं।"
+              },
+              {
+                "heading": "थोड़ा विस्तार से",
+                "body": "पृथ्वी का घूर्णन दिन और रात का कारण है। ऋतुओं का मुख्य कारण पृथ्वी की धुरी का झुकाव है। इससे साल में सूर्यप्रकाश का कोण और दिन की लंबाई बदलती है। गरमी केवल सूर्य के पास आने से नहीं होती। अंतरिक्ष की दूरियाँ बहुत बड़ी हैं। कक्षा का मॉडल ग्रहों का आकार और दूरी एक साथ सही पैमाने पर अक्सर नहीं दिखा पाता। चित्र के पैमाने को समझें। सूर्य का प्रकाश पृथ्वी तक लगभग आठ मिनट में पहुँचता है। दूर की वस्तु को देखते समय हम उसका पहले निकला प्रकाश देखते हैं। सूर्य को सीधे न देखें, साधारण दूरबीन या कैमरे से भी नहीं।"
+              }
+            ],
+            "example": "टॉर्च को सूरज और गेंद को पृथ्वी मानें। गेंद धीरे घुमाएँ। रोशन भाग में दिन है। यह मॉडल है; आकार और दूरियाँ असली पैमाने पर नहीं हैं।",
+            "recap": [
+              "सूर्य एक तारा है।",
+              "आठ ग्रह सूर्य की परिक्रमा करते हैं।",
+              "पृथ्वी के घूर्णन से दिन और रात होते हैं।"
+            ],
+            "speechText": "सौर मंडल सौर मंडल मुख्यतः सूर्य के गुरुत्वाकर्षण से बँधा है। सूर्य में इसका अधिकांश द्रव्यमान है। उसके केंद्र में नाभिकीय संलयन से ऊर्जा निकलती है। ग्रह कक्षाओं में परिक्रमा करते हुए अपनी धुरी पर भी घूमते हैं। उनकी कक्षाएँ दीर्घवृत्त हैं। सूर्य एक नाभि के पास होता है। भीतरी ग्रह चट्टानी हैं। बृहस्पति और शनि गैसीय विशाल ग्रह हैं। अरुण और वरुण को बर्फीले विशाल ग्रह कहा जाता है। क्षुद्रग्रह, धूमकेतु और बौने ग्रह भी सौर मंडल के सदस्य हैं। पृथ्वी का घूर्णन दिन और रात का कारण है। ऋतुओं का मुख्य कारण पृथ्वी की धुरी का झुकाव है। इससे साल में सूर्यप्रकाश का कोण और दिन की लंबाई बदलती है। गरमी केवल सूर्य के पास आने से नहीं होती। अंतरिक्ष की दूरियाँ बहुत बड़ी हैं। कक्षा का मॉडल ग्रहों का आकार और दूरी एक साथ सही पैमाने पर अक्सर नहीं दिखा पाता। चित्र के पैमाने को समझें। सूर्य का प्रकाश पृथ्वी तक लगभग आठ मिनट में पहुँचता है। दूर की वस्तु को देखते समय हम उसका पहले निकला प्रकाश देखते हैं। सूर्य को सीधे न देखें, साधारण दूरबीन या कैमरे से भी नहीं। टॉर्च को सूरज और गेंद को पृथ्वी मानें। गेंद धीरे घुमाएँ। रोशन भाग में दिन है। यह मॉडल है; आकार और दूरियाँ असली पैमाने पर नहीं हैं। सूर्य एक तारा है। आठ ग्रह सूर्य की परिक्रमा करते हैं। पृथ्वी के घूर्णन से दिन और रात होते हैं।",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "इनमें तारा कौन है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "सूर्य"
+                  },
+                  {
+                    "id": "b",
+                    "text": "पृथ्वी"
+                  },
+                  {
+                    "id": "c",
+                    "text": "चाँद"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "सूर्य ऊर्जा और अपनी रोशनी बनाता है।"
+              },
+              {
+                "id": "q2",
+                "question": "दिन और रात क्यों होते हैं?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "पृथ्वी सूर्य के पास जाती है"
+                  },
+                  {
+                    "id": "b",
+                    "text": "पृथ्वी घूमती है"
+                  },
+                  {
+                    "id": "c",
+                    "text": "सूरज बंद हो जाता है"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "घूमती पृथ्वी के अलग भाग सूर्य की ओर आते हैं।"
+              },
+              {
+                "id": "q3",
+                "question": "सौर मंडल में कितने ग्रह हैं?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "छह"
+                  },
+                  {
+                    "id": "b",
+                    "text": "सात"
+                  },
+                  {
+                    "id": "c",
+                    "text": "आठ"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "आठ ग्रह हैं। बौने ग्रह अलग श्रेणी में हैं।"
+              }
+            ]
+          }
+        },
+        "alternateExample": "दीपक के नीचे गेंद पर एक जगह उँगली रखें और गेंद घुमाएँ। दीपक जलता रहता है, लेकिन वह जगह उजाले और अँधेरे में आती है। यह दिन-रात का मॉडल है।"
+      },
+      "mr": {
+        "topic": "सूर्यमाला",
+        "levels": {
+          "young": {
+            "status": "ok",
+            "topic": "सूर्यमाला",
+            "subject": "science",
+            "language": "mr",
+            "standard": 1,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "समजून घेऊया",
+                "body": "अंतराळात सूर्य एका तेजस्वी दिव्यासारखा आहे असे समज. आठ ग्रह त्याच्याभोवती फिरतात. पृथ्वी आपले घर आहे. पृथ्वी फिरते म्हणून दिवस आणि रात्र होतात. चंद्र पृथ्वीभोवती फिरतो. सूर्य हा तारा आहे आणि स्वतः प्रकाश देतो. ग्रह सूर्याप्रमाणे प्रकाश निर्माण करत नाहीत. ते सूर्याचा प्रकाश परावर्तित करतात म्हणून दिसतात."
+              }
+            ],
+            "example": "टॉर्चला सूर्य आणि चेंडूला पृथ्वी समजा. चेंडू हळू फिरवा. उजेड असलेल्या बाजूला दिवस आहे. ही प्रतिकृती आहे; आकार आणि अंतरे खऱ्या प्रमाणात नाहीत.",
+            "recap": [
+              "सूर्य हा तारा आहे.",
+              "आठ ग्रह सूर्याभोवती फिरतात.",
+              "पृथ्वीच्या परिवलनामुळे दिवस आणि रात्र होतात."
+            ],
+            "speechText": "सूर्यमाला अंतराळात सूर्य एका तेजस्वी दिव्यासारखा आहे असे समज. आठ ग्रह त्याच्याभोवती फिरतात. पृथ्वी आपले घर आहे. पृथ्वी फिरते म्हणून दिवस आणि रात्र होतात. चंद्र पृथ्वीभोवती फिरतो. सूर्य हा तारा आहे आणि स्वतः प्रकाश देतो. ग्रह सूर्याप्रमाणे प्रकाश निर्माण करत नाहीत. ते सूर्याचा प्रकाश परावर्तित करतात म्हणून दिसतात. टॉर्चला सूर्य आणि चेंडूला पृथ्वी समजा. चेंडू हळू फिरवा. उजेड असलेल्या बाजूला दिवस आहे. ही प्रतिकृती आहे; आकार आणि अंतरे खऱ्या प्रमाणात नाहीत. सूर्य हा तारा आहे. आठ ग्रह सूर्याभोवती फिरतात. पृथ्वीच्या परिवलनामुळे दिवस आणि रात्र होतात.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "यांपैकी तारा कोणता?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "सूर्य"
+                  },
+                  {
+                    "id": "b",
+                    "text": "पृथ्वी"
+                  },
+                  {
+                    "id": "c",
+                    "text": "चंद्र"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "सूर्य ऊर्जा आणि स्वतःचा प्रकाश निर्माण करतो."
+              },
+              {
+                "id": "q2",
+                "question": "दिवस आणि रात्र कशामुळे होतात?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "पृथ्वी सूर्याजवळ जाते"
+                  },
+                  {
+                    "id": "b",
+                    "text": "पृथ्वी स्वतःभोवती फिरते"
+                  },
+                  {
+                    "id": "c",
+                    "text": "सूर्य बंद होतो"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "पृथ्वी फिरल्यामुळे वेगवेगळे भाग सूर्याच्या दिशेला येतात."
+              },
+              {
+                "id": "q3",
+                "question": "सूर्यमालेत किती ग्रह आहेत?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "सहा"
+                  },
+                  {
+                    "id": "b",
+                    "text": "सात"
+                  },
+                  {
+                    "id": "c",
+                    "text": "आठ"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "आठ ग्रह आहेत. बटुग्रहांची श्रेणी वेगळी आहे."
+              }
+            ]
+          },
+          "middle": {
+            "status": "ok",
+            "topic": "सूर्यमाला",
+            "subject": "science",
+            "language": "mr",
+            "standard": 5,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "समजून घेऊया",
+                "body": "सूर्यमालेत सूर्य, आठ ग्रह, उपग्रह, बटुग्रह आणि लहान वस्तू आहेत. गुरुत्वाकर्षणामुळे ग्रह सूर्याभोवती कक्षांमध्ये फिरतात. सूर्यापासून क्रम: बुध, शुक्र, पृथ्वी, मंगळ, गुरू, शनी, युरेनस आणि नेपच्यून. पृथ्वी साधारण एका दिवसात स्वतःच्या अक्षाभोवती फिरते आणि एका वर्षात सूर्याभोवती फिरते. स्वतःभोवती फिरल्याने दिवस आणि रात्र होतात. सूर्याच्या दिशेला असलेल्या भागात दिवस असतो. चंद्र पृथ्वीचा नैसर्गिक उपग्रह आहे."
+              }
+            ],
+            "example": "टॉर्चला सूर्य आणि चेंडूला पृथ्वी समजा. चेंडू हळू फिरवा. उजेड असलेल्या बाजूला दिवस आहे. ही प्रतिकृती आहे; आकार आणि अंतरे खऱ्या प्रमाणात नाहीत.",
+            "recap": [
+              "सूर्य हा तारा आहे.",
+              "आठ ग्रह सूर्याभोवती फिरतात.",
+              "पृथ्वीच्या परिवलनामुळे दिवस आणि रात्र होतात."
+            ],
+            "speechText": "सूर्यमाला सूर्यमालेत सूर्य, आठ ग्रह, उपग्रह, बटुग्रह आणि लहान वस्तू आहेत. गुरुत्वाकर्षणामुळे ग्रह सूर्याभोवती कक्षांमध्ये फिरतात. सूर्यापासून क्रम: बुध, शुक्र, पृथ्वी, मंगळ, गुरू, शनी, युरेनस आणि नेपच्यून. पृथ्वी साधारण एका दिवसात स्वतःच्या अक्षाभोवती फिरते आणि एका वर्षात सूर्याभोवती फिरते. स्वतःभोवती फिरल्याने दिवस आणि रात्र होतात. सूर्याच्या दिशेला असलेल्या भागात दिवस असतो. चंद्र पृथ्वीचा नैसर्गिक उपग्रह आहे. टॉर्चला सूर्य आणि चेंडूला पृथ्वी समजा. चेंडू हळू फिरवा. उजेड असलेल्या बाजूला दिवस आहे. ही प्रतिकृती आहे; आकार आणि अंतरे खऱ्या प्रमाणात नाहीत. सूर्य हा तारा आहे. आठ ग्रह सूर्याभोवती फिरतात. पृथ्वीच्या परिवलनामुळे दिवस आणि रात्र होतात.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "यांपैकी तारा कोणता?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "सूर्य"
+                  },
+                  {
+                    "id": "b",
+                    "text": "पृथ्वी"
+                  },
+                  {
+                    "id": "c",
+                    "text": "चंद्र"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "सूर्य ऊर्जा आणि स्वतःचा प्रकाश निर्माण करतो."
+              },
+              {
+                "id": "q2",
+                "question": "दिवस आणि रात्र कशामुळे होतात?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "पृथ्वी सूर्याजवळ जाते"
+                  },
+                  {
+                    "id": "b",
+                    "text": "पृथ्वी स्वतःभोवती फिरते"
+                  },
+                  {
+                    "id": "c",
+                    "text": "सूर्य बंद होतो"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "पृथ्वी फिरल्यामुळे वेगवेगळे भाग सूर्याच्या दिशेला येतात."
+              },
+              {
+                "id": "q3",
+                "question": "सूर्यमालेत किती ग्रह आहेत?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "सहा"
+                  },
+                  {
+                    "id": "b",
+                    "text": "सात"
+                  },
+                  {
+                    "id": "c",
+                    "text": "आठ"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "आठ ग्रह आहेत. बटुग्रहांची श्रेणी वेगळी आहे."
+              }
+            ]
+          },
+          "senior": {
+            "status": "ok",
+            "topic": "सूर्यमाला",
+            "subject": "science",
+            "language": "mr",
+            "standard": 10,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "समजून घेऊया",
+                "body": "सूर्यमाला मुख्यतः सूर्याच्या गुरुत्वाकर्षणामुळे एकत्र आहे. तिचे बहुतांश वस्तुमान सूर्यात आहे. सूर्याच्या केंद्रात अणुसंलयनातून ऊर्जा बाहेर पडते. ग्रह परिभ्रमण करताना स्वतःच्या अक्षाभोवतीही फिरतात. त्यांच्या कक्षा लंबवर्तुळाकार आहेत. सूर्य एका नाभीजवळ असतो. आतील ग्रह खडकाळ आहेत. गुरू आणि शनी हे वायुराक्षस आहेत. युरेनस आणि नेपच्यून यांना हिमराक्षस म्हटले जाते. लघुग्रह, धूमकेतू आणि बटुग्रह हेही सूर्यमालेचे सदस्य आहेत. ग्रहाचा परिभ्रमण काळ आणि स्वतःभोवती फिरण्याचा काळ वेगळा असतो."
+              },
+              {
+                "heading": "थोडे सविस्तर",
+                "body": "पृथ्वीचे स्वतःभोवती फिरणे हे दिवस आणि रात्रीचे कारण आहे. ऋतू मुख्यतः पृथ्वीचा अक्ष कक्षेच्या प्रतलाशी कललेला असल्याने होतात. वर्षभर सूर्यप्रकाशाचा कोन आणि दिवसाची लांबी बदलते. उन्हाळा फक्त सूर्याजवळ गेल्यामुळे होत नाही. अंतराळातील अंतरे खूप मोठी असतात. वर्गातील प्रतिकृतीत ग्रहांचे आकार आणि अंतरे दोन्ही एकाच योग्य प्रमाणात दाखवणे कठीण असते. चित्राचे प्रमाण तपासा. सूर्याचा प्रकाश पृथ्वीवर यायला साधारण आठ मिनिटे लागतात. दूरच्या वस्तू पाहताना आपण त्यांचा आधी निघालेला प्रकाश पाहतो. सूर्याला थेट पाहू नका, साध्या दुर्बिणीतून किंवा कॅमेऱ्यातूनही नाही."
+              }
+            ],
+            "example": "टॉर्चला सूर्य आणि चेंडूला पृथ्वी समजा. चेंडू हळू फिरवा. उजेड असलेल्या बाजूला दिवस आहे. ही प्रतिकृती आहे; आकार आणि अंतरे खऱ्या प्रमाणात नाहीत.",
+            "recap": [
+              "सूर्य हा तारा आहे.",
+              "आठ ग्रह सूर्याभोवती फिरतात.",
+              "पृथ्वीच्या परिवलनामुळे दिवस आणि रात्र होतात."
+            ],
+            "speechText": "सूर्यमाला सूर्यमाला मुख्यतः सूर्याच्या गुरुत्वाकर्षणामुळे एकत्र आहे. तिचे बहुतांश वस्तुमान सूर्यात आहे. सूर्याच्या केंद्रात अणुसंलयनातून ऊर्जा बाहेर पडते. ग्रह परिभ्रमण करताना स्वतःच्या अक्षाभोवतीही फिरतात. त्यांच्या कक्षा लंबवर्तुळाकार आहेत. सूर्य एका नाभीजवळ असतो. आतील ग्रह खडकाळ आहेत. गुरू आणि शनी हे वायुराक्षस आहेत. युरेनस आणि नेपच्यून यांना हिमराक्षस म्हटले जाते. लघुग्रह, धूमकेतू आणि बटुग्रह हेही सूर्यमालेचे सदस्य आहेत. ग्रहाचा परिभ्रमण काळ आणि स्वतःभोवती फिरण्याचा काळ वेगळा असतो. पृथ्वीचे स्वतःभोवती फिरणे हे दिवस आणि रात्रीचे कारण आहे. ऋतू मुख्यतः पृथ्वीचा अक्ष कक्षेच्या प्रतलाशी कललेला असल्याने होतात. वर्षभर सूर्यप्रकाशाचा कोन आणि दिवसाची लांबी बदलते. उन्हाळा फक्त सूर्याजवळ गेल्यामुळे होत नाही. अंतराळातील अंतरे खूप मोठी असतात. वर्गातील प्रतिकृतीत ग्रहांचे आकार आणि अंतरे दोन्ही एकाच योग्य प्रमाणात दाखवणे कठीण असते. चित्राचे प्रमाण तपासा. सूर्याचा प्रकाश पृथ्वीवर यायला साधारण आठ मिनिटे लागतात. दूरच्या वस्तू पाहताना आपण त्यांचा आधी निघालेला प्रकाश पाहतो. सूर्याला थेट पाहू नका, साध्या दुर्बिणीतून किंवा कॅमेऱ्यातूनही नाही. टॉर्चला सूर्य आणि चेंडूला पृथ्वी समजा. चेंडू हळू फिरवा. उजेड असलेल्या बाजूला दिवस आहे. ही प्रतिकृती आहे; आकार आणि अंतरे खऱ्या प्रमाणात नाहीत. सूर्य हा तारा आहे. आठ ग्रह सूर्याभोवती फिरतात. पृथ्वीच्या परिवलनामुळे दिवस आणि रात्र होतात.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "यांपैकी तारा कोणता?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "सूर्य"
+                  },
+                  {
+                    "id": "b",
+                    "text": "पृथ्वी"
+                  },
+                  {
+                    "id": "c",
+                    "text": "चंद्र"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "सूर्य ऊर्जा आणि स्वतःचा प्रकाश निर्माण करतो."
+              },
+              {
+                "id": "q2",
+                "question": "दिवस आणि रात्र कशामुळे होतात?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "पृथ्वी सूर्याजवळ जाते"
+                  },
+                  {
+                    "id": "b",
+                    "text": "पृथ्वी स्वतःभोवती फिरते"
+                  },
+                  {
+                    "id": "c",
+                    "text": "सूर्य बंद होतो"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "पृथ्वी फिरल्यामुळे वेगवेगळे भाग सूर्याच्या दिशेला येतात."
+              },
+              {
+                "id": "q3",
+                "question": "सूर्यमालेत किती ग्रह आहेत?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "सहा"
+                  },
+                  {
+                    "id": "b",
+                    "text": "सात"
+                  },
+                  {
+                    "id": "c",
+                    "text": "आठ"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "आठ ग्रह आहेत. बटुग्रहांची श्रेणी वेगळी आहे."
+              }
+            ]
+          }
+        },
+        "alternateExample": "दिव्याखाली चेंडूवर एका जागी बोट ठेवा आणि चेंडू फिरवा. दिवा सुरू असूनही ती जागा उजेडात आणि अंधारात जाते. हे दिवस-रात्रीचे उदाहरण आहे."
+      }
+    }
+  },
+  {
+    "key": "plants",
+    "subject": "science",
+    "aliases": [
+      "plants",
+      "plants",
+      "Plants",
+      "पौधे",
+      "वनस्पती"
+    ],
+    "translations": {
+      "en": {
+        "topic": "Plants",
+        "levels": {
+          "young": {
+            "status": "ok",
+            "topic": "Plants",
+            "subject": "science",
+            "language": "en",
+            "standard": 1,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "Let’s understand",
+                "body": "A seed can grow into a plant when it has the right conditions. Roots take in water from the soil. A stem holds up leaves. Green leaves use light to help make food for the plant. Imagine leaves as tiny kitchens! Plants need suitable light, water and air. Different plants need different amounts, so more water is not always better."
+              }
+            ],
+            "example": "Observe two leaves on the same plant without plucking them. Look at their shape, veins and position in the light. Draw what you see. Do not taste unknown plants.",
+            "recap": [
+              "Leaves can make sugars using light.",
+              "Roots take in water and minerals.",
+              "Plants respire during day and night."
+            ],
+            "speechText": "Plants A seed can grow into a plant when it has the right conditions. Roots take in water from the soil. A stem holds up leaves. Green leaves use light to help make food for the plant. Imagine leaves as tiny kitchens! Plants need suitable light, water and air. Different plants need different amounts, so more water is not always better. Observe two leaves on the same plant without plucking them. Look at their shape, veins and position in the light. Draw what you see. Do not taste unknown plants. Leaves can make sugars using light. Roots take in water and minerals. Plants respire during day and night.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "Which part usually takes water from soil?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "Roots"
+                  },
+                  {
+                    "id": "b",
+                    "text": "Flowers"
+                  },
+                  {
+                    "id": "c",
+                    "text": "Fruit"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "Roots absorb water and dissolved minerals."
+              },
+              {
+                "id": "q2",
+                "question": "What energy drives photosynthesis?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "Sound"
+                  },
+                  {
+                    "id": "b",
+                    "text": "Light"
+                  },
+                  {
+                    "id": "c",
+                    "text": "Wind alone"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "Light provides energy to make sugars."
+              },
+              {
+                "id": "q3",
+                "question": "When do living plants respire?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "Only at noon"
+                  },
+                  {
+                    "id": "b",
+                    "text": "Only at night"
+                  },
+                  {
+                    "id": "c",
+                    "text": "Day and night"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "Respiration is needed for living processes both day and night."
+              }
+            ]
+          },
+          "middle": {
+            "status": "ok",
+            "topic": "Plants",
+            "subject": "science",
+            "language": "en",
+            "standard": 5,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "Let’s understand",
+                "body": "Green plants make food through photosynthesis. Leaves capture light using chlorophyll, a green pigment. The plant uses light energy, water and carbon dioxide to make sugars, releasing oxygen. Roots absorb water and minerals; the stem helps transport them. Tiny leaf pores called stomata allow gases to move in and out. Plants also respire: they use sugars to release energy for living processes. Photosynthesis needs light, while respiration happens both day and night. Watering needs depend on the species and the soil."
+              }
+            ],
+            "example": "Observe two leaves on the same plant without plucking them. Look at their shape, veins and position in the light. Draw what you see. Do not taste unknown plants.",
+            "recap": [
+              "Leaves can make sugars using light.",
+              "Roots take in water and minerals.",
+              "Plants respire during day and night."
+            ],
+            "speechText": "Plants Green plants make food through photosynthesis. Leaves capture light using chlorophyll, a green pigment. The plant uses light energy, water and carbon dioxide to make sugars, releasing oxygen. Roots absorb water and minerals; the stem helps transport them. Tiny leaf pores called stomata allow gases to move in and out. Plants also respire: they use sugars to release energy for living processes. Photosynthesis needs light, while respiration happens both day and night. Watering needs depend on the species and the soil. Observe two leaves on the same plant without plucking them. Look at their shape, veins and position in the light. Draw what you see. Do not taste unknown plants. Leaves can make sugars using light. Roots take in water and minerals. Plants respire during day and night.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "Which part usually takes water from soil?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "Roots"
+                  },
+                  {
+                    "id": "b",
+                    "text": "Flowers"
+                  },
+                  {
+                    "id": "c",
+                    "text": "Fruit"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "Roots absorb water and dissolved minerals."
+              },
+              {
+                "id": "q2",
+                "question": "What energy drives photosynthesis?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "Sound"
+                  },
+                  {
+                    "id": "b",
+                    "text": "Light"
+                  },
+                  {
+                    "id": "c",
+                    "text": "Wind alone"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "Light provides energy to make sugars."
+              },
+              {
+                "id": "q3",
+                "question": "When do living plants respire?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "Only at noon"
+                  },
+                  {
+                    "id": "b",
+                    "text": "Only at night"
+                  },
+                  {
+                    "id": "c",
+                    "text": "Day and night"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "Respiration is needed for living processes both day and night."
+              }
+            ]
+          },
+          "senior": {
+            "status": "ok",
+            "topic": "Plants",
+            "subject": "science",
+            "language": "en",
+            "standard": 10,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "Let’s understand",
+                "body": "Photosynthesis transforms light energy into chemical energy stored in organic molecules. In a simplified overall description, carbon dioxide and water are converted into glucose and oxygen with light. Chlorophyll in chloroplasts absorbs light. Leaves exchange gases through stomata, whose opening affects both carbon dioxide entry and water loss. Xylem carries water and dissolved minerals, while phloem transports sugars and other substances between plant tissues. Roots also require oxygen for respiration. Waterlogged soil can limit that oxygen, which is one reason excessive watering can damage a plant."
+              },
+              {
+                "heading": "A closer look",
+                "body": "A common simplified equation is 6 CO2 + 6 H2O → C6H12O6 + 6 O2, with light energy. The equation summarizes many reactions rather than a single step. Photosynthesis and respiration are distinct processes. Respiration releases usable energy from organic molecules and occurs in living plant cells during both day and night. Plants do not obtain most of their dry mass by taking solid food from soil: much of that mass comes from carbon dioxide fixed from the air. Minerals from soil are still essential. To study a factor such as light, compare similar plants while keeping water, soil and other conditions alike. A fair comparison changes one main variable at a time and records observations."
+              }
+            ],
+            "example": "Observe two leaves on the same plant without plucking them. Look at their shape, veins and position in the light. Draw what you see. Do not taste unknown plants.",
+            "recap": [
+              "Leaves can make sugars using light.",
+              "Roots take in water and minerals.",
+              "Plants respire during day and night."
+            ],
+            "speechText": "Plants Photosynthesis transforms light energy into chemical energy stored in organic molecules. In a simplified overall description, carbon dioxide and water are converted into glucose and oxygen with light. Chlorophyll in chloroplasts absorbs light. Leaves exchange gases through stomata, whose opening affects both carbon dioxide entry and water loss. Xylem carries water and dissolved minerals, while phloem transports sugars and other substances between plant tissues. Roots also require oxygen for respiration. Waterlogged soil can limit that oxygen, which is one reason excessive watering can damage a plant. A common simplified equation is 6 CO2 + 6 H2O → C6H12O6 + 6 O2, with light energy. The equation summarizes many reactions rather than a single step. Photosynthesis and respiration are distinct processes. Respiration releases usable energy from organic molecules and occurs in living plant cells during both day and night. Plants do not obtain most of their dry mass by taking solid food from soil: much of that mass comes from carbon dioxide fixed from the air. Minerals from soil are still essential. To study a factor such as light, compare similar plants while keeping water, soil and other conditions alike. A fair comparison changes one main variable at a time and records observations. Observe two leaves on the same plant without plucking them. Look at their shape, veins and position in the light. Draw what you see. Do not taste unknown plants. Leaves can make sugars using light. Roots take in water and minerals. Plants respire during day and night.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "Which part usually takes water from soil?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "Roots"
+                  },
+                  {
+                    "id": "b",
+                    "text": "Flowers"
+                  },
+                  {
+                    "id": "c",
+                    "text": "Fruit"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "Roots absorb water and dissolved minerals."
+              },
+              {
+                "id": "q2",
+                "question": "What energy drives photosynthesis?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "Sound"
+                  },
+                  {
+                    "id": "b",
+                    "text": "Light"
+                  },
+                  {
+                    "id": "c",
+                    "text": "Wind alone"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "Light provides energy to make sugars."
+              },
+              {
+                "id": "q3",
+                "question": "When do living plants respire?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "Only at noon"
+                  },
+                  {
+                    "id": "b",
+                    "text": "Only at night"
+                  },
+                  {
+                    "id": "c",
+                    "text": "Day and night"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "Respiration is needed for living processes both day and night."
+              }
+            ]
+          }
+        },
+        "alternateExample": "A plant near a window may lean toward light. Observe its position over several days without changing its watering routine. Observation helps us ask testable questions."
+      },
+      "hi": {
+        "topic": "पौधे",
+        "levels": {
+          "young": {
+            "status": "ok",
+            "topic": "पौधे",
+            "subject": "science",
+            "language": "hi",
+            "standard": 1,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "आइए समझें",
+                "body": "सही परिस्थितियों में बीज पौधा बन सकता है। जड़ें मिट्टी से पानी लेती हैं। तना पत्तियों को सहारा देता है। हरी पत्तियाँ प्रकाश की मदद से पौधे का भोजन बनाती हैं। पत्तियों को छोटी रसोई जैसा सोचो! पौधों को उपयुक्त प्रकाश, पानी और हवा चाहिए। अलग पौधों की ज़रूरतें अलग होती हैं। अधिक पानी हमेशा बेहतर नहीं है।"
+              }
+            ],
+            "example": "एक पौधे की दो पत्तियाँ बिना तोड़े देखें। उनका आकार, शिराएँ और प्रकाश की ओर स्थिति देखें। चित्र बनाएँ। अनजान पौधों को चखें नहीं।",
+            "recap": [
+              "पत्तियाँ प्रकाश से शर्करा बना सकती हैं।",
+              "जड़ें पानी और खनिज लेती हैं।",
+              "पौधे दिन और रात दोनों समय श्वसन करते हैं।"
+            ],
+            "speechText": "पौधे सही परिस्थितियों में बीज पौधा बन सकता है। जड़ें मिट्टी से पानी लेती हैं। तना पत्तियों को सहारा देता है। हरी पत्तियाँ प्रकाश की मदद से पौधे का भोजन बनाती हैं। पत्तियों को छोटी रसोई जैसा सोचो! पौधों को उपयुक्त प्रकाश, पानी और हवा चाहिए। अलग पौधों की ज़रूरतें अलग होती हैं। अधिक पानी हमेशा बेहतर नहीं है। एक पौधे की दो पत्तियाँ बिना तोड़े देखें। उनका आकार, शिराएँ और प्रकाश की ओर स्थिति देखें। चित्र बनाएँ। अनजान पौधों को चखें नहीं। पत्तियाँ प्रकाश से शर्करा बना सकती हैं। जड़ें पानी और खनिज लेती हैं। पौधे दिन और रात दोनों समय श्वसन करते हैं।",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "मिट्टी से पानी कौन सा भाग लेता है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "जड़ें"
+                  },
+                  {
+                    "id": "b",
+                    "text": "फूल"
+                  },
+                  {
+                    "id": "c",
+                    "text": "फल"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "जड़ें पानी और घुले खनिज सोखती हैं।"
+              },
+              {
+                "id": "q2",
+                "question": "प्रकाश संश्लेषण को कौन सी ऊर्जा चलाती है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "ध्वनि"
+                  },
+                  {
+                    "id": "b",
+                    "text": "प्रकाश"
+                  },
+                  {
+                    "id": "c",
+                    "text": "केवल हवा"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "प्रकाश शर्करा बनाने के लिए ऊर्जा देता है।"
+              },
+              {
+                "id": "q3",
+                "question": "जीवित पौधे कब श्वसन करते हैं?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "केवल दोपहर"
+                  },
+                  {
+                    "id": "b",
+                    "text": "केवल रात"
+                  },
+                  {
+                    "id": "c",
+                    "text": "दिन और रात"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "जीवन क्रियाओं के लिए दिन-रात श्वसन ज़रूरी है।"
+              }
+            ]
+          },
+          "middle": {
+            "status": "ok",
+            "topic": "पौधे",
+            "subject": "science",
+            "language": "hi",
+            "standard": 5,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "आइए समझें",
+                "body": "हरे पौधे प्रकाश संश्लेषण से भोजन बनाते हैं। पत्तियों का हरा वर्णक क्लोरोफ़िल प्रकाश सोखता है। पौधा प्रकाश की ऊर्जा, पानी और कार्बन डाइऑक्साइड से शर्करा बनाता है और ऑक्सीजन छोड़ता है। जड़ें पानी और खनिज लेती हैं। तना इन्हें पहुँचाता है। पत्तियों के छोटे रंध्रों से गैसों का आदान-प्रदान होता है। पौधे श्वसन भी करते हैं। वे शर्करा से ऊर्जा निकालते हैं। प्रकाश संश्लेषण के लिए प्रकाश चाहिए, लेकिन श्वसन दिन और रात दोनों समय होता है।"
+              }
+            ],
+            "example": "एक पौधे की दो पत्तियाँ बिना तोड़े देखें। उनका आकार, शिराएँ और प्रकाश की ओर स्थिति देखें। चित्र बनाएँ। अनजान पौधों को चखें नहीं।",
+            "recap": [
+              "पत्तियाँ प्रकाश से शर्करा बना सकती हैं।",
+              "जड़ें पानी और खनिज लेती हैं।",
+              "पौधे दिन और रात दोनों समय श्वसन करते हैं।"
+            ],
+            "speechText": "पौधे हरे पौधे प्रकाश संश्लेषण से भोजन बनाते हैं। पत्तियों का हरा वर्णक क्लोरोफ़िल प्रकाश सोखता है। पौधा प्रकाश की ऊर्जा, पानी और कार्बन डाइऑक्साइड से शर्करा बनाता है और ऑक्सीजन छोड़ता है। जड़ें पानी और खनिज लेती हैं। तना इन्हें पहुँचाता है। पत्तियों के छोटे रंध्रों से गैसों का आदान-प्रदान होता है। पौधे श्वसन भी करते हैं। वे शर्करा से ऊर्जा निकालते हैं। प्रकाश संश्लेषण के लिए प्रकाश चाहिए, लेकिन श्वसन दिन और रात दोनों समय होता है। एक पौधे की दो पत्तियाँ बिना तोड़े देखें। उनका आकार, शिराएँ और प्रकाश की ओर स्थिति देखें। चित्र बनाएँ। अनजान पौधों को चखें नहीं। पत्तियाँ प्रकाश से शर्करा बना सकती हैं। जड़ें पानी और खनिज लेती हैं। पौधे दिन और रात दोनों समय श्वसन करते हैं।",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "मिट्टी से पानी कौन सा भाग लेता है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "जड़ें"
+                  },
+                  {
+                    "id": "b",
+                    "text": "फूल"
+                  },
+                  {
+                    "id": "c",
+                    "text": "फल"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "जड़ें पानी और घुले खनिज सोखती हैं।"
+              },
+              {
+                "id": "q2",
+                "question": "प्रकाश संश्लेषण को कौन सी ऊर्जा चलाती है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "ध्वनि"
+                  },
+                  {
+                    "id": "b",
+                    "text": "प्रकाश"
+                  },
+                  {
+                    "id": "c",
+                    "text": "केवल हवा"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "प्रकाश शर्करा बनाने के लिए ऊर्जा देता है।"
+              },
+              {
+                "id": "q3",
+                "question": "जीवित पौधे कब श्वसन करते हैं?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "केवल दोपहर"
+                  },
+                  {
+                    "id": "b",
+                    "text": "केवल रात"
+                  },
+                  {
+                    "id": "c",
+                    "text": "दिन और रात"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "जीवन क्रियाओं के लिए दिन-रात श्वसन ज़रूरी है।"
+              }
+            ]
+          },
+          "senior": {
+            "status": "ok",
+            "topic": "पौधे",
+            "subject": "science",
+            "language": "hi",
+            "standard": 10,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "आइए समझें",
+                "body": "प्रकाश संश्लेषण में प्रकाश की ऊर्जा कार्बनिक अणुओं की रासायनिक ऊर्जा में बदलती है। सरल रूप में कार्बन डाइऑक्साइड और पानी से ग्लूकोज़ और ऑक्सीजन बनते हैं। हरितलवक का क्लोरोफ़िल प्रकाश सोखता है। रंध्रों से गैसों का आदान-प्रदान होता है। उनका खुलना कार्बन डाइऑक्साइड के प्रवेश और पानी की हानि दोनों को प्रभावित करता है। ज़ाइलम पानी और घुले खनिज पहुँचाता है। फ़्लोएम शर्करा को पौधे के विभिन्न भागों तक ले जाता है। जड़ों को श्वसन के लिए ऑक्सीजन भी चाहिए। अधिक पानी से मिट्टी में ऑक्सीजन कम हो सकती है।"
+              },
+              {
+                "heading": "थोड़ा विस्तार से",
+                "body": "सरल समीकरण है: 6 CO2 + 6 H2O → C6H12O6 + 6 O2, प्रकाश ऊर्जा की सहायता से। यह कई अभिक्रियाओं का सार है, एक ही चरण नहीं। प्रकाश संश्लेषण और श्वसन अलग प्रक्रियाएँ हैं। श्वसन से जीवन क्रियाओं के लिए उपयोगी ऊर्जा मिलती है और यह दिन-रात जीवित कोशिकाओं में होता है। पौधे अपना अधिकांश शुष्क द्रव्यमान मिट्टी के ठोस भोजन से नहीं लेते। उसका बड़ा भाग हवा की कार्बन डाइऑक्साइड से आता है। मिट्टी के खनिज फिर भी आवश्यक हैं। प्रकाश जैसे कारक का अध्ययन करने के लिए समान पौधों में पानी, मिट्टी और बाकी परिस्थितियाँ समान रखें। निष्पक्ष तुलना में एक मुख्य कारक बदलें और अवलोकन लिखें।"
+              }
+            ],
+            "example": "एक पौधे की दो पत्तियाँ बिना तोड़े देखें। उनका आकार, शिराएँ और प्रकाश की ओर स्थिति देखें। चित्र बनाएँ। अनजान पौधों को चखें नहीं।",
+            "recap": [
+              "पत्तियाँ प्रकाश से शर्करा बना सकती हैं।",
+              "जड़ें पानी और खनिज लेती हैं।",
+              "पौधे दिन और रात दोनों समय श्वसन करते हैं।"
+            ],
+            "speechText": "पौधे प्रकाश संश्लेषण में प्रकाश की ऊर्जा कार्बनिक अणुओं की रासायनिक ऊर्जा में बदलती है। सरल रूप में कार्बन डाइऑक्साइड और पानी से ग्लूकोज़ और ऑक्सीजन बनते हैं। हरितलवक का क्लोरोफ़िल प्रकाश सोखता है। रंध्रों से गैसों का आदान-प्रदान होता है। उनका खुलना कार्बन डाइऑक्साइड के प्रवेश और पानी की हानि दोनों को प्रभावित करता है। ज़ाइलम पानी और घुले खनिज पहुँचाता है। फ़्लोएम शर्करा को पौधे के विभिन्न भागों तक ले जाता है। जड़ों को श्वसन के लिए ऑक्सीजन भी चाहिए। अधिक पानी से मिट्टी में ऑक्सीजन कम हो सकती है। सरल समीकरण है: 6 CO2 + 6 H2O → C6H12O6 + 6 O2, प्रकाश ऊर्जा की सहायता से। यह कई अभिक्रियाओं का सार है, एक ही चरण नहीं। प्रकाश संश्लेषण और श्वसन अलग प्रक्रियाएँ हैं। श्वसन से जीवन क्रियाओं के लिए उपयोगी ऊर्जा मिलती है और यह दिन-रात जीवित कोशिकाओं में होता है। पौधे अपना अधिकांश शुष्क द्रव्यमान मिट्टी के ठोस भोजन से नहीं लेते। उसका बड़ा भाग हवा की कार्बन डाइऑक्साइड से आता है। मिट्टी के खनिज फिर भी आवश्यक हैं। प्रकाश जैसे कारक का अध्ययन करने के लिए समान पौधों में पानी, मिट्टी और बाकी परिस्थितियाँ समान रखें। निष्पक्ष तुलना में एक मुख्य कारक बदलें और अवलोकन लिखें। एक पौधे की दो पत्तियाँ बिना तोड़े देखें। उनका आकार, शिराएँ और प्रकाश की ओर स्थिति देखें। चित्र बनाएँ। अनजान पौधों को चखें नहीं। पत्तियाँ प्रकाश से शर्करा बना सकती हैं। जड़ें पानी और खनिज लेती हैं। पौधे दिन और रात दोनों समय श्वसन करते हैं।",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "मिट्टी से पानी कौन सा भाग लेता है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "जड़ें"
+                  },
+                  {
+                    "id": "b",
+                    "text": "फूल"
+                  },
+                  {
+                    "id": "c",
+                    "text": "फल"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "जड़ें पानी और घुले खनिज सोखती हैं।"
+              },
+              {
+                "id": "q2",
+                "question": "प्रकाश संश्लेषण को कौन सी ऊर्जा चलाती है?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "ध्वनि"
+                  },
+                  {
+                    "id": "b",
+                    "text": "प्रकाश"
+                  },
+                  {
+                    "id": "c",
+                    "text": "केवल हवा"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "प्रकाश शर्करा बनाने के लिए ऊर्जा देता है।"
+              },
+              {
+                "id": "q3",
+                "question": "जीवित पौधे कब श्वसन करते हैं?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "केवल दोपहर"
+                  },
+                  {
+                    "id": "b",
+                    "text": "केवल रात"
+                  },
+                  {
+                    "id": "c",
+                    "text": "दिन और रात"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "जीवन क्रियाओं के लिए दिन-रात श्वसन ज़रूरी है।"
+              }
+            ]
+          }
+        },
+        "alternateExample": "खिड़की के पास पौधा प्रकाश की ओर झुक सकता है। पानी देने की दिनचर्या बदले बिना कई दिनों तक देखें। अवलोकन से जाँचने योग्य सवाल बनते हैं।"
+      },
+      "mr": {
+        "topic": "वनस्पती",
+        "levels": {
+          "young": {
+            "status": "ok",
+            "topic": "वनस्पती",
+            "subject": "science",
+            "language": "mr",
+            "standard": 1,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "समजून घेऊया",
+                "body": "योग्य परिस्थितीत बीजापासून रोप वाढू शकते. मुळे मातीतून पाणी घेतात. खोड पानांना आधार देते. हिरवी पाने प्रकाशाच्या मदतीने झाडाचे अन्न तयार करतात. पाने म्हणजे छोट्या स्वयंपाकघरांसारखी समज! झाडांना योग्य प्रकाश, पाणी आणि हवा हवी. वेगवेगळ्या झाडांच्या गरजा वेगळ्या असतात. जास्त पाणी नेहमीच चांगले असे नसते."
+              }
+            ],
+            "example": "एका झाडाची दोन पाने न तोडता पाहा. आकार, शिरा आणि प्रकाशाच्या दिशेने त्यांची स्थिती तपासा. चित्र काढा. अनोळखी वनस्पती चाखू नका.",
+            "recap": [
+              "पाने प्रकाशाने शर्करा बनवू शकतात.",
+              "मुळे पाणी आणि खनिजे घेतात.",
+              "वनस्पती दिवस आणि रात्र दोन्ही वेळा श्वसन करतात."
+            ],
+            "speechText": "वनस्पती योग्य परिस्थितीत बीजापासून रोप वाढू शकते. मुळे मातीतून पाणी घेतात. खोड पानांना आधार देते. हिरवी पाने प्रकाशाच्या मदतीने झाडाचे अन्न तयार करतात. पाने म्हणजे छोट्या स्वयंपाकघरांसारखी समज! झाडांना योग्य प्रकाश, पाणी आणि हवा हवी. वेगवेगळ्या झाडांच्या गरजा वेगळ्या असतात. जास्त पाणी नेहमीच चांगले असे नसते. एका झाडाची दोन पाने न तोडता पाहा. आकार, शिरा आणि प्रकाशाच्या दिशेने त्यांची स्थिती तपासा. चित्र काढा. अनोळखी वनस्पती चाखू नका. पाने प्रकाशाने शर्करा बनवू शकतात. मुळे पाणी आणि खनिजे घेतात. वनस्पती दिवस आणि रात्र दोन्ही वेळा श्वसन करतात.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "मातीतून पाणी कोणता भाग घेतो?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "मुळे"
+                  },
+                  {
+                    "id": "b",
+                    "text": "फुले"
+                  },
+                  {
+                    "id": "c",
+                    "text": "फळे"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "मुळे पाणी आणि विरघळलेली खनिजे शोषतात."
+              },
+              {
+                "id": "q2",
+                "question": "प्रकाशसंश्लेषणाला कोणती ऊर्जा लागते?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "आवाज"
+                  },
+                  {
+                    "id": "b",
+                    "text": "प्रकाश"
+                  },
+                  {
+                    "id": "c",
+                    "text": "फक्त वारा"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "शर्करा तयार करण्यासाठी प्रकाश ऊर्जा देतो."
+              },
+              {
+                "id": "q3",
+                "question": "जिवंत वनस्पती कधी श्वसन करतात?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "फक्त दुपारी"
+                  },
+                  {
+                    "id": "b",
+                    "text": "फक्त रात्री"
+                  },
+                  {
+                    "id": "c",
+                    "text": "दिवस आणि रात्र"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "जीवनक्रियांसाठी दिवस-रात्र श्वसन आवश्यक आहे."
+              }
+            ]
+          },
+          "middle": {
+            "status": "ok",
+            "topic": "वनस्पती",
+            "subject": "science",
+            "language": "mr",
+            "standard": 5,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "समजून घेऊया",
+                "body": "हिरव्या वनस्पती प्रकाशसंश्लेषणातून अन्न बनवतात. पानांतील हरितद्रव्य प्रकाश शोषते. वनस्पती प्रकाश ऊर्जा, पाणी आणि कार्बन डायऑक्साइड वापरून शर्करा तयार करते आणि ऑक्सिजन सोडते. मुळे पाणी आणि खनिजे शोषतात. खोड त्यांच्या वाहतुकीत मदत करते. पानांवरील सूक्ष्म रंध्रांतून वायूंची देवाणघेवाण होते. वनस्पती श्वसनही करतात. शर्करेतून ऊर्जा मिळवतात. प्रकाशसंश्लेषणासाठी प्रकाश हवा, पण श्वसन दिवस आणि रात्र दोन्ही वेळा होते. पाण्याची गरज वनस्पती आणि मातीवर अवलंबून असते."
+              }
+            ],
+            "example": "एका झाडाची दोन पाने न तोडता पाहा. आकार, शिरा आणि प्रकाशाच्या दिशेने त्यांची स्थिती तपासा. चित्र काढा. अनोळखी वनस्पती चाखू नका.",
+            "recap": [
+              "पाने प्रकाशाने शर्करा बनवू शकतात.",
+              "मुळे पाणी आणि खनिजे घेतात.",
+              "वनस्पती दिवस आणि रात्र दोन्ही वेळा श्वसन करतात."
+            ],
+            "speechText": "वनस्पती हिरव्या वनस्पती प्रकाशसंश्लेषणातून अन्न बनवतात. पानांतील हरितद्रव्य प्रकाश शोषते. वनस्पती प्रकाश ऊर्जा, पाणी आणि कार्बन डायऑक्साइड वापरून शर्करा तयार करते आणि ऑक्सिजन सोडते. मुळे पाणी आणि खनिजे शोषतात. खोड त्यांच्या वाहतुकीत मदत करते. पानांवरील सूक्ष्म रंध्रांतून वायूंची देवाणघेवाण होते. वनस्पती श्वसनही करतात. शर्करेतून ऊर्जा मिळवतात. प्रकाशसंश्लेषणासाठी प्रकाश हवा, पण श्वसन दिवस आणि रात्र दोन्ही वेळा होते. पाण्याची गरज वनस्पती आणि मातीवर अवलंबून असते. एका झाडाची दोन पाने न तोडता पाहा. आकार, शिरा आणि प्रकाशाच्या दिशेने त्यांची स्थिती तपासा. चित्र काढा. अनोळखी वनस्पती चाखू नका. पाने प्रकाशाने शर्करा बनवू शकतात. मुळे पाणी आणि खनिजे घेतात. वनस्पती दिवस आणि रात्र दोन्ही वेळा श्वसन करतात.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "मातीतून पाणी कोणता भाग घेतो?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "मुळे"
+                  },
+                  {
+                    "id": "b",
+                    "text": "फुले"
+                  },
+                  {
+                    "id": "c",
+                    "text": "फळे"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "मुळे पाणी आणि विरघळलेली खनिजे शोषतात."
+              },
+              {
+                "id": "q2",
+                "question": "प्रकाशसंश्लेषणाला कोणती ऊर्जा लागते?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "आवाज"
+                  },
+                  {
+                    "id": "b",
+                    "text": "प्रकाश"
+                  },
+                  {
+                    "id": "c",
+                    "text": "फक्त वारा"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "शर्करा तयार करण्यासाठी प्रकाश ऊर्जा देतो."
+              },
+              {
+                "id": "q3",
+                "question": "जिवंत वनस्पती कधी श्वसन करतात?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "फक्त दुपारी"
+                  },
+                  {
+                    "id": "b",
+                    "text": "फक्त रात्री"
+                  },
+                  {
+                    "id": "c",
+                    "text": "दिवस आणि रात्र"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "जीवनक्रियांसाठी दिवस-रात्र श्वसन आवश्यक आहे."
+              }
+            ]
+          },
+          "senior": {
+            "status": "ok",
+            "topic": "वनस्पती",
+            "subject": "science",
+            "language": "mr",
+            "standard": 10,
+            "extractedText": "",
+            "sections": [
+              {
+                "heading": "समजून घेऊया",
+                "body": "प्रकाशसंश्लेषणात प्रकाश ऊर्जेचे रूपांतर सेंद्रिय रेणूंमधील रासायनिक ऊर्जेत होते. सोप्या वर्णनात कार्बन डायऑक्साइड आणि पाण्यापासून ग्लुकोज आणि ऑक्सिजन बनतात. हरितलवकातील हरितद्रव्य प्रकाश शोषते. रंध्रांतून वायूंची देवाणघेवाण होते. रंध्रे उघडल्याने कार्बन डायऑक्साइडचा प्रवेश आणि पाण्याची हानी दोन्ही बदलतात. जलवाहिन्या पाणी आणि विरघळलेली खनिजे नेतात. रसवाहिन्या शर्करा आणि इतर पदार्थ वनस्पतीच्या भागांत पोहोचवतात. मुळांनाही श्वसनासाठी ऑक्सिजन लागतो. पाणी साचल्यास मातीत ऑक्सिजन कमी पडून झाडाला इजा होऊ शकते."
+              },
+              {
+                "heading": "थोडे सविस्तर",
+                "body": "सोपे समीकरण: 6 CO2 + 6 H2O → C6H12O6 + 6 O2, प्रकाश ऊर्जेच्या मदतीने. हे अनेक अभिक्रियांचे सार आहे, एकच टप्पा नाही. प्रकाशसंश्लेषण आणि श्वसन वेगळ्या प्रक्रिया आहेत. श्वसनातून जीवनक्रियांसाठी उपयोगी ऊर्जा मिळते आणि ते जिवंत पेशींमध्ये दिवस-रात्र घडते. वनस्पतींचे बहुतांश कोरडे वस्तुमान मातीतून घेतलेल्या घन अन्नापासून बनत नाही. त्याचा मोठा भाग हवेतील कार्बन डायऑक्साइडपासून येतो. मातीतील खनिजे तरीही आवश्यक आहेत. प्रकाशाचा परिणाम अभ्यासताना समान रोपांना पाणी, माती आणि इतर परिस्थिती समान ठेवा. योग्य तुलनेसाठी एक मुख्य घटक बदला आणि निरीक्षणे नोंदवा."
+              }
+            ],
+            "example": "एका झाडाची दोन पाने न तोडता पाहा. आकार, शिरा आणि प्रकाशाच्या दिशेने त्यांची स्थिती तपासा. चित्र काढा. अनोळखी वनस्पती चाखू नका.",
+            "recap": [
+              "पाने प्रकाशाने शर्करा बनवू शकतात.",
+              "मुळे पाणी आणि खनिजे घेतात.",
+              "वनस्पती दिवस आणि रात्र दोन्ही वेळा श्वसन करतात."
+            ],
+            "speechText": "वनस्पती प्रकाशसंश्लेषणात प्रकाश ऊर्जेचे रूपांतर सेंद्रिय रेणूंमधील रासायनिक ऊर्जेत होते. सोप्या वर्णनात कार्बन डायऑक्साइड आणि पाण्यापासून ग्लुकोज आणि ऑक्सिजन बनतात. हरितलवकातील हरितद्रव्य प्रकाश शोषते. रंध्रांतून वायूंची देवाणघेवाण होते. रंध्रे उघडल्याने कार्बन डायऑक्साइडचा प्रवेश आणि पाण्याची हानी दोन्ही बदलतात. जलवाहिन्या पाणी आणि विरघळलेली खनिजे नेतात. रसवाहिन्या शर्करा आणि इतर पदार्थ वनस्पतीच्या भागांत पोहोचवतात. मुळांनाही श्वसनासाठी ऑक्सिजन लागतो. पाणी साचल्यास मातीत ऑक्सिजन कमी पडून झाडाला इजा होऊ शकते. सोपे समीकरण: 6 CO2 + 6 H2O → C6H12O6 + 6 O2, प्रकाश ऊर्जेच्या मदतीने. हे अनेक अभिक्रियांचे सार आहे, एकच टप्पा नाही. प्रकाशसंश्लेषण आणि श्वसन वेगळ्या प्रक्रिया आहेत. श्वसनातून जीवनक्रियांसाठी उपयोगी ऊर्जा मिळते आणि ते जिवंत पेशींमध्ये दिवस-रात्र घडते. वनस्पतींचे बहुतांश कोरडे वस्तुमान मातीतून घेतलेल्या घन अन्नापासून बनत नाही. त्याचा मोठा भाग हवेतील कार्बन डायऑक्साइडपासून येतो. मातीतील खनिजे तरीही आवश्यक आहेत. प्रकाशाचा परिणाम अभ्यासताना समान रोपांना पाणी, माती आणि इतर परिस्थिती समान ठेवा. योग्य तुलनेसाठी एक मुख्य घटक बदला आणि निरीक्षणे नोंदवा. एका झाडाची दोन पाने न तोडता पाहा. आकार, शिरा आणि प्रकाशाच्या दिशेने त्यांची स्थिती तपासा. चित्र काढा. अनोळखी वनस्पती चाखू नका. पाने प्रकाशाने शर्करा बनवू शकतात. मुळे पाणी आणि खनिजे घेतात. वनस्पती दिवस आणि रात्र दोन्ही वेळा श्वसन करतात.",
+            "quiz": [
+              {
+                "id": "q1",
+                "question": "मातीतून पाणी कोणता भाग घेतो?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "मुळे"
+                  },
+                  {
+                    "id": "b",
+                    "text": "फुले"
+                  },
+                  {
+                    "id": "c",
+                    "text": "फळे"
+                  }
+                ],
+                "correctOptionId": "a",
+                "feedback": "मुळे पाणी आणि विरघळलेली खनिजे शोषतात."
+              },
+              {
+                "id": "q2",
+                "question": "प्रकाशसंश्लेषणाला कोणती ऊर्जा लागते?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "आवाज"
+                  },
+                  {
+                    "id": "b",
+                    "text": "प्रकाश"
+                  },
+                  {
+                    "id": "c",
+                    "text": "फक्त वारा"
+                  }
+                ],
+                "correctOptionId": "b",
+                "feedback": "शर्करा तयार करण्यासाठी प्रकाश ऊर्जा देतो."
+              },
+              {
+                "id": "q3",
+                "question": "जिवंत वनस्पती कधी श्वसन करतात?",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "फक्त दुपारी"
+                  },
+                  {
+                    "id": "b",
+                    "text": "फक्त रात्री"
+                  },
+                  {
+                    "id": "c",
+                    "text": "दिवस आणि रात्र"
+                  }
+                ],
+                "correctOptionId": "c",
+                "feedback": "जीवनक्रियांसाठी दिवस-रात्र श्वसन आवश्यक आहे."
+              }
+            ]
+          }
+        },
+        "alternateExample": "खिडकीजवळचे रोप प्रकाशाकडे वळू शकते. पाणी देण्याची पद्धत न बदलता काही दिवस निरीक्षण करा. निरीक्षणातून तपासता येणारे प्रश्न सुचतात."
+      }
+    }
+  }
+]

@@ -1,0 +1,3 @@
+12-14 16:08:46.148  6568  6584 I TestRunner: started: imageEncodingIsBoundedAndRotatable(in.balmitra.ai.LocalDataTest)
+12-14 16:08:46.177  6568  6579 I art     : Background sticky concurrent mark sweep GC freed 3050(193KB) AllocSpace objects, 0(0B) LOS objects, 0% free, 43MB/43MB, paused 5.908ms total 25.177ms
+12-14 16:08:46.244  6568  6584 I TestRunner: finished: imageEncodingIsBoundedAndRotatable(in.balmitra.ai.LocalDataTest)

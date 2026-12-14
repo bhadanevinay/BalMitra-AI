@@ -1,0 +1,127 @@
+12-14 16:08:26.588  6568  6584 I TestRunner: started: cameraSampleSupportsRotationAndCropWithoutPermission(in.balmitra.ai.DemoJourneyTest)
+12-14 16:08:26.590  6568  6583 D WM-PackageManagerHelper: androidx.work.impl.background.systemalarm.RescheduleReceiver enabled
+12-14 16:08:26.651  6568  6586 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=61c43a86-eb53-4a44-8c84-d2ccfb64af89, tags={ in.balmitra.ai.ExpiryWorker } ]
+12-14 16:08:26.682  6568  6568 D WM-Processor: Processor 61c43a86-eb53-4a44-8c84-d2ccfb64af89 executed; reschedule = false
+12-14 16:08:26.682  6568  6584 I Tracing : Tracer added: class androidx.test.platform.tracing.AndroidXTracer
+12-14 16:08:26.694  6568  6584 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@d8201d5]
+12-14 16:08:26.703  6568  6583 D WM-GreedyScheduler: Cancelling work ID 61c43a86-eb53-4a44-8c84-d2ccfb64af89
+12-14 16:08:26.710  6568  6583 D WM-SystemJobScheduler: Scheduling work ID 61c43a86-eb53-4a44-8c84-d2ccfb64af89Job ID 1
+12-14 16:08:26.724  6568  6584 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-14 16:08:26.826  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@d9876af in: PRE_ON_CREATE
+12-14 16:08:26.826  6568  6568 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-14 16:08:26.866  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@d9876af in: CREATED
+12-14 16:08:26.866  6568  6568 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=in.balmitra.ai.MainActivity@d9876af
+12-14 16:08:26.866  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@d9876af in: STARTED
+12-14 16:08:26.866  6568  6568 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=in.balmitra.ai.MainActivity@d9876af
+12-14 16:08:26.874  1310  1790 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8294400
+12-14 16:08:26.884  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@d9876af in: RESUMED
+12-14 16:08:26.884  6568  6568 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=in.balmitra.ai.MainActivity@d9876af
+12-14 16:08:26.901  1310  6093 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-14 16:08:26.908  1851  1851 W asset   : Asset path /data/app/in.balmitra.ai-2/base.apk is neither a directory nor file (type=1).
+12-14 16:08:26.915  6568  6568 D         : HostConnection::get() New Host Connection established 0x7f196eac3520, tid 6568
+12-14 16:08:26.923  1851  1851 W PackageManager: Failure retrieving resources for in.balmitra.ai
+12-14 16:08:26.923  1851  1851 W asset   : Asset path /data/app/in.balmitra.ai-2/base.apk is neither a directory nor file (type=1).
+12-14 16:08:26.924  1851  1851 W PackageManager: Failure retrieving resources for in.balmitra.ai
+12-14 16:08:26.924  1851  1851 W asset   : Asset path /data/app/in.balmitra.ai-2/base.apk is neither a directory nor file (type=1).
+12-14 16:08:26.925  2469  2507 D EGL_emulation: eglMakeCurrent: 0x7f1971451320: ver 2 0 (tinfo 0x7f197140c740)
+12-14 16:08:26.932  1851  1851 W PackageManager: Failure retrieving resources for in.balmitra.ai
+12-14 16:08:27.102  6568  6573 I art     : Do partial code cache collection, code=26KB, data=28KB
+12-14 16:08:27.102  6568  6573 I art     : After code cache collection, code=26KB, data=28KB
+12-14 16:08:27.102  6568  6573 I art     : Increasing code cache capacity to 128KB
+12-14 16:08:27.215  6568  6573 I art     : Do partial code cache collection, code=61KB, data=58KB
+12-14 16:08:27.215  6568  6573 I art     : After code cache collection, code=52KB, data=50KB
+12-14 16:08:27.215  6568  6573 I art     : Increasing code cache capacity to 256KB
+12-14 16:08:27.354  6568  6595 D         : HostConnection::get() New Host Connection established 0x7f197141c0e0, tid 6595
+12-14 16:08:27.358  6568  6595 I OpenGLRenderer: Initialized EGL, version 1.4
+12-14 16:08:27.358  6568  6595 D OpenGLRenderer: Swap behavior 1
+12-14 16:08:27.362  6568  6595 D EGL_emulation: eglCreateContext: 0x7f1971453ec0: maj 2 min 0 rcv 2
+12-14 16:08:27.365  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:27.416  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:27.861  1647  1668 I ActivityManager: Displayed in.balmitra.ai/.MainActivity: +1s74ms
+12-14 16:08:27.967  6568  6573 I art     : Do full code cache collection, code=124KB, data=122KB
+12-14 16:08:27.967  6568  6573 I art     : After code cache collection, code=104KB, data=77KB
+12-14 16:08:28.008  6568  6573 I art     : Do partial code cache collection, code=124KB, data=98KB
+12-14 16:08:28.009  6568  6573 I art     : After code cache collection, code=124KB, data=98KB
+12-14 16:08:28.009  6568  6573 I art     : Increasing code cache capacity to 512KB
+12-14 16:08:28.250  6568  6573 I art     : Compiler allocated 4MB to compile void androidx.navigation.compose.NavHostKt.NavHost(androidx.navigation.NavHostController, androidx.navigation.NavGraph, androidx.compose.ui.Modifier, androidx.compose.ui.Alignment, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function1, androidx.compose.runtime.Composer, int, int)
+12-14 16:08:28.272  6568  6573 I art     : Do full code cache collection, code=251KB, data=242KB
+12-14 16:08:28.272  6568  6573 I art     : After code cache collection, code=234KB, data=190KB
+12-14 16:08:28.281  6568  6573 I art     : Do partial code cache collection, code=240KB, data=203KB
+12-14 16:08:28.282  6568  6573 I art     : After code cache collection, code=236KB, data=200KB
+12-14 16:08:28.282  6568  6573 I art     : Increasing code cache capacity to 1024KB
+12-14 16:08:28.637  6568  6573 I art     : Do full code cache collection, code=505KB, data=461KB
+12-14 16:08:28.637  6568  6573 I art     : After code cache collection, code=469KB, data=380KB
+12-14 16:08:28.733  6568  6573 I art     : Do partial code cache collection, code=480KB, data=429KB
+12-14 16:08:28.733  6568  6573 I art     : After code cache collection, code=477KB, data=428KB
+12-14 16:08:28.733  6568  6573 I art     : Increasing code cache capacity to 2MB
+12-14 16:08:28.733  6568  6573 I art     : Compiler allocated 5MB to compile void in.balmitra.ai.ui.AppUiKt$ProfileSetup$1.invoke(androidx.compose.foundation.layout.ColumnScope, androidx.compose.runtime.Composer, int)
+12-14 16:08:29.447  6568  6573 I art     : JIT allocated 64KB for stack maps of void in.balmitra.ai.ui.AppUiKt$HomeScreen$1.invoke(androidx.compose.foundation.layout.ColumnScope, androidx.compose.runtime.Composer, int)
+12-14 16:08:29.450  6568  6573 I art     : Compiler allocated 11MB to compile void in.balmitra.ai.ui.AppUiKt$HomeScreen$1.invoke(androidx.compose.foundation.layout.ColumnScope, androidx.compose.runtime.Composer, int)
+12-14 16:08:29.674  6568  6573 I art     : Do full code cache collection, code=1012KB, data=979KB
+12-14 16:08:29.674  6568  6573 I art     : After code cache collection, code=980KB, data=880KB
+12-14 16:08:29.716  6568  6573 I art     : Do partial code cache collection, code=984KB, data=891KB
+12-14 16:08:29.716  6568  6573 I art     : After code cache collection, code=982KB, data=890KB
+12-14 16:08:29.716  6568  6573 I art     : Increasing code cache capacity to 3MB
+12-14 16:08:29.741  6568  6568 D QuirkSettingsLoader: QuirkSettings$MetadataHolderService is not found.
+12-14 16:08:29.741  6568  6568 D CameraX : QuirkSettings from app metadata: null
+12-14 16:08:29.742  6568  6568 D CameraX : QuirkSettings by default: QuirkSettings{enabledWhenDeviceHasQuirk=true, forceEnabledQuirks=[], forceDisabledQuirks=[]}
+12-14 16:08:29.749  6568  6601 D DeviceQuirks: camera2 DeviceQuirks =
+12-14 16:08:29.754  6568  6601 I CameraManagerGlobal: Connecting to camera service
+12-14 16:08:29.785  1380  1678 V EmulatedCamera_Camera: getCameraInfo
+12-14 16:08:29.786  1380  1678 V EmulatedCamera_BaseCamera: getCameraInfo
+12-14 16:08:29.787  1380  1678 I CameraService: getCameraCharacteristics: Switching to HAL1 shim implementation...
+12-14 16:08:29.787  1380  1678 V EmulatedCamera_Camera: getCameraInfo
+12-14 16:08:29.787  1380  1678 V EmulatedCamera_BaseCamera: getCameraInfo
+12-14 16:08:29.789  1380  2141 V EmulatedCamera_Camera: getCameraInfo
+12-14 16:08:29.789  1380  2141 V EmulatedCamera_BaseCamera: getCameraInfo
+12-14 16:08:29.789  1380  1678 V EmulatedCamera_Camera: getCameraInfo
+12-14 16:08:29.789  1380  1678 V EmulatedCamera_BaseCamera: getCameraInfo
+12-14 16:08:29.802  6568  6601 D CameraRepository: Added camera: 0
+12-14 16:08:29.804  6568  6601 D CameraQuirks: camera2 CameraQuirks = AeFpsRangeLegacyQuirk | CamcorderProfileResolutionQuirk | LegacyCameraOutputConfigNullPointerQuirk | LegacyCameraSurfaceCleanupQuirk | ConfigureSurfaceToSecondarySessionFailQuirk | PreviewOrientationIncorrectQuirk | CaptureSessionStuckQuirk | IncorrectCaptureStateQuirk
+12-14 16:08:29.813  6568  6601 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_LEGACY
+12-14 16:08:29.817  6568  6601 D CameraValidator: Verifying camera lens facing on generic_x86_64, lensFacingInteger: null
+12-14 16:08:30.015  2182  6461 I Vision  : Requesting optional module download of ocr.
+12-14 16:08:30.026  2182  6461 I Vision  : Checking for download completion for 249805 -- ocr
+12-14 16:08:30.034  2182  6461 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-14 16:08:30.117  6568  6573 I art     : Compiler allocated 6MB to compile void in.balmitra.ai.ui.InputScreensKt$CameraScreen$2.invoke(androidx.compose.foundation.layout.ColumnScope, androidx.compose.runtime.Composer, int)
+12-14 16:08:30.268  1310  6093 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8294400
+12-14 16:08:30.273  6559  6566 D         : HostConnection::get() New Host Connection established 0x73635961b1e0, tid 6566
+12-14 16:08:30.891  6568  6568 I TextToSpeech: Sucessfully bound to com.google.android.tts
+12-14 16:08:30.909  6606  6606 W art     : Unexpected CPU variant for X86 using defaults: x86
+12-14 16:08:30.950  6568  6568 W TextToSpeech: stop failed: not bound to TTS engine
+12-14 16:08:31.052  6606  6606 W System  : ClassLoader referenced unknown path: /system/app/GoogleTTS/lib/x86
+12-14 16:08:31.137  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@d9876af in: PAUSED
+12-14 16:08:31.137  6568  6568 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=in.balmitra.ai.MainActivity@d9876af
+12-14 16:08:31.146  6620  6620 I art     : Late-enabling -Xcheck:jni
+12-14 16:08:31.146  6620  6620 W art     : Unexpected CPU variant for X86 using defaults: x86_64
+12-14 16:08:31.176  1310  1790 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2650112
+12-14 16:08:31.179  1647  2959 D         : HostConnection::get() New Host Connection established 0x7f197141b2a0, tid 2959
+12-14 16:08:31.194  1310  6093 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8294400
+12-14 16:08:31.245  6620  6620 W System  : ClassLoader referenced unknown path: /data/app/in.balmitra.ai.test-1/lib/x86_64
+12-14 16:08:31.273  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:31.288  1851  2072 D EGL_emulation: eglMakeCurrent: 0x7f1971443be0: ver 2 0 (tinfo 0x7f197140c680)
+12-14 16:08:31.303  1647  1657 W art     : Suspending all threads took: 5.119ms
+12-14 16:08:31.311  1851  2072 D EGL_emulation: eglMakeCurrent: 0x7f1971443be0: ver 2 0 (tinfo 0x7f197140c680)
+12-14 16:08:31.314  1647  1657 I art     : Background partial concurrent mark sweep GC freed 35198(2MB) AllocSpace objects, 7(140KB) LOS objects, 21% free, 14MB/18MB, paused 8.293ms total 120.379ms
+12-14 16:08:31.321  1851  2072 D EGL_emulation: eglMakeCurrent: 0x7f1971443be0: ver 2 0 (tinfo 0x7f197140c680)
+12-14 16:08:31.331  1310  1790 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-14 16:08:31.334  6620  6620 D         : HostConnection::get() New Host Connection established 0x7f196eb7a940, tid 6620
+12-14 16:08:31.339  6606  6606 I GAv4    : Google Analytics 7.8.95 is starting up. To enable debug logging on a device run:
+12-14 16:08:31.339  6606  6606 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-14 16:08:31.339  6606  6606 I GAv4    :   adb logcat -s GAv4
+12-14 16:08:31.364  6568  6568 W TextToSpeech: stop failed: not bound to TTS engine
+12-14 16:08:31.367  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@d9876af in: STOPPED
+12-14 16:08:31.367  6568  6568 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=in.balmitra.ai.MainActivity@d9876af
+12-14 16:08:31.374  6568  6568 W TextToSpeech: stop failed: not bound to TTS engine
+12-14 16:08:31.380  6606  6606 W GAv4    : AnalyticsReceiver is not registered or is disabled. Register the receiver for reliable dispatching on non-Google Play devices. See http://goo.gl/8Rd3yj for instructions.
+12-14 16:08:31.383  6620  6637 D         : HostConnection::get() New Host Connection established 0x7f197141b4e0, tid 6637
+12-14 16:08:31.382  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@d9876af in: DESTROYED
+12-14 16:08:31.384  6620  6637 I OpenGLRenderer: Initialized EGL, version 1.4
+12-14 16:08:31.384  6620  6637 D OpenGLRenderer: Swap behavior 1
+12-14 16:08:31.384  6568  6568 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-14 16:08:31.387  6620  6637 D EGL_emulation: eglCreateContext: 0x7f197143b0a0: maj 2 min 0 rcv 2
+12-14 16:08:31.389  6620  6637 D EGL_emulation: eglMakeCurrent: 0x7f197143b0a0: ver 2 0 (tinfo 0x7f197140c360)
+12-14 16:08:31.399  6620  6637 D EGL_emulation: eglMakeCurrent: 0x7f197143b0a0: ver 2 0 (tinfo 0x7f197140c360)
+12-14 16:08:31.401  6606  6606 W GAv4    : CampaignTrackingReceiver is not registered, not exported or is disabled. Installation campaign tracking is not possible. See http://goo.gl/8Rd3yj for instructions.
+12-14 16:08:31.419  6568  6584 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@d8201d5]
+12-14 16:08:31.421  6568  6584 I TestRunner: finished: cameraSampleSupportsRotationAndCropWithoutPermission(in.balmitra.ai.DemoJourneyTest)

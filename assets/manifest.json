@@ -1,0 +1,142 @@
+[
+  {
+    "name": "owl",
+    "path": "android\\app\\src\\main\\res\\drawable-nodpi\\art_owl.webp",
+    "width": 512,
+    "height": 512,
+    "bytes": 22772,
+    "creator": "BalMitra AI procedural artwork",
+    "license": "CC0-1.0",
+    "source": "tools/generate_assets.py"
+  },
+  {
+    "name": "fox",
+    "path": "android\\app\\src\\main\\res\\drawable-nodpi\\art_fox.webp",
+    "width": 512,
+    "height": 512,
+    "bytes": 20678,
+    "creator": "BalMitra AI procedural artwork",
+    "license": "CC0-1.0",
+    "source": "tools/generate_assets.py"
+  },
+  {
+    "name": "elephant",
+    "path": "android\\app\\src\\main\\res\\drawable-nodpi\\art_elephant.webp",
+    "width": 512,
+    "height": 512,
+    "bytes": 18106,
+    "creator": "BalMitra AI procedural artwork",
+    "license": "CC0-1.0",
+    "source": "tools/generate_assets.py"
+  },
+  {
+    "name": "astronaut",
+    "path": "android\\app\\src\\main\\res\\drawable-nodpi\\art_astronaut.webp",
+    "width": 512,
+    "height": 512,
+    "bytes": 19270,
+    "creator": "BalMitra AI procedural artwork",
+    "license": "CC0-1.0",
+    "source": "tools/generate_assets.py"
+  },
+  {
+    "name": "planet",
+    "path": "android\\app\\src\\main\\res\\drawable-nodpi\\art_planet.webp",
+    "width": 512,
+    "height": 512,
+    "bytes": 22542,
+    "creator": "BalMitra AI procedural artwork",
+    "license": "CC0-1.0",
+    "source": "tools/generate_assets.py"
+  },
+  {
+    "name": "flask",
+    "path": "android\\app\\src\\main\\res\\drawable-nodpi\\art_flask.webp",
+    "width": 512,
+    "height": 512,
+    "bytes": 11404,
+    "creator": "BalMitra AI procedural artwork",
+    "license": "CC0-1.0",
+    "source": "tools/generate_assets.py"
+  },
+  {
+    "name": "camera",
+    "path": "android\\app\\src\\main\\res\\drawable-nodpi\\art_camera.webp",
+    "width": 512,
+    "height": 512,
+    "bytes": 12798,
+    "creator": "BalMitra AI procedural artwork",
+    "license": "CC0-1.0",
+    "source": "tools/generate_assets.py"
+  },
+  {
+    "name": "microphone",
+    "path": "android\\app\\src\\main\\res\\drawable-nodpi\\art_microphone.webp",
+    "width": 512,
+    "height": 512,
+    "bytes": 15266,
+    "creator": "BalMitra AI procedural artwork",
+    "license": "CC0-1.0",
+    "source": "tools/generate_assets.py"
+  },
+  {
+    "name": "blocks",
+    "path": "android\\app\\src\\main\\res\\drawable-nodpi\\art_blocks.webp",
+    "width": 512,
+    "height": 512,
+    "bytes": 11864,
+    "creator": "BalMitra AI procedural artwork",
+    "license": "CC0-1.0",
+    "source": "tools/generate_assets.py"
+  },
+  {
+    "name": "bulb",
+    "path": "android\\app\\src\\main\\res\\drawable-nodpi\\art_bulb.webp",
+    "width": 512,
+    "height": 512,
+    "bytes": 13004,
+    "creator": "BalMitra AI procedural artwork",
+    "license": "CC0-1.0",
+    "source": "tools/generate_assets.py"
+  },
+  {
+    "name": "water",
+    "path": "android\\app\\src\\main\\res\\drawable-nodpi\\art_water.webp",
+    "width": 512,
+    "height": 512,
+    "bytes": 19264,
+    "creator": "BalMitra AI procedural artwork",
+    "license": "CC0-1.0",
+    "source": "tools/generate_assets.py"
+  },
+  {
+    "name": "leaf",
+    "path": "android\\app\\src\\main\\res\\drawable-nodpi\\art_leaf.webp",
+    "width": 512,
+    "height": 512,
+    "bytes": 15422,
+    "creator": "BalMitra AI procedural artwork",
+    "license": "CC0-1.0",
+    "source": "tools/generate_assets.py"
+  },
+  {
+    "name": "book",
+    "path": "android\\app\\src\\main\\res\\drawable-nodpi\\art_book.webp",
+    "width": 512,
+    "height": 512,
+    "bytes": 11952,
+    "creator": "BalMitra AI procedural artwork",
+    "license": "CC0-1.0",
+    "source": "tools/generate_assets.py"
+  },
+  {
+    "name": "star",
+    "path": "android\\app\\src\\main\\res\\drawable-nodpi\\art_star.webp",
+    "width": 512,
+    "height": 512,
+    "bytes": 8222,
+    "creator": "BalMitra AI procedural artwork",
+    "license": "CC0-1.0",
+    "source": "tools/generate_assets.py"
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "name": "balmitra-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --import tsx src/index.ts",
+    "start": "node --env-file-if-exists=.env dist/src/index.js",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests",
+    "test": "vitest run",
+    "test:rules": "firebase --config ../firebase.json emulators:exec --only firestore --project demo-balmitra \"vitest run tests/firestore.rules.test.ts\""
+  },
+  "dependencies": {
+    "express": "5.1.0",
+    "firebase-admin": "14.6.0",
+    "helmet": "8.1.0",
+    "multer": "2.5.0",
+    "sharp": "0.35.6",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@firebase/rules-unit-testing": "6.0.0",
+    "@types/express": "5.0.3",
+    "@types/multer": "2.0.0",
+    "@types/node": "24.0.10",
+    "eslint": "10.17.0",
+    "firebase": "13.5.0",
+    "firebase-tools": "15.39.0",
+    "tsx": "4.20.3",
+    "typescript": "5.8.3",
+    "typescript-eslint": "8.75.0",
+    "vitest": "5.1.2"
+  },
+  "overrides": {
+    "firebase-tools": {
+      "tar": "8.1.8"
+    }
+  }
+}

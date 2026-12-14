@@ -1,0 +1,3 @@
+-keepattributes Signature
+-keep class in.balmitra.ai.data.** { *; }
+-keep class in.balmitra.ai.core.** { *; }

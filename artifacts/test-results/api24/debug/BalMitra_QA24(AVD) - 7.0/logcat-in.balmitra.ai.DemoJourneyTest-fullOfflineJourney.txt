@@ -1,0 +1,123 @@
+12-14 16:08:31.424  6568  6584 I TestRunner: started: fullOfflineJourney(in.balmitra.ai.DemoJourneyTest)
+12-14 16:08:31.429  6568  6584 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@16348d2]
+12-14 16:08:31.436  6606  6640 W GAv4    : AnalyticsService not registered in the app manifest. Hits might not be delivered reliably. See http://goo.gl/8Rd3yj for instructions.
+12-14 16:08:31.458  6606  6606 I SettingsHelper: Couldn't read preferred locale from settings.
+12-14 16:08:31.464  6568  6584 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-14 16:08:31.521  1310  1790 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8294400
+12-14 16:08:31.538  6606  6606 I SettingsHelper: Couldn't read preferred locale from settings.
+12-14 16:08:31.547  6606  6606 I GoogleTTSService: Creating Google TTS service, version 3.9.16
+12-14 16:08:31.565  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@d2b14f6 in: PRE_ON_CREATE
+12-14 16:08:31.566  6568  6568 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-14 16:08:31.571  6606  6606 I PattsJniLoader: Loading library tts_android
+12-14 16:08:31.574  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@d2b14f6 in: CREATED
+12-14 16:08:31.574  6568  6568 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=in.balmitra.ai.MainActivity@d2b14f6
+12-14 16:08:31.575  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@d2b14f6 in: STARTED
+12-14 16:08:31.575  6568  6568 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=in.balmitra.ai.MainActivity@d2b14f6
+12-14 16:08:31.596  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@d2b14f6 in: RESUMED
+12-14 16:08:31.596  6568  6568 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=in.balmitra.ai.MainActivity@d2b14f6
+12-14 16:08:31.606  6620  6637 D EGL_emulation: eglMakeCurrent: 0x7f197143b0a0: ver 2 0 (tinfo 0x7f197140c360)
+12-14 16:08:31.659  1851  2072 D EGL_emulation: eglMakeCurrent: 0x7f1971443be0: ver 2 0 (tinfo 0x7f197140c680)
+12-14 16:08:31.663  6606  6606 E NetworkSynthesizer: Network synthesizer has multiple voices for a single locale
+12-14 16:08:31.665  6606  6606 E NetworkSynthesizer: Network synthesizer has multiple voices for a single locale
+12-14 16:08:31.666  6606  6606 E NetworkSynthesizer: Network synthesizer has multiple voices for a single locale
+12-14 16:08:31.672  1851  2072 D EGL_emulation: eglMakeCurrent: 0x7f1971443be0: ver 2 0 (tinfo 0x7f197140c680)
+12-14 16:08:31.677  1851  1851 W asset   : Asset path /data/app/in.balmitra.ai-2/base.apk is neither a directory nor file (type=1).
+12-14 16:08:31.677  1851  1851 W PackageManager: Failure retrieving resources for in.balmitra.ai
+12-14 16:08:31.678  1851  1851 W asset   : Asset path /data/app/in.balmitra.ai-2/base.apk is neither a directory nor file (type=1).
+12-14 16:08:31.678  1851  1851 W PackageManager: Failure retrieving resources for in.balmitra.ai
+12-14 16:08:31.678  1851  1851 W asset   : Asset path /data/app/in.balmitra.ai-2/base.apk is neither a directory nor file (type=1).
+12-14 16:08:31.678  1851  1851 W PackageManager: Failure retrieving resources for in.balmitra.ai
+12-14 16:08:31.693  6606  6646 I ControllerSynthesizer: Initializing en-us-x-sfg with type 1
+12-14 16:08:31.744  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:31.787  1647  1668 I ActivityManager: Displayed in.balmitra.ai/.MainActivity: +229ms (total +649ms)
+12-14 16:08:31.983  6568  6579 W art     : Suspending all threads took: 11.607ms
+12-14 16:08:31.986  1647  1733 E MountService: Failed to unmount appfuse.
+12-14 16:08:32.000  6568  6579 I art     : Background sticky concurrent mark sweep GC freed 41244(1746KB) AllocSpace objects, 2(40KB) LOS objects, 5% free, 32MB/34MB, paused 13.255ms total 62.396ms
+12-14 16:08:32.173  6568  6650 D ProfileInstaller: Installing profile for in.balmitra.ai
+12-14 16:08:32.501  6606  6646 E native  : memory_file_resource_impl.h:107 Attempt to seek beyond buffer end (by 3 bytes)!
+12-14 16:08:32.572  6606  6606 W art     : Long monitor contention with owner AsyncTask #2 (6646) at int com.google.android.tts.local.LocalSynthesizer.onLoadLanguage(java.lang.String, java.lang.String, boolean)(LocalSynthesizer.java:523) waiters=0 in void com.google.android.tts.local.LocalSynthesizer.onClose() for 866ms
+12-14 16:08:32.868  6568  6573 I art     : Compiler allocated 6MB to compile int androidx.datastore.preferences.protobuf.MessageSchema.getSerializedSize(java.lang.Object)
+12-14 16:08:32.999  6568  6573 I art     : Do full code cache collection, code=1517KB, data=1402KB
+12-14 16:08:33.000  6568  6573 I art     : After code cache collection, code=1462KB, data=1263KB
+12-14 16:08:33.090  1310  1328 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8294400
+12-14 16:08:33.116  6559  6562 D         : HostConnection::get() New Host Connection established 0x73636282f4c0, tid 6562
+12-14 16:08:33.546  6568  6573 I art     : Do partial code cache collection, code=1463KB, data=1308KB
+12-14 16:08:33.548  6568  6573 I art     : After code cache collection, code=1460KB, data=1306KB
+12-14 16:08:33.548  6568  6573 I art     : Increasing code cache capacity to 4MB
+12-14 16:08:33.549  6568  6573 I art     : Compiler allocated 8MB to compile void androidx.compose.foundation.text.CoreTextFieldKt.CoreTextField(androidx.compose.ui.text.input.TextFieldValue, kotlin.jvm.functions.Function1, androidx.compose.ui.Modifier, androidx.compose.ui.text.TextStyle, androidx.compose.ui.text.input.VisualTransformation, kotlin.jvm.functions.Function1, androidx.compose.foundation.interaction.MutableInteractionSource, androidx.compose.ui.graphics.Brush, boolean, int, int, androidx.compose.ui.text.input.ImeOptions, androidx.compose.foundation.text.KeyboardActions, boolean, boolean, kotlin.jvm.functions.Function3, androidx.compose.foundation.text.TextFieldScrollerPosition, androidx.compose.runtime.Composer, int, int, int)
+12-14 16:08:33.594  6568  6573 I art     : Compiler allocated 7MB to compile void androidx.compose.material3.internal.TextFieldImplKt.CommonDecorationBox(androidx.compose.material3.internal.TextFieldType, java.lang.String, kotlin.jvm.functions.Function2, androidx.compose.ui.text.input.VisualTransformation, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function2, boolean, boolean, boolean, androidx.compose.foundation.interaction.InteractionSource, androidx.compose.foundation.layout.PaddingValues, androidx.compose.material3.TextFieldColors, kotlin.jvm.functions.Function2, androidx.compose.runtime.Composer, int, int, int)
+12-14 16:08:33.819  6568  6573 I art     : Compiler allocated 10MB to compile void androidx.compose.material3.OutlinedTextFieldKt.OutlinedTextFieldLayout(androidx.compose.ui.Modifier, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function3, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function2, boolean, float, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function2, androidx.compose.foundation.layout.PaddingValues, androidx.compose.runtime.Composer, int, int)
+12-14 16:08:33.942  1792  1792 W RichInputMethodSubtype: Can't find emoji subtype
+12-14 16:08:33.942  1792  1792 W RichInputMethodSubtype: No input method subtype found; returning dummy subtype: Multi-lingual subtype: android.view.inputmethod.InputMethodSubtype@d78b2ed0, zz
+12-14 16:08:34.006  1792  1792 I EmojiCategory: Last Emoji category id is 8
+12-14 16:08:34.026  1792  1792 W ViewPager: Requested offscreen page limit 0 too small; defaulting to 1
+12-14 16:08:34.064  1792  1792 I LatinIME: Starting input. Cursor position = 0,0
+12-14 16:08:34.116  6568  6568 I TextToSpeech: Sucessfully bound to com.google.android.tts
+12-14 16:08:34.116  6606  6606 I GoogleTTSService: Creating Google TTS service, version 3.9.16
+12-14 16:08:34.120  6606  6606 I PattsJniLoader: Loading library tts_android
+12-14 16:08:34.121  6606  6606 E NetworkSynthesizer: Network synthesizer has multiple voices for a single locale
+12-14 16:08:34.121  6606  6606 E NetworkSynthesizer: Network synthesizer has multiple voices for a single locale
+12-14 16:08:34.121  6606  6606 E NetworkSynthesizer: Network synthesizer has multiple voices for a single locale
+12-14 16:08:34.123  6606  6643 I ControllerSynthesizer: Initializing en-us-x-sfg with type 1
+12-14 16:08:34.147  6568  6568 W TextToSpeech: stop failed: not bound to TTS engine
+12-14 16:08:34.215  6568  6568 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+12-14 16:08:34.251  6606  6618 I SettingsHelper: Couldn't read preferred locale from settings.
+12-14 16:08:34.252  6568  6659 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+12-14 16:08:34.302  1310  1790 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-14 16:08:34.316  1792  1792 D         : HostConnection::get() New Host Connection established 0x7f196cc34ce0, tid 1792
+12-14 16:08:34.333  6606  6618 I SettingsHelper: Couldn't read preferred locale from settings.
+12-14 16:08:34.374  1792  1792 W InputMethodService: Window size has been changed. This may cause jankiness of resizing window: -1 -> -2
+12-14 16:08:34.399  6568  6568 W IInputConnectionWrapper: finishComposingText on inactive InputConnection
+12-14 16:08:34.456  1310  6093 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8294400
+12-14 16:08:34.457  6559  6602 D         : HostConnection::get() New Host Connection established 0x73635961b360, tid 6602
+12-14 16:08:34.621  6568  6579 I art     : Background partial concurrent mark sweep GC freed 22133(1013KB) AllocSpace objects, 0(0B) LOS objects, 10% free, 35MB/39MB, paused 997us total 125.090ms
+12-14 16:08:34.807  1310  2114 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8294400
+12-14 16:08:34.890  6606  6643 E native  : memory_file_resource_impl.h:107 Attempt to seek beyond buffer end (by 3 bytes)!
+12-14 16:08:34.929  6606  6656 W art     : Long monitor contention with owner AsyncTask #1 (6643) at int com.google.android.tts.local.LocalSynthesizer.onLoadLanguage(java.lang.String, java.lang.String, boolean)(LocalSynthesizer.java:523) waiters=0 in int com.google.android.tts.local.LocalSynthesizer.onLoadLanguage(java.lang.String, java.lang.String, boolean) for 594ms
+12-14 16:08:36.457  1647  1732 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-14 16:08:36.475  1964  1964 D CarrierSvcBindHelper: No carrier app for: 0
+12-14 16:08:36.503  6568  6568 I TextToSpeech: Sucessfully bound to com.google.android.tts
+12-14 16:08:36.503  6606  6606 I GoogleTTSService: Creating Google TTS service, version 3.9.16
+12-14 16:08:36.505  6606  6606 I PattsJniLoader: Loading library tts_android
+12-14 16:08:36.507  6606  6606 E NetworkSynthesizer: Network synthesizer has multiple voices for a single locale
+12-14 16:08:36.508  6606  6606 E NetworkSynthesizer: Network synthesizer has multiple voices for a single locale
+12-14 16:08:36.508  6606  6606 E NetworkSynthesizer: Network synthesizer has multiple voices for a single locale
+12-14 16:08:36.514  6606  6646 I ControllerSynthesizer: Initializing en-us-x-sfg with type 1
+12-14 16:08:36.606  6568  6568 W TextToSpeech: stop failed: not bound to TTS engine
+12-14 16:08:36.660  6568  6568 I TextToSpeech: Connected to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+12-14 16:08:36.670  6606  6661 I SettingsHelper: Couldn't read preferred locale from settings.
+12-14 16:08:36.673  6568  6660 I TextToSpeech: Set up connection to ComponentInfo{com.google.android.tts/com.google.android.tts.service.GoogleTTSService}
+12-14 16:08:36.685  6606  6618 I SettingsHelper: Couldn't read preferred locale from settings.
+12-14 16:08:36.700  2469  2490 W OpenGLRenderer: Points are too far apart 4.000000
+12-14 16:08:36.700  2469  2490 W OpenGLRenderer: Points are too far apart 4.000000
+12-14 16:08:36.701  2469  2490 W OpenGLRenderer: Points are too far apart 4.000000
+12-14 16:08:36.701  2469  2490 W OpenGLRenderer: Points are too far apart 4.000000
+12-14 16:08:36.708  6568  6579 I art     : Background sticky concurrent mark sweep GC freed 29935(1804KB) AllocSpace objects, 1(24KB) LOS objects, 4% free, 21MB/22MB, paused 10.147ms total 25.059ms
+12-14 16:08:37.035  6568  6573 I art     : Compiler allocated 6MB to compile void androidx.compose.material3.ChipKt$ChipContent$1.invoke(androidx.compose.runtime.Composer, int)
+12-14 16:08:37.346  6606  6646 E native  : memory_file_resource_impl.h:107 Attempt to seek beyond buffer end (by 3 bytes)!
+12-14 16:08:37.423  1310  6093 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8294400
+12-14 16:08:37.426  6606  6669 W art     : Long monitor contention with owner AsyncTask #2 (6646) at int com.google.android.tts.local.LocalSynthesizer.onLoadLanguage(java.lang.String, java.lang.String, boolean)(LocalSynthesizer.java:523) waiters=0 in int com.google.android.tts.local.LocalSynthesizer.onLoadLanguage(java.lang.String, java.lang.String, boolean) for 740ms
+12-14 16:08:37.427  6606  6606 W art     : Long monitor contention with owner AsyncTask #2 (6646) at int com.google.android.tts.local.LocalSynthesizer.onLoadLanguage(java.lang.String, java.lang.String, boolean)(LocalSynthesizer.java:523) waiters=1 in void com.google.android.tts.local.LocalSynthesizer.onClose() for 540ms
+12-14 16:08:37.620  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@d2b14f6 in: PAUSED
+12-14 16:08:37.621  6568  6568 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=in.balmitra.ai.MainActivity@d2b14f6
+12-14 16:08:37.637  1310  1790 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2650112
+12-14 16:08:37.695  1310  1326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8294400
+12-14 16:08:37.700  5631  5631 I MemoryTrimmer: Trimming objects from memory, since app is in the background.
+12-14 16:08:37.732  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:37.737  6568  6595 D OpenGLRenderer: endAllActiveAnimators on 0x7f195a0a2400 (UnprojectedRipple) with handle 0x7f1971510500
+12-14 16:08:37.737  6568  6595 D OpenGLRenderer: endAllActiveAnimators on 0x7f195a132800 (UnprojectedRipple) with handle 0x7f1971510720
+12-14 16:08:37.775  6620  6637 D EGL_emulation: eglMakeCurrent: 0x7f197143b0a0: ver 2 0 (tinfo 0x7f197140c360)
+12-14 16:08:37.775  1851  2072 D EGL_emulation: eglMakeCurrent: 0x7f1971443be0: ver 2 0 (tinfo 0x7f197140c680)
+12-14 16:08:37.802  1851  2072 D EGL_emulation: eglMakeCurrent: 0x7f1971443be0: ver 2 0 (tinfo 0x7f197140c680)
+12-14 16:08:37.851  2469  2507 I OpenGLRenderer: Initialized EGL, version 1.4
+12-14 16:08:37.851  2469  2507 D OpenGLRenderer: Swap behavior 1
+12-14 16:08:37.853  2469  2507 D EGL_emulation: eglCreateContext: 0x7f1971451320: maj 2 min 0 rcv 2
+12-14 16:08:37.855  2469  2507 D EGL_emulation: eglMakeCurrent: 0x7f1971451320: ver 2 0 (tinfo 0x7f197140c740)
+12-14 16:08:37.919  2469  2507 D EGL_emulation: eglMakeCurrent: 0x7f1971451320: ver 2 0 (tinfo 0x7f197140c740)
+12-14 16:08:38.290  6620  6637 D EGL_emulation: eglMakeCurrent: 0x7f197143b0a0: ver 2 0 (tinfo 0x7f197140c360)
+12-14 16:08:38.313  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@d2b14f6 in: STOPPED
+12-14 16:08:38.314  6568  6568 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=in.balmitra.ai.MainActivity@d2b14f6
+12-14 16:08:38.327  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@d2b14f6 in: DESTROYED
+12-14 16:08:38.327  6568  6568 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-14 16:08:38.355  6568  6584 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@16348d2]
+12-14 16:08:38.363  6568  6584 I TestRunner: finished: fullOfflineJourney(in.balmitra.ai.DemoJourneyTest)

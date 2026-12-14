@@ -1,0 +1,4 @@
+12-14 16:03:53.248  6035  6050 I TestRunner: started: repositoryPersistsQuizAndSeparatesProfiles(in.balmitra.ai.LocalDataTest)
+12-14 16:03:53.271   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:53.271   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:53.361  6035  6050 I TestRunner: finished: repositoryPersistsQuizAndSeparatesProfiles(in.balmitra.ai.LocalDataTest)

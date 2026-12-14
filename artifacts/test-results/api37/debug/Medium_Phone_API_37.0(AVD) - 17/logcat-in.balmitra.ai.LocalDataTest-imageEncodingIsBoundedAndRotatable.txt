@@ -1,0 +1,19 @@
+12-14 16:03:52.738  6035  6050 I TestRunner: started: imageEncodingIsBoundedAndRotatable(in.balmitra.ai.LocalDataTest)
+12-14 16:03:52.750   709   950 E ConsumerBase: [ImageReader-864x1920f1m1-709-15] abandonLocked: ConsumerBase is abandoned!
+12-14 16:03:52.786  6091  6091 D ViewRootImpl: Skipping stats log for color mode
+12-14 16:03:52.792   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:52.792   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:52.897  1115  1115 D RecentsView: onTaskRemoved: 127, not handling task stack changes
+12-14 16:03:52.897  1115  1115 D RecentsView: onTaskRemoved: 127, not handling task stack changes
+12-14 16:03:52.897  1115  1115 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 16:03:52.908   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:52.908   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:53.003   709   950 I Surface : Creating surface for consumer unnamed-709-16 with slotExpansion=1 for 64 slots
+12-14 16:03:53.003   709   950 I Surface : Creating surface for consumer ImageReader-864x1920f1m1-709-16 with slotExpansion=1 for 64 slots
+12-14 16:03:53.003   709   950 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+12-14 16:03:53.048   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:53.048   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:53.062   709   950 E ConsumerBase: [ImageReader-864x1920f1m1-709-16] abandonLocked: ConsumerBase is abandoned!
+12-14 16:03:53.160   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:53.160   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:53.239  6035  6050 I TestRunner: finished: imageEncodingIsBoundedAndRotatable(in.balmitra.ai.LocalDataTest)

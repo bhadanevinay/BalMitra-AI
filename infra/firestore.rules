@@ -1,0 +1,8 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // All data, quotas and consent pass through the authenticated backend.
+    // Admin SDK bypasses these rules; service authorization is independently tested.
+    match /{document=**} { allow read, write: if false; }
+  }
+}

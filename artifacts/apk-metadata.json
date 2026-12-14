@@ -1,0 +1,12 @@
+{
+  "package": "in.balmitra.ai",
+  "versionName": "0.1.0-demo",
+  "versionCode": 1,
+  "minSdk": 24,
+  "targetSdk": 36,
+  "file": "BalMitraAI-debug.apk",
+  "bytes": 28015507,
+  "sha256": "acddc8e402876a1466f64ddb63a99ee8181002854484e7b60ac30c688bc8b1d0",
+  "signing": "Android debug; development only",
+  "mode": "synthetic offline demo"
+}

@@ -1,0 +1,62 @@
+12-14 16:08:44.170  6568  6584 I TestRunner: started: languageChoicePersistsBeforeLogin(in.balmitra.ai.DemoJourneyTest)
+12-14 16:08:44.177  6568  6584 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@5e5cf59]
+12-14 16:08:44.204  2469  2507 W OpenGLRenderer: Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+12-14 16:08:44.216  6568  6584 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-14 16:08:44.250  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@84524cd in: PRE_ON_CREATE
+12-14 16:08:44.250  6568  6568 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-14 16:08:44.253  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@84524cd in: CREATED
+12-14 16:08:44.253  6568  6568 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=in.balmitra.ai.MainActivity@84524cd
+12-14 16:08:44.253  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@84524cd in: STARTED
+12-14 16:08:44.253  6568  6568 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=in.balmitra.ai.MainActivity@84524cd
+12-14 16:08:44.256  6568  6573 I art     : Compiler allocated 4MB to compile void androidx.datastore.preferences.protobuf.MessageSchema.writeFieldsInAscendingOrder(java.lang.Object, androidx.datastore.preferences.protobuf.Writer)
+12-14 16:08:44.267  1310  6093 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8294400
+12-14 16:08:44.278  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@84524cd in: RESUMED
+12-14 16:08:44.278  6568  6568 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=in.balmitra.ai.MainActivity@84524cd
+12-14 16:08:44.357  2469  2507 D EGL_emulation: eglMakeCurrent: 0x7f1971451320: ver 2 0 (tinfo 0x7f197140c740)
+12-14 16:08:44.376  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:44.397  1647  1668 I ActivityManager: Displayed in.balmitra.ai/.MainActivity: +163ms
+12-14 16:08:44.826  1851  2072 D EGL_emulation: eglMakeCurrent: 0x7f1971443be0: ver 2 0 (tinfo 0x7f197140c680)
+12-14 16:08:44.883  1310  6093 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8294400
+12-14 16:08:44.963  6559  6565 I art     : Background concurrent mark sweep GC freed 354(65KB) AllocSpace objects, 0(0B) LOS objects, 88% free, 130KB/1154KB, paused 21.610ms total 38.444ms
+12-14 16:08:45.038  6568  6579 I art     : Background partial concurrent mark sweep GC freed 41267(1581KB) AllocSpace objects, 19(17MB) LOS objects, 12% free, 27MB/31MB, paused 543us total 113.362ms
+12-14 16:08:45.118  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@84524cd in: PAUSED
+12-14 16:08:45.119  6568  6568 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=in.balmitra.ai.MainActivity@84524cd
+12-14 16:08:45.151  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:45.153  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@84524cd in: STOPPED
+12-14 16:08:45.153  6568  6568 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=in.balmitra.ai.MainActivity@84524cd
+12-14 16:08:45.164  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@84524cd in: DESTROYED
+12-14 16:08:45.164  6568  6568 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-14 16:08:45.168  6568  6595 D OpenGLRenderer: endAllActiveAnimators on 0x7f195a0d3c00 (UnprojectedRipple) with handle 0x7f1971510fa0
+12-14 16:08:45.170  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@e521d9 in: PRE_ON_CREATE
+12-14 16:08:45.170  6568  6568 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was DESTROYED
+12-14 16:08:45.175  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@e521d9 in: CREATED
+12-14 16:08:45.175  6568  6568 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=in.balmitra.ai.MainActivity@e521d9
+12-14 16:08:45.175  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@e521d9 in: STARTED
+12-14 16:08:45.175  6568  6568 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=in.balmitra.ai.MainActivity@e521d9
+12-14 16:08:45.177  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@e521d9 in: RESUMED
+12-14 16:08:45.177  6568  6568 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=in.balmitra.ai.MainActivity@e521d9
+12-14 16:08:45.242  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:45.551  1310  2114 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8294400
+12-14 16:08:45.552  6559  6673 D         : HostConnection::get() New Host Connection established 0x73636282f6a0, tid 6673
+12-14 16:08:45.598  6568  6573 I art     : Compiler allocated 8MB to compile void androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat.populateAccessibilityNodeInfoProperties(int, androidx.core.view.accessibility.AccessibilityNodeInfoCompat, androidx.compose.ui.semantics.SemanticsNode)
+12-14 16:08:45.780  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@e521d9 in: PAUSED
+12-14 16:08:45.780  6568  6568 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=in.balmitra.ai.MainActivity@e521d9
+12-14 16:08:45.795  1310  2114 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2650112
+12-14 16:08:45.797  1647  4531 D         : HostConnection::get() New Host Connection established 0x7f195f587e80, tid 4531
+12-14 16:08:45.863  1310  1326 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 8294400
+12-14 16:08:45.904  6620  6637 D EGL_emulation: eglMakeCurrent: 0x7f197143b0a0: ver 2 0 (tinfo 0x7f197140c360)
+12-14 16:08:45.905  1851  2072 D EGL_emulation: eglMakeCurrent: 0x7f1971443be0: ver 2 0 (tinfo 0x7f197140c680)
+12-14 16:08:45.918  6568  6595 D EGL_emulation: eglMakeCurrent: 0x7f1971453ec0: ver 2 0 (tinfo 0x7f19714fcb20)
+12-14 16:08:45.922  6568  6595 D OpenGLRenderer: endAllActiveAnimators on 0x7f195aa4a400 (UnprojectedRipple) with handle 0x7f1959a6d0a0
+12-14 16:08:45.926  1851  2072 D EGL_emulation: eglMakeCurrent: 0x7f1971443be0: ver 2 0 (tinfo 0x7f197140c680)
+12-14 16:08:45.951  1851  2072 D EGL_emulation: eglMakeCurrent: 0x7f1971443be0: ver 2 0 (tinfo 0x7f197140c680)
+12-14 16:08:45.953  1310  2114 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2650112
+12-14 16:08:45.954  1647  4526 D         : HostConnection::get() New Host Connection established 0x7f19588ff920, tid 4526
+12-14 16:08:46.068  2469  2507 D EGL_emulation: eglMakeCurrent: 0x7f1971451320: ver 2 0 (tinfo 0x7f197140c740)
+12-14 16:08:46.098  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@e521d9 in: STOPPED
+12-14 16:08:46.098  6568  6568 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=in.balmitra.ai.MainActivity@e521d9
+12-14 16:08:46.102  6568  6568 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@e521d9 in: DESTROYED
+12-14 16:08:46.102  6568  6568 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-14 16:08:46.105  6568  6584 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@5e5cf59]
+12-14 16:08:46.105  6620  6637 D EGL_emulation: eglMakeCurrent: 0x7f197143b0a0: ver 2 0 (tinfo 0x7f197140c360)
+12-14 16:08:46.114  6568  6584 I TestRunner: finished: languageChoicePersistsBeforeLogin(in.balmitra.ai.DemoJourneyTest)

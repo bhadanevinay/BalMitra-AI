@@ -1,0 +1,724 @@
+12-14 16:16:55.698  5472  5573 I TestRunner: started: languageChoicePersistsBeforeLogin(in.balmitra.ai.DemoJourneyTest)
+12-14 16:16:55.712  5472  5573 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@8d05bae]
+12-14 16:16:55.715   667   971 V WifiConnectivityManager: schedulePeriodicScanTimer intervalMs 160000
+12-14 16:16:55.718   667   975 I WifiScanningService: Registering listener= com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@1e50f41 uid=1000 packageName=null workSource=WorkSource{1000}
+12-14 16:16:55.718   667   975 I WifiScanningService: start scan: ClientInfo[uid=1000, package=null, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@1e50f41] package null AttributionTag null
+12-14 16:16:55.721   667   975 I WifiScanningService: addSingleScanRequest: ClientInfo[uid=1000, package=null, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@1e50f41],WorkSource{1010}, ScanSettings {  type:HIGH ACCURACY band:unspecified ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 rnrSetting:2 6GhzPscOnlyEnabled:false channels:[ 2437  ]  }
+12-14 16:16:55.722   667   975 D WifiScanningService: replySucceeded onSuccess
+12-14 16:16:55.729  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:55.730  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:55.732  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:55.741  1306  1306 D wpa_supplicant: nl80211: Drv Event 33 (NL80211_CMD_TRIGGER_SCAN) received for wlan0
+12-14 16:16:55.742  1306  1306 D wpa_supplicant: wlan0: nl80211: Scan trigger
+12-14 16:16:55.742  1306  1306 D wpa_supplicant: wlan0: Event SCAN_STARTED (47) received
+12-14 16:16:55.742  1306  1306 D wpa_supplicant: wlan0: External program started a scan
+12-14 16:16:55.766  5472  5573 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-14 16:16:55.768  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:55.773  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:55.776  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:55.783   667  1829 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10218, packageName = null, attributionTag = null, token = android.os.Binder@a6df88c, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-14 16:16:55.791  1306  1306 D wpa_supplicant: nl80211: Drv Event 34 (NL80211_CMD_NEW_SCAN_RESULTS) received for wlan0
+12-14 16:16:55.791  1306  1306 D wpa_supplicant: wlan0: nl80211: New scan results available
+12-14 16:16:55.792  1306  1306 D wpa_supplicant: nl80211: Scan probed for SSID ''
+12-14 16:16:55.792  1306  1306 D wpa_supplicant: nl80211: Scan included frequencies: 2437
+12-14 16:16:55.792  1306  1306 D wpa_supplicant: wlan0: Event SCAN_RESULTS (3) received
+12-14 16:16:55.792  1306  1306 D wpa_supplicant: nl80211: Received scan results (1 BSSes)
+12-14 16:16:55.792  1306  1306 D wpa_supplicant: nl80211: Scan results indicate BSS status with 02:15:b2:00:00:01 as associated
+12-14 16:16:55.792  1306  1306 D wpa_supplicant: wlan0: BSS: Start scan result update 12
+12-14 16:16:55.792  1306  1306 D wpa_supplicant: BSS: last_scan_res_used=1/32
+12-14 16:16:55.793  1306  1306 D wpa_supplicant: wlan0: New scan results available (own=0 ext=1)
+12-14 16:16:55.793  1306  1306 D wpa_supplicant: wlan0: Do not use results from externally requested scan operation for network selection
+12-14 16:16:55.793  1306  1306 D wpa_supplicant: p2p-dev-wlan0: Updating scan results from sibling
+12-14 16:16:55.793  1306  1306 D wpa_supplicant: nl80211: Received scan results (1 BSSes)
+12-14 16:16:55.793  1306  1306 D wpa_supplicant: p2p-dev-wlan0: BSS: Start scan result update 12
+12-14 16:16:55.793  1306  1306 D wpa_supplicant: BSS: last_scan_res_used=1/32
+12-14 16:16:55.793  1306  1306 D wpa_supplicant: p2p-dev-wlan0: New scan results available (own=0 ext=1)
+12-14 16:16:55.793  1306  1306 D wpa_supplicant: p2p-dev-wlan0: Do not use results from externally requested scan operation for network selection
+12-14 16:16:55.795   667  1435 D WifiNl80211Manager: Scan result ready event
+12-14 16:16:55.795   667  1435 D WifiNative: Scan result ready event
+12-14 16:16:55.797   533   611 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-14 16:16:55.798   667   975 D WifiNl80211Manager: get 1 scan results from wificond
+12-14 16:16:55.798   667   975 D WifiNative: get 1 scan results from wificond
+12-14 16:16:55.799   667   975 I WifiScanningService: singleScanResults: ClientInfo[uid=1000, package=null, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@1e50f41],results=1
+12-14 16:16:55.799   667   975 I WifiScanningService: singleScanResults listener: ClientInfo[uid=1000, package=android, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@8930cf8],results=1
+12-14 16:16:55.801   667   971 D WifiScanRequestProxy: Scan results received
+12-14 16:16:55.801   667   971 D WifiScanRequestProxy: Received 1 scan results
+12-14 16:16:55.802   667   975 I WifiScanningService: singleScanResults listener: ClientInfo[uid=1000, package=android, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@96f780e],results=1
+12-14 16:16:55.802   667   975 I WifiScanningService: singleScanResults listener: ClientInfo[uid=1000, package=android, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@eb2b753],results=1
+12-14 16:16:55.802   667   975 I WifiScanningService: singleScanResults listener: ClientInfo[uid=10144, package=com.google.android.gms, attributionTag=network_location_provider, android.net.wifi.IWifiScannerListener$Stub$Proxy@9544797],results=1
+12-14 16:16:55.803   667   975 I WifiScanningService: Unregistering listener= com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@1e50f41 uid=1000 packageName=null workSource=WorkSource{1000}
+12-14 16:16:55.808   667   971 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-14 16:16:55.809   667   971 V WifiConnectivityManager: AllSingleScanListener onResults: start network selection
+12-14 16:16:55.809   667   971 V WifiConfigManager: getSavedNetworkFromScanResult Found "AndroidWifi"NONE for AndroidWifi[[ESS]]
+12-14 16:16:55.810  5003  5028 I WifiScanner: onFullResults
+12-14 16:16:55.815   667   971 D WifiNetworkSelector: Current connected network: 0
+12-14 16:16:55.816   667   971 D WifiNetworkSelector: wlan0: Current connected network already sufficient. Skip network selection.
+12-14 16:16:55.821   667   971 V WifiLastResortWatchdog: updateAvailableNetworks: size = 0
+12-14 16:16:55.821   667   971 V WifiLastResortWatchdog: mWatchdogFeatureEnabled: true
+12-14 16:16:55.821   667   971 V WifiLastResortWatchdog: mWatchdogAllowedToTrigger: true
+12-14 16:16:55.821   667   971 V WifiLastResortWatchdog: mRecentAvailableNetworks: 1
+12-14 16:16:55.821   667   971 V WifiLastResortWatchdog:  02:15:b2:00:00:01: "AndroidWifi" HasEverConnected: true, Failures: {Assoc: 0, Auth: 0, Dhcp: 0}, Age: 6
+12-14 16:16:55.821   667   971 V WifiLastResortWatchdog: mSsidFailureCount:
+12-14 16:16:55.821   667   971 V WifiLastResortWatchdog: "AndroidWifi": 1, HasEverConnected: false, Failures: {Assoc: 0, Auth: 0, Dhcp: 0}
+12-14 16:16:55.821   667   971 V WifiConnectivityManager: AllSingleScanListener:  No candidates
+12-14 16:16:55.820  1060  1176 I ndroid.systemui: AssetManager2(0x7b9d847e46f8) locale list changing from [] to [en-US]
+12-14 16:16:55.829  1060  1184 D SplashScreenView: Build android.window.SplashScreenView{44a22ad V.E...... ......ID 0,0-0,0}
+12-14 16:16:55.829  1060  1184 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-14 16:16:55.829  1060  1184 D SplashScreenView: Branding: view: android.view.View{8efa9e2 G.ED..... ......I. 0,0-0,0 #1020541 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-14 16:16:55.832  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:55.832  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:55.833  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:55.844  1308  1308 W SplitSelectStateCtor: Missing session instanceIds
+12-14 16:16:55.844  1308  1308 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-14 16:16:55.853   533   533 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-14 16:16:55.912  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@196b50c in: PRE_ON_CREATE
+12-14 16:16:55.913  5472  5472 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-14 16:16:55.918  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@196b50c in: CREATED
+12-14 16:16:55.918  5472  5472 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=in.balmitra.ai.MainActivity@196b50c
+12-14 16:16:55.918  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@196b50c in: STARTED
+12-14 16:16:55.918  5472  5472 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=in.balmitra.ai.MainActivity@196b50c
+12-14 16:16:56.051  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:56.058  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:56.058  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:56.098  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:56.099  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:56.100  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:56.129  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:56.131  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:56.131  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:56.167  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:56.168  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:56.182  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:56.224  5472  5472 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-14 16:16:56.225  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:56.226  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:56.226  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:56.233  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@196b50c in: RESUMED
+12-14 16:16:56.237  5472  5472 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=in.balmitra.ai.MainActivity@196b50c
+12-14 16:16:56.313  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:56.415  1308  1308 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-14 16:16:56.427   667   971 D WifiClientModeImpl[92462:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=9 freq=2437 RxLinkSpeed=2
+12-14 16:16:56.428   667   971 D WifiDataStall: tx tput in kbps: 37000
+12-14 16:16:56.428   667   971 D WifiDataStall: rx tput in kbps: 37000
+12-14 16:16:56.429   667   971 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-14 16:16:56.430   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:56.430   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:56.431   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:56.432   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:56.432   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:56.434   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:56.435   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:56.435   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:56.438   667   971 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 728316812 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 9Mbps, Tx Link speed: 9Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-14 16:16:56.440   667   971 D WifiScoreCard: txRate: 1 txSpeed: 9
+12-14 16:16:56.443   667   971 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 557706678 RSSI -50 txSpeed -1
+12-14 16:16:56.446   667   971 D WifiClientModeImpl[92462:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 2 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=9 tx=0.3, 0.0, 0.0 rx=0.5 bcn=0 [on:0 tx:0 rx:0 period:3026] from screen [on:0 period:1948886718] score=60
+12-14 16:16:56.466  1308  1308 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-14 16:16:56.524  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:56.526  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:56.526  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:56.563  3091  3594 I AiAiCaptions: TtsLangFetcherImpl::fetch(). Fetching locales en_US
+12-14 16:16:56.580   667   718 I ActivityTaskManager: Displayed in.balmitra.ai/.MainActivity for user 0: +635ms
+12-14 16:16:56.581  3091  3594 I ogle.android.as: AssetManager2(0x7b9d847c81d8) locale list changing from [] to [en-US]
+12-14 16:16:56.586  3091  3594 I TextToSpeech: Sucessfully bound to com.google.android.tts
+12-14 16:16:56.590  3091  3594 I AiAiCaptions: TtsLangFetcherImpl::fetch(). Fetching locales en_US
+12-14 16:16:56.590  3091  3594 W AiAiCaptions: TtsSynthesizerImpl::initialize(): TTS engine is initializing
+12-14 16:16:56.599  1308  1308 D BaseDepthController: setSurface:
+12-14 16:16:56.599  1308  1308 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-14 16:16:56.599  1308  1308 D BaseDepthController: 	mBaseSurface: null
+12-14 16:16:56.599  1308  1308 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-14 16:16:56.599  1308  1308 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-14 16:16:56.599  1308  1308 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:4)
+12-14 16:16:56.599  1308  1308 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:1)
+12-14 16:16:56.599  1308  1308 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:34)
+12-14 16:16:56.629  3091  3695 I TextToSpeech: Connected to TTS engine
+12-14 16:16:56.632  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:56.636  1308  1308 D StatsLog: LAUNCHER_ONSTOP
+12-14 16:16:56.638  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:56.643  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:56.645  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:56.656  1308  1308 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-14 16:16:56.663   460   460 W Zygote  : forkRepeatedly terminated due to non-simple command
+12-14 16:16:56.663   460   460 D Zygote  : mbuffer starts with 1 , nice name is , mEnd = 35, mNext = 35, mLinesLeft = 0, mFd = 6
+12-14 16:16:56.680  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:56.681  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:56.709   457   480 I netd    : tetherGetStats() -> {[]} <1.66ms>
+12-14 16:16:56.759  2598  3004 I GoogleTTSServiceImpl: currentLocale = en-US
+12-14 16:16:56.814  3091  5840 E AiAiEcho: Reading elements from Geller failed with cause
+12-14 16:16:56.814  3091  5840 E AiAiEcho: ilw: Code: UNKNOWN, Message: Geller data fetch is not enabled
+12-14 16:16:56.814  3091  5840 E AiAiEcho: 	at imn.a(PG:17)
+12-14 16:16:56.814  3091  5840 E AiAiEcho: 	at lhh.b(PG:20)
+12-14 16:16:56.814  3091  5840 E AiAiEcho: 	at abge.g(PG:11)
+12-14 16:16:56.814  3091  5840 E AiAiEcho: 	at kotlinx.coroutines.DispatchedTask.run(PG:112)
+12-14 16:16:56.814  3091  5840 E AiAiEcho: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)
+12-14 16:16:56.814  3091  5840 E AiAiEcho: 	at xjo.a(PG:3)
+12-14 16:16:56.814  3091  5840 E AiAiEcho: 	at xir.run(PG:19)
+12-14 16:16:56.814  3091  5840 E AiAiEcho: 	at xjp.run(PG:5)
+12-14 16:16:56.814  3091  5840 E AiAiEcho: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)
+12-14 16:16:56.814  3091  5840 E AiAiEcho: 	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+12-14 16:16:56.814  3091  5840 E AiAiEcho: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:348)
+12-14 16:16:56.814  3091  5840 E AiAiEcho: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-14 16:16:56.814  3091  5840 E AiAiEcho: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-14 16:16:56.814  3091  5840 E AiAiEcho: 	at hxw.run(PG:221)
+12-14 16:16:56.814  3091  5840 E AiAiEcho: 	at java.lang.Thread.run(Thread.java:1119)
+12-14 16:16:56.835  2077  2077 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS xflg=0x4 pkg=com.google.android.gms }
+12-14 16:16:56.850  2598  3004 I GoogleTTSServiceImpl: For default lang en-us is name en-US-language (en-us-x-iog-server)
+12-14 16:16:56.886  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:56.891  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:56.891  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:56.898  3091  3658 I TextToSpeech: Setting up the connection to TTS engine...
+12-14 16:16:56.899  3091  3091 I AiAiCaptions: TtsSynthesizerImpl::onInit(): status: true(0).
+12-14 16:16:56.966  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:56.969  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:56.969  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:56.989  2598  3004 I GoogleTTSServiceImpl: onIsValidVoiceName(en-us-x-tpf-local): SUCCESS
+12-14 16:16:56.996  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:56.996  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:56.996  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:57.000   667   713 W system_server: Long monitor contention with owner appscheduling.default (794) at void com.android.server.job.JobSchedulerService$JobHandler.handleMessage(android.os.Message)(JobSchedulerService.java:3574) waiters=1 in android.app.job.JobInfo com.android.server.job.JobSchedulerService.getPendingJob(int, java.lang.String, int) for 195ms
+12-14 16:16:57.007   667   800 W system_server: Long monitor contention with owner appscheduling.default (794) at void com.android.server.job.JobSchedulerService$JobHandler.handleMessage(android.os.Message)(JobSchedulerService.java:3574) waiters=0 in android.app.job.JobInfo com.android.server.job.JobSchedulerService.getPendingJob(int, java.lang.String, int) for 347ms
+12-14 16:16:57.029  2598  2739 I GoogleTTSServiceImpl: Synthesis request for locale eng-USA and name en-us-x-tpf-local
+12-14 16:16:57.040  2598  2739 I GoogleTTSServiceImpl: TTS dispatch: en-us-x-tpf-lstm-embedded
+12-14 16:16:57.041  2598  3004 I GoogleTTSServiceImpl: onIsValidVoiceName(en-us-x-tpf-local): SUCCESS
+12-14 16:16:57.045  3091  3099 I AiAiCaptions: TtsSynthesizerImpl::handleRequestSuccess(): requestId: requestId: 2
+12-14 16:16:57.074  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:57.079  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:57.082  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:57.086  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:57.086  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:57.086  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:57.099  2598  2739 I GoogleTTSServiceImpl: Synthesis request for locale eng-USA and name en-us-x-tpf-local
+12-14 16:16:57.100  2598  2739 I GoogleTTSServiceImpl: TTS dispatch: en-us-x-tpf-lstm-embedded
+12-14 16:16:57.103  3091  3248 I AiAiCaptions: TtsSynthesizerImpl::handleRequestSuccess(): requestId: requestId: 3
+12-14 16:16:57.111  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:57.112  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:57.112  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:57.142   667   667 W ServiceConnector.Impl: mayInterruptIfRunning not supported - ignoring
+12-14 16:16:57.156  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:57.160  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:57.160  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:57.163  3091  3095 W ogle.android.as: Suspending all threads took: 41.414ms
+12-14 16:16:57.170  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:57.173  3091  3678 I AiAiCaptions: TtsLangFetcherImpl::fetch(). Fetching 1 lang packs is finished. Failures count: 0
+12-14 16:16:57.179  3091  3678 I AiAiCaptions: TtsLangFetcherImpl::fetch(). Fetching 1 lang packs is finished. Failures count: 0
+12-14 16:16:57.179  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:57.179  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:57.186  3091  3099 I TextToSpeech: Disconnected from TTS engine
+12-14 16:16:57.218  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:57.218  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:57.218  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:57.262  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:57.262  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:57.263  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:57.295  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:57.296  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:57.296  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:57.346  5472  5472 I in.balmitra.ai: AssetManager2(0x7b9d847b7b58) locale list changing from [] to [mr]
+12-14 16:16:57.361  1591  1709 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:57.361  1591  1709 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread fg]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:57.362  1591  1709 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:57.362  1591  1709 D PickerDataLayer: Cloud provider allowlist was changed, and the current cloud provider is no longer on the allowlist. Allowlist: [com.google.android.apps.photos] Current Provider: null
+12-14 16:16:57.362  1591  1629 I TranscodeHelper: Empty transcode compat stale
+12-14 16:16:57.365  1591  1629 I TranscodeHelper: Parsed 0 packages from resource
+12-14 16:16:57.371  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:57.374  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:57.375  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:57.385  1591  1629 I TranscodeHelper: Parsed 8 packages from device config
+12-14 16:16:57.388  1591  1709 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:57.388  1591  1709 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread fg]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:57.388  1591  1709 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:57.406  2536  2536 D PhotopickerDeviceConfigReceiver: onReceive: will evaluate Photopicker components with new DeviceConfig.
+12-14 16:16:57.411  2536  2536 D PhotopickerDeviceConfigReceiver: Setting true state for com.android.photopicker.MainActivity
+12-14 16:16:57.415  2536  2536 D PhotopickerDeviceConfigReceiver: Setting true state for com.android.photopicker.PhotopickerGetContentActivity
+12-14 16:16:57.419  2536  2536 D PhotopickerDeviceConfigReceiver: Setting true state for com.android.photopicker.PhotopickerUserSelectActivity
+12-14 16:16:57.452  3173  3492 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-14 16:16:57.457  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:57.457  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:57.458  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:57.532  3091  3208 I AiAiTextClassifier: [KnowledgeGraphCollectionsTableDownloaderImpl] Config changed, triggering a sync of KnowledgeGraphCollectionsTable
+12-14 16:16:57.532  3091  3208 I AiAiTextClassifier: Updating text classifier flags in CutoffProvider.
+12-14 16:16:57.550  1591  1629 I MediaProvider: Changed PhotoPickerGetContentActivity component state to STATE_ENABLED ( 1 )
+12-14 16:16:57.551  1591  1629 I MediaProvider: Changed PhotoPickerActivity component state to STATE_ENABLED ( 1 )
+12-14 16:16:57.556  1591  1629 I MediaProvider: Changed PhotoPickerUserSelectActivity component state to STATE_ENABLED ( 1 )
+12-14 16:16:57.569  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:57.570  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:57.570  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:57.581  1591  1629 I SyncWorkManager: Scheduling periodic proactive syncs
+12-14 16:16:57.595   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:16:57.596   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:16:57.599   667   977 D InetDiagMessage: Destroyed live tcp sockets for uids={10142} in 5ms
+12-14 16:16:57.606  1591  1716 W JobInfo : Requested important-while-foreground flag for job1 is ignored and takes no effect
+12-14 16:16:57.606  1591  1716 D WM-SystemJobScheduler: Scheduling work ID 4b74d69a-c753-4c4a-874f-d1cfc840b694Job ID 1
+12-14 16:16:57.611  1591  1716 D WM-GreedyScheduler: Ignoring {WorkSpec: 4b74d69a-c753-4c4a-874f-d1cfc840b694}. Requires device idle.
+12-14 16:16:57.628  1591  1629 I SyncWorkManager: Scheduling periodic picker album data resets
+12-14 16:16:57.636  1591  1716 W JobInfo : Requested important-while-foreground flag for job2 is ignored and takes no effect
+12-14 16:16:57.636  1591  1716 D WM-SystemJobScheduler: Scheduling work ID 6fbf14c4-fa09-4f61-b84b-7527427ed257Job ID 2
+12-14 16:16:57.652  1591  1716 D WM-GreedyScheduler: Ignoring {WorkSpec: 4b74d69a-c753-4c4a-874f-d1cfc840b694}. Requires device idle.
+12-14 16:16:57.652  1591  1716 D WM-GreedyScheduler: Ignoring {WorkSpec: 6fbf14c4-fa09-4f61-b84b-7527427ed257}. Requires device idle.
+12-14 16:16:57.652  1591  1629 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:57.654  1591  1629 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:57.657  1591  1629 D CloudProviderUtils: Available CloudMediaProvider-s: [CloudProviderInfo{authority='com.google.android.apps.photos.cloudpicker', pkg='com.google.android.apps.photos', uid=10160}]
+12-14 16:16:57.657  1591  1629 I PickerSyncController: Only 1 cloud provider found, hence com.google.android.apps.photos.cloudpicker is the default
+12-14 16:16:57.660  1591  1629 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:57.661  1591  1629 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:57.661  1591  1629 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:57.661  1591  1629 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:57.662  1591  1629 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:57.669  1591  1675 D WM-GreedyScheduler: Ignoring {WorkSpec: 4b74d69a-c753-4c4a-874f-d1cfc840b694}. Requires device idle.
+12-14 16:16:57.669  1591  1675 D WM-GreedyScheduler: Ignoring {WorkSpec: 6fbf14c4-fa09-4f61-b84b-7527427ed257}. Requires device idle.
+12-14 16:16:57.709  1591  1629 D PickerSyncController: Updated cloud provider to: com.google.android.apps.photos.cloudpicker
+12-14 16:16:57.711  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:57.711  1591  1629 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = [] with timeout.
+12-14 16:16:57.712  1591  1629 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:57.712  1591  1629 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:57.712  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:57.712  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:57.745  3091  3208 I AiAiNowPlaying: Now Playing config changed. Refreshing FA controller
+12-14 16:16:57.745  1591  1629 D PickerNotificationSender: Sending a notification for available providers update
+12-14 16:16:57.748  3091  3208 I AiAiNowPlaying: Now Playing config changed. Refreshing FA controller.
+12-14 16:16:57.748  3091  3208 I AiAiNowPlaying: Registering Now Playing population: NOW_PLAYING_USAGE
+12-14 16:16:57.751  3091  3208 I AiAiNowPlaying: Registering Now Playing population: NOW_PLAYING_USAGE_WEEKLY
+12-14 16:16:57.760  3091  3208 I ModelReloader: Cancelled all jobs.
+12-14 16:16:57.760  3091  3208 I AmbientMusicServiceMana: Unloading model 9f6ad62a-1f0b-11e7-87c5-40a8f03d3f15
+12-14 16:16:57.761  3091  3208 I SoundTriggerManagerComp: Unloading model 9f6ad62a-1f0b-11e7-87c5-40a8f03d3f15
+12-14 16:16:57.778  1591  1629 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:57.778  1591  1629 D PickerSyncController: Initialized cloud provider to: com.google.android.apps.photos.cloudpicker
+12-14 16:16:57.779  1591  1629 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@fe6e380[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 16:16:57.796  1591  1629 I MediaApplication: PhotoPickerSettingsActivity is now enabled
+12-14 16:16:57.806  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:57.811  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:57.814  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:57.895  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:57.896  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:57.896  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:57.912  5472  5600 W in.balmitra.ai: Weak pointer dereference blocked for 12 milliseconds.
+12-14 16:16:57.960  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:57.961  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:57.964  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:57.994  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:57.995  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:57.995  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:58.015  3091  3200 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-14 16:16:58.028  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:58.031  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:58.031  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: ylk: java.lang.reflect.InvocationTargetException
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at yll.c(PG:55)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at xws.w(PG:78)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at xws.e(PG:90)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at xwp.a(PG:34)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at mpd.M(PG:25)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at qmu.d(PG:34)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at qmf.e(PG:7)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at mpg.a(PG:11)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at acgy.h(PG:7)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at qmv.run(PG:9)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at xho.execute(PG:1)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at qmx.onPropertiesChanged(PG:47)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at android.provider.DeviceConfig.lambda$handleChange$1(DeviceConfig.java:1796)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at android.provider.DeviceConfig$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at xjo.a(PG:3)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at xir.run(PG:19)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at xjp.run(PG:5)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:348)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at hxw.run(PG:221)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at java.lang.Thread.run(Thread.java:1119)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: Caused by: java.lang.reflect.InvocationTargetException
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at java.lang.reflect.Method.invoke(Native Method)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at yll.c(PG:48)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	... 24 more
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: Caused by: java.lang.IllegalStateException: No underlying SoundTriggerModule available
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	at android.media.soundtrigger.SoundTriggerManager.deleteModel(SoundTriggerManager.java:265)
+12-14 16:16:58.037  3091  3208 E AmbientMusicServiceMana: 	... 26 more
+12-14 16:16:58.061  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:58.063  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:58.065  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:58.096  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:58.104  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:58.104  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:58.105  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:58.112  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:58.112  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:58.118  3091  3200 E SP.Service.AiAi: captions_i18n_v0_en-US is opened by other clients. It will stay open until all clients close it.
+12-14 16:16:58.122  3091  3200 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-14 16:16:58.127  3091  3200 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-14 16:16:58.128  3091  3200 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-14 16:16:58.128  3091  3200 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-14 16:16:58.135  3091  3200 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-14 16:16:58.137  3091  3200 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-14 16:16:58.167  5472  5478 I in.balmitra.ai: NativeAlloc concurrent mark compact GC freed 2264KB AllocSpace bytes, 1(84KB) LOS objects, 49% free, 8841KB/17MB, paused 22.827ms,25.885ms total 481.962ms
+12-14 16:16:58.188  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:58.189  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:58.190  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:58.191  3091  3200 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-14 16:16:58.191  3091  3200 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-14 16:16:58.192  3091  3200 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-14 16:16:58.192  3091  3200 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-14 16:16:58.192  3091  3200 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-14 16:16:58.193  3091  3200 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-14 16:16:58.193  3091  3200 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-14 16:16:58.194  3091  3200 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-14 16:16:58.203  5472  5472 I ActivityThread: Schedule relaunch activity: in.balmitra.ai.MainActivity
+12-14 16:16:58.208  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@196b50c in: PAUSED
+12-14 16:16:58.208  5472  5472 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=in.balmitra.ai.MainActivity@196b50c
+12-14 16:16:58.209  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@196b50c in: STOPPED
+12-14 16:16:58.209  5472  5472 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=in.balmitra.ai.MainActivity@196b50c
+12-14 16:16:58.213  3091  3099 I AiAiEcho: Settings changed for uri: content://settings/secure/now_playing_enabled
+12-14 16:16:58.226  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:58.228  5472  5472 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Activity$$ExternalSyntheticLambda0@a808f2f
+12-14 16:16:58.229  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:58.229  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:58.231  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@196b50c in: DESTROYED
+12-14 16:16:58.231  5472  5472 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-14 16:16:58.240  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@e1838f2 in: PRE_ON_CREATE
+12-14 16:16:58.241  5472  5472 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was DESTROYED
+12-14 16:16:58.247  5472  5472 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-14 16:16:58.255  3091  3164 W HWUI    : Image decoding logging dropped!
+12-14 16:16:58.259  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@e1838f2 in: CREATED
+12-14 16:16:58.259  5472  5472 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=in.balmitra.ai.MainActivity@e1838f2
+12-14 16:16:58.260  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@e1838f2 in: STARTED
+12-14 16:16:58.260  5472  5472 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=in.balmitra.ai.MainActivity@e1838f2
+12-14 16:16:58.263  3091  3164 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 16:16:58.264  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@e1838f2 in: RESUMED
+12-14 16:16:58.264  5472  5472 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=in.balmitra.ai.MainActivity@e1838f2
+12-14 16:16:58.264  3091  3164 I AiAiEcho: EchoTargets:
+12-14 16:16:58.264  3091  3164 I AiAiEcho: Filtered by AiAi flag check:
+12-14 16:16:58.264  3091  3164 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 16:16:58.265  3091  3164 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 16:16:58.265  3091  3164 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 16:16:58.266  3091  3164 I AiAiEcho: EchoTargets:
+12-14 16:16:58.266  3091  3164 I AiAiEcho: Filtered by AiAi flag check:
+12-14 16:16:58.266  3091  3164 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 16:16:58.266  3091  3164 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 16:16:58.266  3091  3164 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 16:16:58.270  1060  1060 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 16:16:58.275  3091  3164 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 16:16:58.279  1308  1308 D SsBaseTemplateCard: No text view can be set up
+12-14 16:16:58.279  1308  1308 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:16:58.279  1308  1308 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:16:58.279  1308  1308 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:16:58.280  1308  1308 I SsBaseTemplateCard: Secondary card pane is null
+12-14 16:16:58.287  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:58.293  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:58.293  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:58.295  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:58.326  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:58.327  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:58.328  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:58.334  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:58.357  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:58.357  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:58.363   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:58.363  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:58.378  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:58.378  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:58.395  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:58.396  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:58.396  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:58.415  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:58.416  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:58.416  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:58.433   667   803 I RoleService: Granting default roles...
+12-14 16:16:58.446   667   721 I system_server: AssetManager2(0x7b9d847acc58) locale list changing from [] to [en-US]
+12-14 16:16:58.449   667   721 I system_server: AssetManager2(0x7b9d847c4358) locale list changing from [] to [en-US]
+12-14 16:16:58.475   667  1190 W SignedPackage: Package doesn't have required signing certificate: com.google.android.retaildemo
+12-14 16:16:58.475   667  1190 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-14 16:16:58.478   667  1190 W SignedPackage: Package doesn't have required signing certificate: com.google.android.apps.work.clouddpc
+12-14 16:16:58.491  3173  3492 I SatelliteAppTracker: onPackageModified : com.google.android.providers.media.module
+12-14 16:16:58.495  3173  3173 D CarrierSvcBindHelper: onPackageModified: com.google.android.providers.media.module
+12-14 16:16:58.513  3173  3173 D CarrierSvcBindHelper: No carrier app for: 0
+12-14 16:16:58.540   667   824 I system_server: AssetManager2(0x7b9d847b4958) locale list changing from [] to [en-US]
+12-14 16:16:58.546  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:58.548  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:58.567  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:58.577   667   824 I system_server: AssetManager2(0x7b9d847aeeb8) locale list changing from [] to [en-US]
+12-14 16:16:58.601   457   480 I netd    : tetherGetStats() -> {[]} <2.15ms>
+12-14 16:16:58.611  5472  5472 I in.balmitra.ai: AssetManager2(0x7b9d8479bc78) locale list changing from [] to [hi]
+12-14 16:16:58.614  3173  3173 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-14 16:16:58.674  3173  3492 I SatelliteAppTracker: onPackageModified : com.google.android.as
+12-14 16:16:58.721  1073  1087 I PermissionControllerServiceImpl: Updating user sensitive for uid 10203
+12-14 16:16:58.723  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:58.727  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:58.728  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:58.794   667   824 I system_server: AssetManager2(0x7b9d847ab038) locale list changing from [] to [en-US]
+12-14 16:16:58.831  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:58.862  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:58.863  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:58.897   667  1020 I system_server: AssetManager2(0x7b9d847c36d8) locale list changing from [] to [en-US]
+12-14 16:16:58.915  5003  5003 D WearableService: Creating wearable service asynchronously.
+12-14 16:16:58.922   667   821 W system_server: Long monitor contention with owner binder:667_2 (713) at void com.android.providers.settings.SettingsProvider.reportDeviceConfigUpdate(java.lang.String)(SettingsProvider.java:2792) waiters=0 in com.android.providers.settings.SettingsState$Setting com.android.providers.settings.SettingsProvider.getSecureSetting(java.lang.String, int) for 403ms
+12-14 16:16:58.943   667  2238 W system_server: Long monitor contention with owner binder:667_2 (713) at void com.android.providers.settings.SettingsProvider.reportDeviceConfigUpdate(java.lang.String)(SettingsProvider.java:2792) waiters=1 in com.android.providers.settings.SettingsState$Setting com.android.providers.settings.SettingsProvider.getSecureSetting(java.lang.String, int) for 442ms
+12-14 16:16:58.943   667   667 W system_server: Long monitor contention with owner binder:667_2 (713) at void com.android.providers.settings.SettingsProvider.reportDeviceConfigUpdate(java.lang.String)(SettingsProvider.java:2792) waiters=3 in com.android.providers.settings.SettingsState$Setting com.android.providers.settings.SettingsProvider.getSecureSetting(java.lang.String, int) for 312ms
+12-14 16:16:58.951   667   727 W system_server: Long monitor contention with owner binder:667_2 (713) at void com.android.providers.settings.SettingsProvider.reportDeviceConfigUpdate(java.lang.String)(SettingsProvider.java:2792) waiters=2 in com.android.providers.settings.SettingsState$Setting com.android.providers.settings.SettingsProvider.getSecureSetting(java.lang.String, int) for 433ms
+12-14 16:16:58.966   667   727 I system_server: AssetManager2(0x7b9d847b5f38) locale list changing from [] to [en-US]
+12-14 16:16:58.986  1060  1060 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-14 16:16:59.026   667   711 W system_server: Long monitor contention with owner binder:667_12 (1830) at android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String)(ActivityManagerService.java:13756) waiters=1 in void com.android.server.am.ActivityManagerService.publishService(android.os.IBinder, android.content.Intent, android.os.IBinder) for 107ms
+12-14 16:16:59.043  1060  1060 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-14 16:16:59.085   667   821 I system_server: AssetManager2(0x7b9d847c81d8) locale list changing from [] to [en-US]
+12-14 16:16:59.095   667   801 W system_server: Long monitor contention with owner binder:667_12 (1830) at android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String)(ActivityManagerService.java:13756) waiters=3 in void com.android.server.am.CachedAppOptimizer$FreezeHandler.handleMessage(android.os.Message) for 161ms
+12-14 16:16:59.112   667   727 I system_server: AssetManager2(0x7b9d847d0b58) locale list changing from [] to [en-US]
+12-14 16:16:59.118  5003  5003 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.aang.events.services.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-14 16:16:59.149   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:16:59.157   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:16:59.157   667   977 D InetDiagMessage: Destroyed live tcp sockets for uids={10096} in 12ms
+12-14 16:16:59.206  5003  5029 I Wear_Controller: Wearable module requires a companion app to be installed.
+12-14 16:16:59.208  5003  5029 I WearableService: onCreate: Wearable Services not starting. Wear is not available on this device.
+12-14 16:16:59.216  3173  3492 I SatelliteAppTracker: onPackageModified : com.google.android.photopicker
+12-14 16:16:59.228   667   727 I system_server: AssetManager2(0x7b9d847d5c98) locale list changing from [] to [en-US]
+12-14 16:16:59.235  1073  1087 I PermissionControllerServiceImpl: Updating user sensitive for uid 10145
+12-14 16:16:59.262  1060  1060 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-14 16:16:59.295   667   824 I system_server: AssetManager2(0x7b9d847d7bd8) locale list changing from [] to [en-US]
+12-14 16:16:59.310  3173  3481 D ImsResolver: maybeAddedImsService, packageName: com.google.android.providers.media.module
+12-14 16:16:59.311  3173  3481 V ImsResolver: searchForImsServices: package=com.google.android.providers.media.module, users=[UserHandle{0}]
+12-14 16:16:59.339  3173  3481 V ImsResolver: searchForImsServices: package=com.google.android.providers.media.module, users=[UserHandle{0}]
+12-14 16:16:59.368  1308  1328 D PackageUpdatedTask: Package updated: mOp=UPDATE packages=[com.google.android.providers.media.module], user=UserHandle{0}
+12-14 16:16:59.376  3173  3173 D SatelliteController: packageStateChanged: package:com.google.android.providers.media.module DefaultSmsPackageName:com.google.android.apps.messaging
+12-14 16:16:59.381  3173  3173 V SatelliteController: Neither SMS or SatelliteGateway package
+12-14 16:16:59.385  3091  3786 I AiAiEcho: AppIndexer Package:[com.google.android.providers.media.module] UserProfile:[0] Enabled:[true].
+12-14 16:16:59.385  3091  3786 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.providers.media.module], userId:[0], reason:[package is updated.].
+12-14 16:16:59.390   667  2238 W system_server: Long monitor contention with owner ActivityManager (728) at void com.android.server.am.BroadcastQueueImpl.updateRunningList()(BroadcastQueueImpl.java:450) waiters=2 in android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String) for 116ms
+12-14 16:16:59.412   667   711 W system_server: Long monitor contention with owner ActivityManager (728) at void com.android.server.am.BroadcastQueueImpl.updateRunningList()(BroadcastQueueImpl.java:450) waiters=3 in boolean com.android.server.am.ActivityManagerService.stopServiceToken(android.content.ComponentName, android.os.IBinder, int) for 201ms
+12-14 16:16:59.419   667  2240 W system_server: Long monitor contention with owner ActivityManager (728) at void com.android.server.am.BroadcastQueueImpl.updateRunningList()(BroadcastQueueImpl.java:450) waiters=0 in boolean com.android.server.am.ActivityManagerService.unbindService(android.app.IServiceConnection) for 264ms
+12-14 16:16:59.431  3173  3173 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-14 16:16:59.432   667   803 I RoleService: Granting default roles...
+12-14 16:16:59.435   667   727 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:59.449  1308  1328 W AllAppsList: updatePackage: no Activities matched updated package, removing any AppInfo with package=com.google.android.providers.media.module, user=UserHandle{0}
+12-14 16:16:59.452   667   971 D WifiClientModeImpl[92462:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2437 RxLinkSpeed=2
+12-14 16:16:59.454   667  1830 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10219, packageName = null, attributionTag = null, token = android.os.Binder@a6df88c, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-14 16:16:59.459   667   971 D WifiDataStall: tx tput in kbps: 37000
+12-14 16:16:59.459   667   971 D WifiDataStall: rx tput in kbps: 37000
+12-14 16:16:59.459  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:59.460   667   971 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-14 16:16:59.460  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:59.460  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:59.461   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:59.464   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:59.464   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:59.473  1308  1328 D PackageUpdatedTask: Package updated: mOp=UPDATE packages=[com.google.android.as], user=UserHandle{0}
+12-14 16:16:59.476   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:59.478  1308  1328 W AllAppsList: updatePackage: no Activities matched updated package, removing any AppInfo with package=com.google.android.as, user=UserHandle{0}
+12-14 16:16:59.493   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:59.493   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:59.493   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:59.493   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:59.494   533   611 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-14 16:16:59.500  5003  5047 W WearableService: onGetService: Wear is not available on this device.
+12-14 16:16:59.510   667   971 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 728316812 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-14 16:16:59.510   667   971 D WifiScoreCard: txRate: 1 txSpeed: 1
+12-14 16:16:59.512  5003  5003 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.auth.aang.events.services.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-14 16:16:59.514  1073  1087 I PermissionControllerServiceImpl: Updating user sensitive for uid 10202
+12-14 16:16:59.514  1060  1184 D SplashScreenView: Build android.window.SplashScreenView{f188f45 V.E...... ......ID 0,0-0,0}
+12-14 16:16:59.514  1060  1184 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-14 16:16:59.514  1060  1184 D SplashScreenView: Branding: view: android.view.View{d7a369a G.ED..... ......I. 0,0-0,0 #1020541 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-14 16:16:59.518   667   971 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 557706678 RSSI -50 txSpeed -1
+12-14 16:16:59.518  3091  3402 I AiAiEcho: AppIndexer Package:[com.google.android.as] UserProfile:[0] Enabled:[true].
+12-14 16:16:59.525  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@e1838f2 in: PAUSED
+12-14 16:16:59.525  5472  5472 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=in.balmitra.ai.MainActivity@e1838f2
+12-14 16:16:59.533  5677  5695 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-14 16:16:59.535  5677  5695 I EGL_emulation: Opening libGLESv2_emulation.so
+12-14 16:16:59.537   533   533 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-14 16:16:59.548  5677  5695 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-14 16:16:59.549  3091  3402 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.as], userId:[0], reason:[package is updated.].
+12-14 16:16:59.557   667   971 D WifiClientModeImpl[92462:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 2 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=1 tx=0.1, 0.0, 0.0 rx=0.4 bcn=0 [on:0 tx:0 rx:0 period:3111] from screen [on:0 period:1948889829] score=60
+12-14 16:16:59.557  3173  3173 D SatelliteAccessController: Current default SMS app:ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.shared.receiver.SmsDeliverReceiver}
+12-14 16:16:59.557  3173  3173 D SatelliteController: getSelectedSatelliteSubId: subId=-1
+12-14 16:16:59.558  3173  3173 D SatelliteAccessController: supportedMsgApps:com.google.android.apps.messaging
+12-14 16:16:59.583  5677  5677 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-14 16:16:59.583   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:59.595  3173  3173 D CarrierSvcBindHelper: onPackageModified: com.google.android.as
+12-14 16:16:59.600  3173  3173 D CarrierSvcBindHelper: No carrier app for: 0
+12-14 16:16:59.614  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:59.615  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:59.615  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:59.699   667   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:59.699   667   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:59.701   667   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:59.710   667   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:59.710   667   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:59.713   667   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:59.776   457   480 I netd    : tetherGetStats() -> {[]} <9.43ms>
+12-14 16:16:59.791  1308  1308 D ViewRootImpl: Skipping stats log for color mode
+12-14 16:16:59.797  1308  1308 D StatsLog: LAUNCHER_ONRESUME
+12-14 16:16:59.802  3173  3173 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-14 16:16:59.804  1308  1308 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-14 16:16:59.814  1308  1308 D BaseDepthController: setSurface:
+12-14 16:16:59.814  1308  1308 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-14 16:16:59.814  1308  1308 D BaseDepthController: 	mBaseSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0x6ad030c
+12-14 16:16:59.826  1308  1328 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-14 16:16:59.872  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:59.880  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:59.880  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:59.891   667   994 W system_server: Long monitor contention with owner AccessibilityManagerService PackageMonitor (824) at void com.android.server.audio.AudioService$AudioServiceInternal.setAccessibilityServiceUids(android.util.IntArray)(AudioService.java:13400) waiters=0 in void com.android.server.audio.AudioService.onUpdateAccessibilityServiceUids() for 164ms
+12-14 16:16:59.905  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:16:59.906  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:16:59.907  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:16:59.913   667   727 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:59.930  1308  1328 D PackageUpdatedTask: Package updated: mOp=UPDATE packages=[com.google.android.photopicker], user=UserHandle{0}
+12-14 16:16:59.951  1308  1328 W AllAppsList: updatePackage: no Activities matched updated package, removing any AppInfo with package=com.google.android.photopicker, user=UserHandle{0}
+12-14 16:16:59.981  1308  1308 D StateManager: createAtomicAnimation - fromState: Background, toState: Normal, partial trace:
+12-14 16:16:59.981  1308  1308 D StateManager: 	at com.android.quickstep.util.ScalingWorkspaceRevealAnim.<init>(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:39)
+12-14 16:16:59.981  1308  1308 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:168)
+12-14 16:16:59.981  1308  1308 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager$WallpaperOpenLauncherAnimationRunner.onAnimationStart(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:17)
+12-14 16:16:59.990  1308  1308 D b/311077782: LauncherAnimationRunner.setAnimation
+12-14 16:16:59.997  3173  3481 D ImsResolver: maybeAddedImsService, packageName: com.google.android.as
+12-14 16:16:59.997  3173  3481 V ImsResolver: searchForImsServices: package=com.google.android.as, users=[UserHandle{0}]
+12-14 16:16:59.998  3173  3481 V ImsResolver: searchForImsServices: package=com.google.android.as, users=[UserHandle{0}]
+12-14 16:17:00.040  1308  1328 I s.nexuslauncher: AssetManager2(0x7b9d847c5938) locale list changing from [] to [en-US]
+12-14 16:17:00.047  3173  3173 D SatelliteController: packageStateChanged: package:com.google.android.as DefaultSmsPackageName:com.google.android.apps.messaging
+12-14 16:17:00.048  3173  3173 V SatelliteController: Neither SMS or SatelliteGateway package
+12-14 16:17:00.066   533   557 D PermissionCache: checking android.permission.WAKEUP_SURFACE_FLINGER for uid=10184 => granted (4938 us)
+12-14 16:17:00.069   533   533 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-14 16:17:00.088  3173  3173 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-14 16:17:00.121   495   568 I RanchuHwc: logCompositionFallbackIfChanged: layer 19 CompositionType fallback from 2 to 1
+12-14 16:17:00.121   495   568 I RanchuHwc: logCompositionFallbackIfChanged: layer 17 CompositionType fallback from 2 to 1
+12-14 16:17:00.121   495   568 I RanchuHwc: logCompositionFallbackIfChanged: layer 18 CompositionType fallback from 2 to 1
+12-14 16:17:00.121   495   568 I RanchuHwc: logCompositionFallbackIfChanged: layer 20 CompositionType fallback from 3 to 1
+12-14 16:17:00.179  1308  1312 I s.nexuslauncher: NativeAlloc concurrent mark compact GC freed 1272KB AllocSpace bytes, 1(96KB) LOS objects, 49% free, 6561KB/12MB, paused 6.522ms,2.388ms total 235.260ms
+12-14 16:17:00.217   667   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:17:00.217   667   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:17:00.228   667  1829 W system_server: Long monitor contention with owner AccessibilityManagerService PackageMonitor (824) at java.util.ArrayList com.android.server.accessibility.AccessibilityManagerService$AccessibilityDisplayListener.getValidDisplayList()(AccessibilityManagerService.java:5525) waiters=0 in void com.android.server.accessibility.AccessibilityManagerService.sendAccessibilityEvent(android.view.accessibility.AccessibilityEvent, int) for 496ms
+12-14 16:17:00.243   667   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:17:00.278  3173  3173 D SatelliteAccessController: Current default SMS app:ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.shared.receiver.SmsDeliverReceiver}
+12-14 16:17:00.279  3173  3173 D SatelliteController: getSelectedSatelliteSubId: subId=-1
+12-14 16:17:00.279  3173  3173 D SatelliteAccessController: supportedMsgApps:com.google.android.apps.messaging
+12-14 16:17:00.279  1308  1314 W System  : A resource failed to call release.
+12-14 16:17:00.279  1308  1314 W System  : A resource failed to call release.
+12-14 16:17:00.279  3173  3173 D CarrierSvcBindHelper: onPackageModified: com.google.android.photopicker
+12-14 16:17:00.279  1308  1314 W System  : A resource failed to call release.
+12-14 16:17:00.279  1308  1314 W System  : A resource failed to call release.
+12-14 16:17:00.279  3173  3173 D CarrierSvcBindHelper: No carrier app for: 0
+12-14 16:17:00.280  1308  1314 W System  : A resource failed to call release.
+12-14 16:17:00.280  1308  1314 W System  : A resource failed to call release.
+12-14 16:17:00.301  3091  3208 I AiAiStatsd: Usage metrics: 0 features enabled, 0 features used for date 2026-12-13.
+12-14 16:17:00.301  3091  3208 I AiAiStatsd: AiAi is used for the day (2026-12-13): true, the week: true
+12-14 16:17:00.304  3091  3208 I AiAiStatsd: Uploading atoms for date: 2026-12-13.
+12-14 16:17:00.304  3091  3208 I AiAiStatsd: Total days uploaded: 1 days.
+12-14 16:17:00.305  3091  3208 I AiAiTextClassifier: [ResourceDownloaderImpl]: downloadResource: Another download of kg_collections_table is in progress.
+12-14 16:17:00.307  3091  3393 I AiAiEcho: AppIndexer Package:[com.google.android.photopicker] UserProfile:[0] Enabled:[true].
+12-14 16:17:00.308  3091  3393 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.photopicker], userId:[0], reason:[package is updated.].
+12-14 16:17:00.322  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:00.341  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:00.341  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:00.424   667   800 W system_server: Long monitor contention with owner appscheduling.default (794) at void com.android.server.job.JobSchedulerService$JobHandler.handleMessage(android.os.Message)(JobSchedulerService.java:3574) waiters=0 in android.app.job.JobInfo com.android.server.job.JobSchedulerService.getPendingJob(int, java.lang.String, int) for 664ms
+12-14 16:17:00.431   667   803 I RoleService: Granting default roles...
+12-14 16:17:00.436  3173  3173 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-14 16:17:00.440  3091  3695 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-14 16:17:00.441  3091  3164 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 16:17:00.441  3091  3164 I AiAiEcho: EchoTargets:
+12-14 16:17:00.441  3091  3164 I AiAiEcho: Filtered by AiAi flag check:
+12-14 16:17:00.441  3091  3164 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 16:17:00.442  3091  3164 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 16:17:00.443  3091  3164 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 16:17:00.454   667  1190 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET
+12-14 16:17:00.465   667  1190 I system_server: AssetManager2(0x7b9d847b23d8) locale list changing from [] to [en-US]
+12-14 16:17:00.466  3091  3164 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 16:17:00.468  3091  3164 I AiAiEcho: EchoTargets:
+12-14 16:17:00.468  3091  3164 I AiAiEcho: Filtered by AiAi flag check:
+12-14 16:17:00.468  3091  3164 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 16:17:00.469  3091  3164 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 16:17:00.485  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:00.486  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:00.487  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:00.489  3091  3164 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 16:17:00.491  3091  3164 I AiAiEcho: EchoTargets:
+12-14 16:17:00.491  3091  3164 I AiAiEcho: Filtered by AiAi flag check:
+12-14 16:17:00.491  3091  3164 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 16:17:00.491  3091  3164 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 16:17:00.492  3091  3164 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 16:17:00.493  3091  3164 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 16:17:00.518  3173  3173 D SatelliteController: packageStateChanged: package:com.google.android.photopicker DefaultSmsPackageName:com.google.android.apps.messaging
+12-14 16:17:00.518  3173  3173 V SatelliteController: Neither SMS or SatelliteGateway package
+12-14 16:17:00.521  3173  3173 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-14 16:17:00.524  1308  1308 D SsBaseTemplateCard: No text view can be set up
+12-14 16:17:00.528  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:00.528  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:00.528  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:00.536  1060  1060 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 16:17:00.536  3173  3481 D ImsResolver: maybeAddedImsService, packageName: com.google.android.photopicker
+12-14 16:17:00.536  3173  3481 V ImsResolver: searchForImsServices: package=com.google.android.photopicker, users=[UserHandle{0}]
+12-14 16:17:00.537  3173  3481 V ImsResolver: searchForImsServices: package=com.google.android.photopicker, users=[UserHandle{0}]
+12-14 16:17:00.537  1308  1308 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:17:00.537  1308  1308 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:17:00.540  1308  1308 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:17:00.540  1308  1308 I SsBaseTemplateCard: Secondary card pane is null
+12-14 16:17:00.556   667  1190 W SignedPackage: Cannot get ApplicationInfo for package: com.google.android.devicelockcontroller
+12-14 16:17:00.561  5003  5003 W .gms.persistent: Long monitor contention with owner highpool[2] (5055) at boolean android.os.MessageQueue.enqueueMessageLegacy(android.os.Message, long)(MessageQueue.java:1388) waiters=0 in android.os.Message android.os.MessageQueue.nextLegacy() for 143ms
+12-14 16:17:00.587  3173  3173 D SatelliteAccessController: Current default SMS app:ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.shared.receiver.SmsDeliverReceiver}
+12-14 16:17:00.588  3173  3173 D SatelliteController: getSelectedSatelliteSubId: subId=-1
+12-14 16:17:00.588  3173  3173 D SatelliteAccessController: supportedMsgApps:com.google.android.apps.messaging
+12-14 16:17:00.594  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:00.603  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:00.603  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:00.630   667  1190 W SignedPackage: Package doesn't have required signing certificate: com.google.android.retaildemo
+12-14 16:17:00.639   667  1190 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-14 16:17:00.648   667  1190 W SignedPackage: Package doesn't have required signing certificate: com.google.android.apps.work.clouddpc
+12-14 16:17:00.664  1308  1308 D SsBaseTemplateCard: No text view can be set up
+12-14 16:17:00.664  1308  1308 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:17:00.664  1308  1308 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:17:00.664  1308  1308 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:17:00.664  1308  1308 I SsBaseTemplateCard: Secondary card pane is null
+12-14 16:17:00.780  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:00.782  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:00.782  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:00.800  3173  3187 W m.android.phone: Suspending all threads took: 19.690ms
+12-14 16:17:00.876  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:00.879  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:00.883  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:00.951  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:00.951  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:00.952  2077  5783 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:00.995  1308  1308 D ScalingWorkspaceRevealAnim: alpha of workspace at the end of animation: 1.0
+12-14 16:17:00.998  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:01.000  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:01.003  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:01.012  5472  5472 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-14 16:17:01.036  5677  5677 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Activity$$ExternalSyntheticLambda0@a73f61e
+12-14 16:17:01.084  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:01.084  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:01.084  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:01.111  5677  5677 D ViewRootImpl: Skipping stats log for color mode
+12-14 16:17:01.113  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:01.115  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:01.116  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:01.134  2077  5781 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:01.134   667  1190 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET
+12-14 16:17:01.138  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:01.138  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:01.194  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@e1838f2 in: STOPPED
+12-14 16:17:01.200  5472  5472 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=in.balmitra.ai.MainActivity@e1838f2
+12-14 16:17:01.203  1308  1308 D RecentsView: onTaskRemoved: 22, not handling task stack changes
+12-14 16:17:01.204  1308  1308 D RecentsView: onTaskRemoved: 22, not handling task stack changes
+12-14 16:17:01.251  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:01.258  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:01.260  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:01.272   667  1190 W SignedPackage: Cannot get ApplicationInfo for package: com.google.android.devicelockcontroller
+12-14 16:17:01.302  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:01.302  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:01.302  2077  5815 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:01.317  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:01.321  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:01.321  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:01.327   667  1190 W SignedPackage: Package doesn't have required signing certificate: com.google.android.retaildemo
+12-14 16:17:01.329   667  1190 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-14 16:17:01.335  5472  5472 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Activity$$ExternalSyntheticLambda0@ed62b43
+12-14 16:17:01.337  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@e1838f2 in: DESTROYED
+12-14 16:17:01.343  5472  5472 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-14 16:17:01.353  5472  5573 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@8d05bae]
+12-14 16:17:01.357   667  1190 W SignedPackage: Package doesn't have required signing certificate: com.google.android.apps.work.clouddpc
+12-14 16:17:01.358  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:01.358  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:01.359  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:01.366  2077  5820 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:01.366  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:01.367  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:01.381  5472  5472 D ViewRootImpl: Skipping stats log for color mode
+12-14 16:17:01.397   667   707 W system_server: Suspending all threads took: 9.599ms
+12-14 16:17:01.446  2077  5796 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-14 16:17:01.448  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-14 16:17:01.448  2077  5821 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-14 16:17:01.464  5472  5573 I TestRunner: finished: languageChoicePersistsBeforeLogin(in.balmitra.ai.DemoJourneyTest)

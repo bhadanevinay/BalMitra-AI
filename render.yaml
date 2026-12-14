@@ -1,0 +1,58 @@
+services:
+  - type: web
+    name: balmitra-ai-backend
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 24.24.0
+      - key: DEMO_MODE
+        value: "false"
+      - key: DEMO_SESSION_SECRET
+        generateValue: true
+      - key: CLEANUP_SECRET
+        generateValue: true
+      - key: FIREBASE_PROJECT_ID
+        value: balmitra-ai
+      - key: FIREBASE_SERVICE_ACCOUNT_JSON
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL_ID
+        value: gemini-3.5-flash-lite
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_MODEL_ID
+        value: qwen/qwen3.8-27b
+      - key: ELEVENLABS_API_KEY
+        sync: false
+      - key: ELEVENLABS_MODEL_ID
+        value: eleven_v4_turbo
+      - key: ELEVENLABS_VOICE_ID
+        value: bA58y3FqVI6b6gTNh0oT
+      - key: ELEVENLABS_SENIOR_VOICE_ID
+        value: M6rdFwGNLxhjBOiFNV6y
+      - key: ELEVENLABS_FALLBACK_VOICE_ID
+        value: EXAVITQu4vr4xnSDxMaL
+      - key: ELEVENLABS_SENIOR_FALLBACK_VOICE_ID
+        value: JBFqnCBsd6RMkjVDRZzb
+      - key: SUPABASE_URL
+        value: https://bygkwrvyojbszunvlhdi.supabase.co
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: SUPABASE_AUDIO_BUCKET
+        value: lesson-audio
+      - key: AI_PROVIDER_ENABLED
+        value: "true"
+      - key: REMOTE_TTS_ENABLED
+        value: "true"
+      - key: DAILY_GLOBAL_AI_LIMIT
+        value: "200"
+      - key: MONTHLY_TTS_CREDIT_LIMIT
+        value: "100000"
+      - key: RETENTION_DAYS
+        value: "15"

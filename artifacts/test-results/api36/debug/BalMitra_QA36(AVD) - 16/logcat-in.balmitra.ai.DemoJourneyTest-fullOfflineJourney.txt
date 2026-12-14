@@ -1,0 +1,1203 @@
+12-14 16:16:23.763  5472  5573 I TestRunner: started: fullOfflineJourney(in.balmitra.ai.DemoJourneyTest)
+12-14 16:16:23.793  5472  5573 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@eb9e8e9]
+12-14 16:16:23.794  3091  3164 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 16:16:23.798  1506  1604 I .apps.wellbeing: AssetManager2(0x7b9d847bfb78) locale list changing from [] to [en-US]
+12-14 16:16:23.819  1308  1308 D WorkspaceRevealAnim: onAnimationEnd: workspace alpha = 1.0
+12-14 16:16:23.851  1308  1308 D RecentsView: onTaskRemoved: 15, not handling task stack changes
+12-14 16:16:23.851  1308  1308 D RecentsView: onTaskRemoved: 15, not handling task stack changes
+12-14 16:16:23.866  1308  1308 D SsBaseTemplateCard: No text view can be set up
+12-14 16:16:23.867  1308  1308 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:16:23.867  1308  1308 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:16:23.867  1308  1308 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:16:23.867  1308  1308 I SsBaseTemplateCard: Secondary card pane is null
+12-14 16:16:23.891  1506  1604 I .apps.wellbeing: AssetManager2(0x7b9d847c2418) locale list changing from [] to [en-US]
+12-14 16:16:23.908  1506  1604 I .apps.wellbeing: AssetManager2(0x7b9d847c7b98) locale list changing from [] to [en-US]
+12-14 16:16:23.917  1308  1308 W FrameTracker: Missed App frame:UNKNOWN: 3, 59613, 74163346, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:23.917  1308  1308 W FrameTracker: Missed SF frame:UNKNOWN: 3, 59613, 74163346, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:23.923  1308  1308 W FrameTracker: Missed App frame:UNKNOWN: 3, 59650, 52795148, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:23.923  1308  1308 W FrameTracker: Missed SF frame:UNKNOWN: 3, 59650, 52795148, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:23.924  1308  1308 W FrameTracker: Missed App frame:UNKNOWN: 3, 59673, 153284950, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:23.924  1308  1308 W FrameTracker: Missed SF frame:UNKNOWN: 3, 59673, 153284950, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:23.925  1308  1308 W FrameTracker: Missed SF frame:JANK_COMPOSER, 59695, 147696184, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:23.925  1308  1308 W FrameTracker: Missed App frame:UNKNOWN: 3, 59710, 199149918, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:23.925  1308  1308 W FrameTracker: Missed SF frame:UNKNOWN: 3, 59710, 199149918, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:23.926  1308  1308 W FrameTracker: Missed App frame:UNKNOWN: 3, 59771, 105646856, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:23.926  1308  1308 W FrameTracker: Missed SF frame:UNKNOWN: 3, 59771, 105646856, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME_FALLBACK>
+12-14 16:16:23.929  5677  5677 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-14 16:16:23.933  1308  1321 V PerfettoTrigger: Not triggering com.android.telemetry.interaction-jank-monitor-78 - not enough time since last trigger
+12-14 16:16:23.934   457   480 I netd    : tetherGetStats() -> {[]} <0.47ms>
+12-14 16:16:23.949  5003  5701 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.udc.service.UdcContextInitService started execution. cause:7 exec_start_elapsed_seconds: 402 [CONTEXT service_id=218 ]
+12-14 16:16:23.977  5677  5677 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Activity$$ExternalSyntheticLambda0@68d63dc
+12-14 16:16:23.997  5677  5677 D ViewRootImpl: Skipping stats log for color mode
+12-14 16:16:23.999  5003  5054 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(6, com.google.android.gms.phenotype) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-14 16:16:24.024  5472  5573 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-14 16:16:24.046  1308  1308 D RecentsView: onTaskRemoved: 16, not handling task stack changes
+12-14 16:16:24.046  1308  1308 D RecentsView: onTaskRemoved: 16, not handling task stack changes
+12-14 16:16:24.099  4608  4660 I enda    : Running throttled refresh
+12-14 16:16:24.111  4608  4683 I enda    : Running throttled refresh
+12-14 16:16:24.111  4608  4683 I enda    : Running throttled refresh
+12-14 16:16:24.112  4608  4683 I enda    : Running throttled refresh
+12-14 16:16:24.112  4608  4683 I enda    : Running throttled refresh
+12-14 16:16:24.114   667  2239 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10218, packageName = null, attributionTag = null, token = android.os.Binder@a6df88c, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-14 16:16:24.129   533   614 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-14 16:16:24.133  4608  4660 W essj    : No available dsp hotword properties, skip geller sync.
+12-14 16:16:24.151  4608  4645 W dvjc$a  : (REDACTED) %s: Account was not provided, skipping private sync for corpus: %s, configuration: %s
+12-14 16:16:24.154  1308  1308 W SplitSelectStateCtor: Missing session instanceIds
+12-14 16:16:24.154  1308  1308 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-14 16:16:24.156  1060  1184 D SplashScreenView: Build android.window.SplashScreenView{b1f33df V.E...... ......ID 0,0-0,0}
+12-14 16:16:24.156  1060  1184 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-14 16:16:24.156  1060  1184 D SplashScreenView: Branding: view: android.view.View{b91382c G.ED..... ......I. 0,0-0,0 #1020541 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-14 16:16:24.169   533   533 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-14 16:16:24.175  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@100fa1e in: PRE_ON_CREATE
+12-14 16:16:24.175  5472  5472 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-14 16:16:24.182  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@100fa1e in: CREATED
+12-14 16:16:24.183  5472  5472 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=in.balmitra.ai.MainActivity@100fa1e
+12-14 16:16:24.183  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@100fa1e in: STARTED
+12-14 16:16:24.183  5472  5472 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=in.balmitra.ai.MainActivity@100fa1e
+12-14 16:16:24.196  5472  5472 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-14 16:16:24.200  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@100fa1e in: RESUMED
+12-14 16:16:24.200  5472  5472 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=in.balmitra.ai.MainActivity@100fa1e
+12-14 16:16:24.213  4608  4652 W dvjc$a  : (REDACTED) %s: Account was not provided, skipping private sync for corpus: %s, configuration: %s
+12-14 16:16:24.216  4608  4655 W dvjc$a  : (REDACTED) %s: Account was not provided, skipping private sync for corpus: %s, configuration: %s
+12-14 16:16:24.223  4608  4660 I dmhi    : (REDACTED) Starting batch sync for corpora: %s
+12-14 16:16:24.288  4608  4660 I dmhi    : (REDACTED) Starting batch sync for corpora: %s
+12-14 16:16:24.297  4608  4660 I dmhi    : (REDACTED) Starting batch sync for corpora: %s
+12-14 16:16:24.312  4608  4652 I ejnz    : (REDACTED) getting App Capabilities %s
+12-14 16:16:24.376  4608  4652 I ejnz    : (REDACTED) getting App Capabilities %s
+12-14 16:16:24.383  4608  4656 I ejlc    : Building Device Properties.
+12-14 16:16:24.389  4608  4645 I ejlc    : Building Device Properties.
+12-14 16:16:24.395  4608  4655 I ejnz    : (REDACTED) getting App Capabilities %s
+12-14 16:16:24.396  4608  4655 I ejlc    : Building Device Properties.
+12-14 16:16:24.497   529  5290 W APM::HwModule: getDeviceDescriptor: could not find HW module for device  (AUDIO_DEVICE_OUT_WIRED_HEADSET, 00000004) address
+12-14 16:16:24.498  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:24.499   529  1714 W APM::HwModule: getDeviceDescriptor: could not find HW module for device  (AUDIO_DEVICE_OUT_WIRED_HEADSET, 00000004) address
+12-14 16:16:24.500   529  5290 W APM::HwModule: getDeviceDescriptor: could not find HW module for device  (AUDIO_DEVICE_OUT_WIRED_HEADPHONE, 00000008) address
+12-14 16:16:24.500   529  5290 W APM::HwModule: getDeviceDescriptor: could not find HW module for device  (AUDIO_DEVICE_OUT_USB_HEADSET, 04000000) address
+12-14 16:16:24.517   529  5290 W APM::HwModule: getDeviceDescriptor: could not find HW module for device  (AUDIO_DEVICE_OUT_WIRED_HEADPHONE, 00000008) address
+12-14 16:16:24.533   529  5290 W APM::HwModule: getDeviceDescriptor: could not find HW module for device  (AUDIO_DEVICE_OUT_USB_HEADSET, 04000000) address
+12-14 16:16:24.581  4608  4645 W dvjc$a  : (REDACTED) %s: Account was not provided, skipping private sync for corpus: %s, configuration: %s
+12-14 16:16:24.582   529  5290 W APM::HwModule: getDeviceDescriptor: could not find HW module for device  (AUDIO_DEVICE_OUT_WIRED_HEADSET, 00000004) address
+12-14 16:16:24.585   529  1714 W APM::HwModule: getDeviceDescriptor: could not find HW module for device  (AUDIO_DEVICE_OUT_WIRED_HEADPHONE, 00000008) address
+12-14 16:16:24.585   529  5290 W APM::HwModule: getDeviceDescriptor: could not find HW module for device  (AUDIO_DEVICE_OUT_USB_HEADSET, 04000000) address
+12-14 16:16:24.634  4608  4683 I dmhi    : (REDACTED) Starting batch sync for corpora: %s
+12-14 16:16:24.644  4608  4740 I dmkr    : The GellerConfig is not present, returning null.
+12-14 16:16:24.644  4608  4740 I dmkr    : (REDACTED) The GellerConfig is not present, defaulting isUploadEnabled for corpus %s to true.
+12-14 16:16:24.646  4608  4740 I dmhi    : (REDACTED) The syncToken for corpus %s is %s and the syncRequestReason is %s
+12-14 16:16:24.665  4608  4675 I dmkr    : The GellerConfig is not present, returning null.
+12-14 16:16:24.665  4608  4675 I dmkr    : (REDACTED) The GellerConfig is not present, defaulting isUploadEnabled for corpus %s to true.
+12-14 16:16:24.678  4608  4740 I dmhi    : (REDACTED) The syncToken for corpus %s is %s and the syncRequestReason is %s
+12-14 16:16:24.681   457  5712 I resolv  : GetAddrInfoHandler::run: {101 262245 101 983141 10147 0}
+12-14 16:16:24.682   457  5713 I resolv  : GetAddrInfoHandler::run: {101 262245 101 983141 10147 0}
+12-14 16:16:24.683   457  5715 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 16:16:24.683   457  5715 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x70c8ed0092d0
+12-14 16:16:24.683   457  5715 I resolv  : doQuery: rcode=0, ancount=8, return value=170
+12-14 16:16:24.695   457  5714 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 16:16:24.695   457  5714 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x70c8dd011a90
+12-14 16:16:24.695   457  5714 I resolv  : doQuery: rcode=0, ancount=8, return value=266
+12-14 16:16:24.700   457  5716 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 16:16:24.701   457  5717 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 16:16:24.701   457  5717 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x70c8ed0092d0
+12-14 16:16:24.701   457  5717 I resolv  : doQuery: rcode=0, ancount=8, return value=170
+12-14 16:16:24.702   457  5716 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x70c8dd011a90
+12-14 16:16:24.702   457  5716 I resolv  : doQuery: rcode=0, ancount=8, return value=266
+12-14 16:16:24.718  5003  5063 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.udc.service.UdcContextInitService finished executing. cause:7 result: 1 elapsed_millis: 355 uptime_millis: 355 exec_start_elapsed_seconds: 402 [CONTEXT service_id=218 ]
+12-14 16:16:24.765   667  2237 W HWUI    : Image decoding logging dropped!
+12-14 16:16:24.777  4608  4675 I dmkr    : The GellerConfig is not present, returning null.
+12-14 16:16:24.778  4608  4675 I dmkr    : (REDACTED) The GellerConfig is not present, defaulting isUploadEnabled for corpus %s to true.
+12-14 16:16:24.783  4608  4742 I dmhi    : (REDACTED) The syncToken for corpus %s is %s and the syncRequestReason is %s
+12-14 16:16:24.793  4608  4675 I dmkr    : The GellerConfig is not present, returning null.
+12-14 16:16:24.845  4608  4675 I dmkr    : (REDACTED) The GellerConfig is not present, defaulting isUploadEnabled for corpus %s to true.
+12-14 16:16:24.851  4608  4675 I dmhi    : (REDACTED) The syncToken for corpus %s is %s and the syncRequestReason is %s
+12-14 16:16:24.918   667   718 I ActivityTaskManager: Displayed in.balmitra.ai/.MainActivity for user 0: +582ms
+12-14 16:16:25.070  1308  1308 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-14 16:16:25.102   667  1655 W system_server: Long monitor contention with owner android.display (721) at void com.android.server.am.ActivityManagerService.trimApplications(boolean, int)(ActivityManagerService.java:15819) waiters=0 in int com.android.server.am.ActivityManagerService.bindServiceInstance(android.app.IApplicationThread, android.os.IBinder, android.content.Intent, java.lang.String, android.app.IServiceConnection, long, java.lang.String, boolean, int, java.lang.String, android.app.IApplicationThread, java.lang.String, int) for 259ms
+12-14 16:16:25.114  1308  1308 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-14 16:16:25.187   457   480 I netd    : tetherGetStats() -> {[]} <1.88ms>
+12-14 16:16:25.201  1308  1308 D BaseDepthController: setSurface:
+12-14 16:16:25.201  1308  1308 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-14 16:16:25.201  1308  1308 D BaseDepthController: 	mBaseSurface: null
+12-14 16:16:25.202  1308  1308 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-14 16:16:25.204  1308  1308 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-14 16:16:25.204  1308  1308 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:4)
+12-14 16:16:25.204  1308  1308 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:1)
+12-14 16:16:25.204  1308  1308 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:34)
+12-14 16:16:25.204  1308  1308 D StatsLog: LAUNCHER_ONSTOP
+12-14 16:16:25.223  1506  1514 W .apps.wellbeing: Suspending all threads took: 125.908ms
+12-14 16:16:25.224  1308  1308 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-14 16:16:25.255  4608  4686 I dmkr    : (REDACTED) Writing metadata key: %s, corpus: %s
+12-14 16:16:25.255  4608  4686 I dmkr    : (REDACTED) Writing metadata key: %s, corpus: %s
+12-14 16:16:25.355  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847adbf8) locale list changing from [] to [en-US]
+12-14 16:16:25.458  4608  5722 I dmkr    : (REDACTED) Writing metadata key: %s, corpus: %s
+12-14 16:16:25.470  4608  5722 I dmkr    : (REDACTED) Writing metadata key: %s, corpus: %s
+12-14 16:16:25.514  4608  5722 I dmkr    : (REDACTED) Writing metadata key: %s, corpus: %s
+12-14 16:16:25.516  4608  5722 I dmkr    : (REDACTED) Writing metadata key: %s, corpus: %s
+12-14 16:16:25.553  4608  5720 W dvjc$a  : (REDACTED) %s
+12-14 16:16:25.553  4608  5722 I dmkr    : (REDACTED) Writing metadata key: %s, corpus: %s
+12-14 16:16:25.554  4608  5722 I dmkr    : (REDACTED) Writing metadata key: %s, corpus: %s
+12-14 16:16:25.628  4608  4655 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=65417aa5-c0e9-485b-8bdf-8c7f6bfe45e6, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker,TikTokWorker#com.google.android.libraries.mdi.download.workmanager.tiktok.TikTokPeriodicWorker } ]
+12-14 16:16:25.639  4608  4608 D WM-Processor: kug 65417aa5-c0e9-485b-8bdf-8c7f6bfe45e6 executed; reschedule = false
+12-14 16:16:25.639  4608  4608 D WM-SystemJobService: 65417aa5-c0e9-485b-8bdf-8c7f6bfe45e6 executed on JobScheduler
+12-14 16:16:25.639  4608  4608 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=65417aa5-c0e9-485b-8bdf-8c7f6bfe45e6, generation=0)
+12-14 16:16:25.707  5003  5089 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 404 [CONTEXT service_id=218 ]
+12-14 16:16:25.715  4608  4652 D WM-GreedyScheduler: Cancelling work ID 65417aa5-c0e9-485b-8bdf-8c7f6bfe45e6
+12-14 16:16:25.735  4608  4652 D WM-SystemJobScheduler: Scheduling work ID 65417aa5-c0e9-485b-8bdf-8c7f6bfe45e6Job ID 30
+12-14 16:16:25.746  4608  4652 D WM-GreedyScheduler: Ignoring {WorkSpec: 2a8db8fb-625d-4ab4-a903-05b8f092c3c0}. Requires device idle.
+12-14 16:16:25.752  5003  5089 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 162 uptime_millis: 162 exec_start_elapsed_seconds: 404 [CONTEXT service_id=218 ]
+12-14 16:16:25.766  5003  5003 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.auth.aang.events.services.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-14 16:16:25.894   667   707 I system_server: Background concurrent mark compact GC freed 26MB AllocSpace bytes, 29(600KB) LOS objects, 44% free, 29MB/53MB, paused 47.650ms,1.513ms total 1.846s
+12-14 16:16:25.895   667   727 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:25.961  5003  5676 I .gms.persistent: AssetManager2(0x7b9d8479c5d8) locale list changing from [] to [en-US]
+12-14 16:16:25.962   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:16:25.963   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:16:25.963   667   977 D InetDiagMessage: Destroyed live tcp sockets for uids={10098} in 1ms
+12-14 16:16:25.993  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:26.083  5003  5701 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.chimera.container.ConfigService started execution. cause:5 exec_start_elapsed_seconds: 404 [CONTEXT service_id=218 ]
+12-14 16:16:26.108  2077  3509 I ChimeraConfigurator: Starting update, reason: 1 urgentFeatures:
+12-14 16:16:26.176   667   971 D WifiClientModeImpl[92462:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=36 freq=2437 RxLinkSpeed=2
+12-14 16:16:26.176   667   971 D WifiDataStall: tx tput in kbps: 37000
+12-14 16:16:26.176   667   971 D WifiDataStall: rx tput in kbps: 37000
+12-14 16:16:26.176   667   971 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-14 16:16:26.177   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:26.177   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:26.177   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:26.177   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:26.177   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:26.177   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:26.177   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:26.177   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:26.178   667   971 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 728316812 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 36Mbps, Tx Link speed: 36Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-14 16:16:26.178   667   971 D WifiScoreCard: txRate: 14 txSpeed: 36
+12-14 16:16:26.178   667   971 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 557706678 RSSI -50 txSpeed 36
+12-14 16:16:26.178   667   971 D WifiClientModeImpl[92462:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 2 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=36 tx=13.9, 0.0, 0.0 rx=15.3 bcn=0 [on:0 tx:0 rx:0 period:3015] from screen [on:0 period:1948856450] score=60
+12-14 16:16:26.181  2077  3509 I GmsDebugLogger: [52]
+12-14 16:16:26.205  2077  3509 I ChimeraConfigService: Scheduling checkin for one-off execution between [3300,43201] seconds from now (1797245186205) [CONTEXT service_id=264 ]
+12-14 16:16:26.221  4608  4739 E SingleDataFileGroupPop: Failed to add file group
+12-14 16:16:26.223  4608  4739 I enda    : Scheduling next refresh
+12-14 16:16:26.236  4608  4739 I enda    : Scheduling next refresh
+12-14 16:16:26.236  4608  4739 I enda    : Scheduling next refresh
+12-14 16:16:26.237  4608  4739 I enda    : Scheduling next refresh
+12-14 16:16:26.237  4608  4739 I enda    : Scheduling next refresh
+12-14 16:16:26.237  4608  4739 I evjb    : MDD.MigrationProxyPopulator.refreshFileGroups
+12-14 16:16:26.237  4608  4739 E SingleDataFileGroupPop: Failed to add file group
+12-14 16:16:26.238  4608  4739 I ZipLPPopulator: #scheduleLanguagePackDeletion
+12-14 16:16:26.238  4608  4739 I ZipLPPopulator: fkpr: MEDIUM
+12-14 16:16:26.238  4608  4739 I ZipLPPopulator: 	at evog.b(PG:22)
+12-14 16:16:26.238  4608  4739 I ZipLPPopulator: 	at duzw.A(PG:24)
+12-14 16:16:26.238  4608  4739 I ZipLPPopulator: 	at duye.apply(PG:5)
+12-14 16:16:26.238  4608  4739 I ZipLPPopulator: 	at fcqt.apply(PG:13)
+12-14 16:16:26.238  4608  4739 I ZipLPPopulator: 	at fmnz.e(PG:3)
+12-14 16:16:26.238  4608  4739 I ZipLPPopulator: 	at fmob.run(PG:38)
+12-14 16:16:26.238  4608  4739 I ZipLPPopulator: 	at fmrq.run(PG:68)
+12-14 16:16:26.238  4608  4739 I ZipLPPopulator: 	at djui.run(PG:5)
+12-14 16:16:26.238  4608  4739 I ZipLPPopulator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-14 16:16:26.238  4608  4739 I ZipLPPopulator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-14 16:16:26.238  4608  4739 I ZipLPPopulator: 	at djts.run(PG:27)
+12-14 16:16:26.238  4608  4739 I ZipLPPopulator: 	at java.lang.Thread.run(Thread.java:1119)
+12-14 16:16:26.238  4608  4739 I ZipLPPopulator: 	at djvl.run(PG:62)
+12-14 16:16:26.238  4608  4739 I ZipLPPopulator: #addNewFileGroups
+12-14 16:16:26.238  4608  4739 I evnv    : #getDownloadableLanguagePacks
+12-14 16:16:26.242  2077  3509 I ChimeraConfigService: Scheduling checkin every 43201 seconds, with flex of 21600 seconds [CONTEXT service_id=264 ]
+12-14 16:16:26.243  4608  4739 I evor    : (REDACTED) Loaded languagepack (LP) flag value from latest config %s: %s
+12-14 16:16:26.244  4608  4739 I smx     : (REDACTED) Download file group for language pack: %s
+12-14 16:16:26.244  4608  4739 W smx     : (REDACTED) Locale %s is not compatible, please check manifest exists
+12-14 16:16:26.244  4608  4739 I agyw    : getLocaleToModelSpecsMap
+12-14 16:16:26.244  4608  4739 I agyw    : Fetching latest config from MDD...
+12-14 16:16:26.244  4608  4739 I agyw    : (REDACTED) Found map of size: %d
+12-14 16:16:26.244  4608  4739 I HotwordModelPopulator: (REDACTED) #updateHotwordFileGroup group name: %s, raw locale: %s, locale: %s
+12-14 16:16:26.245  4608  4660 I LPRequestState: (REDACTED) [%s] #resolveDesiredLanguagePacks
+12-14 16:16:26.245  4608  4739 I agyw    : getLocaleToModelSpecsMap
+12-14 16:16:26.245  4608  4739 I agyw    : Fetching latest config from MDD...
+12-14 16:16:26.245  4608  4660 I ZipLPPopulator: #addNewFileGroups complete
+12-14 16:16:26.247  4608  4683 I evnv    : #getInstalledPackages from MDD
+12-14 16:16:26.247  4608  4683 I evnv    : #GetLanguagePackList
+12-14 16:16:26.247  4608  4683 I evnv    : MDD.getFileGroupsByFilter(langpack-domain_xx-XX_ver_zipfile)
+12-14 16:16:26.259  4608  4739 I agyw    : (REDACTED) Found map of size: %d
+12-14 16:16:26.260  4608  4739 I HotwordModelPopulator: (REDACTED) #updateHotwordFileGroup group name: %s, raw locale: %s, locale: %s
+12-14 16:16:26.290  4608  4683 I LPRequestState: (REDACTED) [%s] #resolveUnusedLanguagePacks
+12-14 16:16:26.290  4608  4683 I LPRequestState: (REDACTED) [%s] #resolveDesiredLanguagePacks
+12-14 16:16:26.301  5003  5089 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.chimera.container.ConfigService finished executing. cause:5 result: 2 elapsed_millis: 376 uptime_millis: 376 exec_start_elapsed_seconds: 404 [CONTEXT service_id=218 ]
+12-14 16:16:26.307  4608  4656 I ahbb    : (REDACTED) #getHotwordModelFromMobstore [mobstoreUri: %s]
+12-14 16:16:26.312  4608  4656 I HotwordModelPopulator: (REDACTED) Updated file group for locale '%s' from location: %s. Download already finished. Version: %d
+12-14 16:16:26.312  4608  4656 I HotwordModelPopulator: (REDACTED) Updated file group for locale '%s' from location: %s. Download in progress, but older model found. Expected version: %d. Found version: %d
+12-14 16:16:26.331  4608  4656 I ahbb    : (REDACTED) #getHotwordModelFromMobstore [mobstoreUri: %s]
+12-14 16:16:26.333  4608  4656 I HotwordModelPopulator: (REDACTED) Updated file group for locale '%s' from location: %s. Download already finished. Version: %d
+12-14 16:16:26.333  4608  4656 I HotwordModelPopulator: (REDACTED) Updated file group for locale '%s' from location: %s. Download in progress, but older model found. Expected version: %d. Found version: %d
+12-14 16:16:26.366   457   480 I netd    : tetherGetStats() -> {[]} <0.77ms>
+12-14 16:16:26.602  5003  5676 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.onetimeinitializer
+12-14 16:16:26.665  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847adf18) locale list changing from [] to [en-US]
+12-14 16:16:26.694  5003  5003 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.presencemanager.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-14 16:16:26.701  5003  5003 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.presencemanager.service.INTERNAL_IDENTITY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-14 16:16:26.742  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847ae558) locale list changing from [] to [en-US]
+12-14 16:16:26.789  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847a5278) locale list changing from [] to [en-US]
+12-14 16:16:26.856  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847a3658) locale list changing from [] to [en-US]
+12-14 16:16:26.867  5677  5685 I almitra.ai.test: Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+12-14 16:16:26.923  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:26.938  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:26.984   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:16:26.985   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:16:26.985   667   977 D InetDiagMessage: Destroyed live tcp sockets for uids={10195} in 1ms
+12-14 16:16:27.034   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:16:27.034   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:16:27.035   667   977 D InetDiagMessage: Destroyed live tcp sockets for uids={10130} in 2ms
+12-14 16:16:27.072  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847ae558) locale list changing from [] to [en-US]
+12-14 16:16:27.080   667   727 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:27.127  5003  5676 I .gms.persistent: AssetManager2(0x7b9d8479a698) locale list changing from [] to [en-US]
+12-14 16:16:27.178  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847a2078) locale list changing from [] to [en-US]
+12-14 16:16:27.209  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847b07b8) locale list changing from [] to [en-US]
+12-14 16:16:27.231  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847b0ad8) locale list changing from [] to [en-US]
+12-14 16:16:27.243  4608  4660 I enda    : Running throttled refresh
+12-14 16:16:27.249  4608  4660 I enda    : Running throttled refresh
+12-14 16:16:27.249  4608  4660 I enda    : Running throttled refresh
+12-14 16:16:27.251  4608  4660 I enda    : Running throttled refresh
+12-14 16:16:27.251  4608  4660 I enda    : Running throttled refresh
+12-14 16:16:27.260  4608  4660 W essj    : No available dsp hotword properties, skip geller sync.
+12-14 16:16:27.278  4608  4645 W dvjc$a  : (REDACTED) %s: Account was not provided, skipping private sync for corpus: %s, configuration: %s
+12-14 16:16:27.279  4608  4656 W dvjc$a  : (REDACTED) %s: Account was not provided, skipping private sync for corpus: %s, configuration: %s
+12-14 16:16:27.281  4608  4683 I dmhi    : (REDACTED) Starting batch sync for corpora: %s
+12-14 16:16:27.288  4608  4655 W dvjc$a  : (REDACTED) %s: Account was not provided, skipping private sync for corpus: %s, configuration: %s
+12-14 16:16:27.289  4608  4660 I dmhi    : (REDACTED) Starting batch sync for corpora: %s
+12-14 16:16:27.290  4608  4660 I dmhi    : (REDACTED) Starting batch sync for corpora: %s
+12-14 16:16:27.290  4608  4656 I ejnz    : (REDACTED) getting App Capabilities %s
+12-14 16:16:27.296  4608  4645 I ejlc    : Building Device Properties.
+12-14 16:16:27.297  4608  4645 I ejnz    : (REDACTED) getting App Capabilities %s
+12-14 16:16:27.300  4608  4652 I ejlc    : Building Device Properties.
+12-14 16:16:27.302  4608  4652 I ejnz    : (REDACTED) getting App Capabilities %s
+12-14 16:16:27.305  4608  4645 I ejlc    : Building Device Properties.
+12-14 16:16:27.313   529   529 W APM::HwModule: getDeviceDescriptor: could not find HW module for device  (AUDIO_DEVICE_OUT_WIRED_HEADSET, 00000004) address
+12-14 16:16:27.317   529   529 W APM::HwModule: getDeviceDescriptor: could not find HW module for device  (AUDIO_DEVICE_OUT_WIRED_HEADPHONE, 00000008) address
+12-14 16:16:27.325   529   529 W APM::HwModule: getDeviceDescriptor: could not find HW module for device  (AUDIO_DEVICE_OUT_USB_HEADSET, 04000000) address
+12-14 16:16:27.339   529   529 W APM::HwModule: getDeviceDescriptor: could not find HW module for device  (AUDIO_DEVICE_OUT_WIRED_HEADSET, 00000004) address
+12-14 16:16:27.346   529   529 W APM::HwModule: getDeviceDescriptor: could not find HW module for device  (AUDIO_DEVICE_OUT_WIRED_HEADPHONE, 00000008) address
+12-14 16:16:27.352   529   529 W APM::HwModule: getDeviceDescriptor: could not find HW module for device  (AUDIO_DEVICE_OUT_USB_HEADSET, 04000000) address
+12-14 16:16:27.355  4608  4645 W dvjc$a  : (REDACTED) %s: Account was not provided, skipping private sync for corpus: %s, configuration: %s
+12-14 16:16:27.356  4608  4683 I dmhi    : (REDACTED) Starting batch sync for corpora: %s
+12-14 16:16:27.362   529   529 W APM::HwModule: getDeviceDescriptor: could not find HW module for device  (AUDIO_DEVICE_OUT_WIRED_HEADSET, 00000004) address
+12-14 16:16:27.363   529  2100 W APM::HwModule: getDeviceDescriptor: could not find HW module for device  (AUDIO_DEVICE_OUT_WIRED_HEADPHONE, 00000008) address
+12-14 16:16:27.367   529  5290 W APM::HwModule: getDeviceDescriptor: could not find HW module for device  (AUDIO_DEVICE_OUT_USB_HEADSET, 04000000) address
+12-14 16:16:27.377  4608  4739 I dmkr    : The GellerConfig is not present, returning null.
+12-14 16:16:27.378  4608  4739 I dmkr    : (REDACTED) The GellerConfig is not present, defaulting isUploadEnabled for corpus %s to true.
+12-14 16:16:27.380  5003  5003 D WearableService: Creating wearable service asynchronously.
+12-14 16:16:27.386  4608  4739 I dmhi    : (REDACTED) The syncToken for corpus %s is %s and the syncRequestReason is %s
+12-14 16:16:27.389  5003  5073 D WearableService: onGetService: waiting for onCreate to be completed.
+12-14 16:16:27.399  4608  4739 I dmkr    : The GellerConfig is not present, returning null.
+12-14 16:16:27.400  4608  4739 I dmkr    : (REDACTED) The GellerConfig is not present, defaulting isUploadEnabled for corpus %s to true.
+12-14 16:16:27.401  4608  5722 I dmhi    : (REDACTED) The syncToken for corpus %s is %s and the syncRequestReason is %s
+12-14 16:16:27.413   457  5729 I resolv  : GetAddrInfoHandler::run: {101 262245 101 983141 10147 0}
+12-14 16:16:27.413   457  5728 I resolv  : GetAddrInfoHandler::run: {101 262245 101 983141 10147 0}
+12-14 16:16:27.414   457  5731 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 16:16:27.414   457  5731 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x70c8ed0092d0
+12-14 16:16:27.414   457  5731 I resolv  : doQuery: rcode=0, ancount=8, return value=170
+12-14 16:16:27.414   457  5730 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 16:16:27.415   457  5730 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x70c8dd011a90
+12-14 16:16:27.415   457  5730 I resolv  : doQuery: rcode=0, ancount=8, return value=266
+12-14 16:16:27.415  4608  4739 I dmkr    : The GellerConfig is not present, returning null.
+12-14 16:16:27.416   457  5732 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 16:16:27.416   457  5732 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x70c8dd011a90
+12-14 16:16:27.416   457  5732 I resolv  : doQuery: rcode=0, ancount=8, return value=266
+12-14 16:16:27.420   457  5733 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 16:16:27.420   457  5733 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x70c8ed0092d0
+12-14 16:16:27.420   457  5733 I resolv  : doQuery: rcode=0, ancount=8, return value=170
+12-14 16:16:27.436  5003  5029 I Wear_Controller: Wearable module requires a companion app to be installed.
+12-14 16:16:27.436  5003  5029 I WearableService: onCreate: Wearable Services not starting. Wear is not available on this device.
+12-14 16:16:27.437  5003  5073 W WearableService: onGetService: Wear is not available on this device.
+12-14 16:16:27.443  4608  4739 I dmkr    : (REDACTED) The GellerConfig is not present, defaulting isUploadEnabled for corpus %s to true.
+12-14 16:16:27.447  4608  5721 I dmhi    : (REDACTED) The syncToken for corpus %s is %s and the syncRequestReason is %s
+12-14 16:16:27.462  4608  4739 I dmkr    : The GellerConfig is not present, returning null.
+12-14 16:16:27.462  4608  4739 I dmkr    : (REDACTED) The GellerConfig is not present, defaulting isUploadEnabled for corpus %s to true.
+12-14 16:16:27.473  4608  4740 I dmhi    : (REDACTED) The syncToken for corpus %s is %s and the syncRequestReason is %s
+12-14 16:16:27.483  3173  3492 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-14 16:16:27.524  5472  5472 I Choreographer: Skipped 38 frames!  The application may be doing too much work on its main thread.
+12-14 16:16:27.690  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847ab678) locale list changing from [] to [en-US]
+12-14 16:16:27.767  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847a9738) locale list changing from [] to [en-US]
+12-14 16:16:27.783  4608  4740 I dmkr    : (REDACTED) Writing metadata key: %s, corpus: %s
+12-14 16:16:27.796  4608  4740 I dmkr    : (REDACTED) Writing metadata key: %s, corpus: %s
+12-14 16:16:27.853  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847aa6d8) locale list changing from [] to [en-US]
+12-14 16:16:27.894  4608  4739 I dmkr    : (REDACTED) Writing metadata key: %s, corpus: %s
+12-14 16:16:27.895  4608  4739 I dmkr    : (REDACTED) Writing metadata key: %s, corpus: %s
+12-14 16:16:27.969  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847aeb98) locale list changing from [] to [en-US]
+12-14 16:16:27.996   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:16:27.997   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:16:27.997   667   977 D InetDiagMessage: Destroyed live tcp sockets for uids={10208} in 3ms
+12-14 16:16:28.022  4608  4739 I dmkr    : (REDACTED) Writing metadata key: %s, corpus: %s
+12-14 16:16:28.022  4608  4739 I dmkr    : (REDACTED) Writing metadata key: %s, corpus: %s
+12-14 16:16:28.051  4608  4675 I dmkr    : (REDACTED) Writing metadata key: %s, corpus: %s
+12-14 16:16:28.052  4608  4675 I dmkr    : (REDACTED) Writing metadata key: %s, corpus: %s
+12-14 16:16:28.094  5472  5472 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@5de7233
+12-14 16:16:28.105  4608  4655 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=591cccc5-d63e-4b82-aee7-4db0bf35ef27, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker,TikTokWorker#com.google.android.libraries.mdi.download.workmanager.tiktok.TikTokPeriodicWorker } ]
+12-14 16:16:28.114  4608  4608 D WM-Processor: kug 591cccc5-d63e-4b82-aee7-4db0bf35ef27 executed; reschedule = false
+12-14 16:16:28.114  4608  4608 D WM-SystemJobService: 591cccc5-d63e-4b82-aee7-4db0bf35ef27 executed on JobScheduler
+12-14 16:16:28.114  4608  4608 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=591cccc5-d63e-4b82-aee7-4db0bf35ef27, generation=0)
+12-14 16:16:28.140  4608  4655 D WM-GreedyScheduler: Cancelling work ID 591cccc5-d63e-4b82-aee7-4db0bf35ef27
+12-14 16:16:28.143  4608  4655 D WM-SystemJobScheduler: Scheduling work ID 591cccc5-d63e-4b82-aee7-4db0bf35ef27Job ID 31
+12-14 16:16:28.147  4608  4655 D WM-GreedyScheduler: Ignoring {WorkSpec: 2a8db8fb-625d-4ab4-a903-05b8f092c3c0}. Requires device idle.
+12-14 16:16:28.147  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:28.159  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:28.164  4608  4645 D WM-BrdcstRcvrCnstrntTrc: kym: unregistering receiver
+12-14 16:16:28.186  4608  4655 D WM-NetworkStateTracker: Unregistering network callback
+12-14 16:16:28.325  5003  5676 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.modulemetadata
+12-14 16:16:28.420  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847a5598) locale list changing from [] to [en-US]
+12-14 16:16:28.468  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847af1d8) locale list changing from [] to [en-US]
+12-14 16:16:28.509  5003  5676 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.gsf
+12-14 16:16:28.510  5003  5676 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.tag
+12-14 16:16:28.511  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847aad18) locale list changing from [] to [en-US]
+12-14 16:16:28.547  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847aeeb8) locale list changing from [] to [en-US]
+12-14 16:16:28.559  5003  5676 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.apps.nexuslauncher
+12-14 16:16:28.584   667   816 E ReportEncoder: No watchlist hash
+12-14 16:16:28.744  5003  5676 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.feedback
+12-14 16:16:28.760  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847b0178) locale list changing from [] to [en-US]
+12-14 16:16:28.815  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:28.826  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:28.832  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:28.844  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:28.855  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:28.873   457   480 I netd    : tetherGetStats() -> {[]} <0.65ms>
+12-14 16:16:28.888  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:28.900  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:28.942  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847ac618) locale list changing from [] to [en-US]
+12-14 16:16:28.998   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:16:29.000   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:16:29.004   667   977 D InetDiagMessage: Destroyed live tcp sockets for uids={10166} in 3ms
+12-14 16:16:29.137  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847ae878) locale list changing from [] to [en-US]
+12-14 16:16:29.181   667   971 D WifiClientModeImpl[92462:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2437 RxLinkSpeed=2
+12-14 16:16:29.182   667   971 D WifiDataStall: tx tput in kbps: 37000
+12-14 16:16:29.182   667   971 D WifiDataStall: rx tput in kbps: 37000
+12-14 16:16:29.182   667   971 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-14 16:16:29.189   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:29.189   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:29.190   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:29.190   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:29.196   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:29.196   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:29.198   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:29.198   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:29.200   667   971 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 728316812 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-14 16:16:29.200   667   971 D WifiScoreCard: txRate: 17 txSpeed: 1
+12-14 16:16:29.201   667   971 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 557706678 RSSI -50 txSpeed 1
+12-14 16:16:29.201   667   971 D WifiClientModeImpl[92462:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 2 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=1 tx=16.4, 0.0, 0.0 rx=17.0 bcn=0 [on:0 tx:0 rx:0 period:3022] from screen [on:0 period:1948859473] score=60
+12-14 16:16:29.242  4713  4939 I ForwardSyncCache: reclaimMemory: Clearing caches
+12-14 16:16:29.247  4713  4939 W BugleSpam: trimming memory: closing msg model.
+12-14 16:16:29.252  4713  4939 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-14 16:16:29.296  5003  5676 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.gms.supervision
+12-14 16:16:29.308  5003  5676 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.android.settings
+12-14 16:16:29.323  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847aeb98) locale list changing from [] to [en-US]
+12-14 16:16:29.356  5003  5676 I .gms.persistent: AssetManager2(0x7b9d8479bc78) locale list changing from [] to [en-US]
+12-14 16:16:29.434  5003  5676 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.apps.wallpaper
+12-14 16:16:29.461  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bc338) locale list changing from [] to [en-US]
+12-14 16:16:29.471  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c7558) locale list changing from [] to [en-US]
+12-14 16:16:29.479  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c20f8) locale list changing from [] to [en-US]
+12-14 16:16:29.482  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c81d8) locale list changing from [] to [en-US]
+12-14 16:16:29.485  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c4cb8) locale list changing from [] to [en-US]
+12-14 16:16:29.493  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c65b8) locale list changing from [] to [en-US]
+12-14 16:16:29.498  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c5c58) locale list changing from [] to [en-US]
+12-14 16:16:29.504  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c1ab8) locale list changing from [] to [en-US]
+12-14 16:16:29.508  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c2738) locale list changing from [] to [en-US]
+12-14 16:16:29.512  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c7238) locale list changing from [] to [en-US]
+12-14 16:16:29.550  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b0498) locale list changing from [] to [en-US]
+12-14 16:16:29.581  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c2418) locale list changing from [] to [en-US]
+12-14 16:16:29.582  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ba0d8) locale list changing from [] to [en-US]
+12-14 16:16:29.584  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bd5f8) locale list changing from [] to [en-US]
+12-14 16:16:29.591  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bebd8) locale list changing from [] to [en-US]
+12-14 16:16:29.592  5003  5676 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.android.systemui
+12-14 16:16:29.598  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bd2d8) locale list changing from [] to [en-US]
+12-14 16:16:29.605  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ba3f8) locale list changing from [] to [en-US]
+12-14 16:16:29.613  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bad58) locale list changing from [] to [en-US]
+12-14 16:16:29.613  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847aa098) locale list changing from [] to [en-US]
+12-14 16:16:29.615  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bd918) locale list changing from [] to [en-US]
+12-14 16:16:29.617  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c07f8) locale list changing from [] to [en-US]
+12-14 16:16:29.621  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bc658) locale list changing from [] to [en-US]
+12-14 16:16:29.624  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bcfb8) locale list changing from [] to [en-US]
+12-14 16:16:29.628  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c01b8) locale list changing from [] to [en-US]
+12-14 16:16:29.629  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bb398) locale list changing from [] to [en-US]
+12-14 16:16:29.631  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bcc98) locale list changing from [] to [en-US]
+12-14 16:16:29.633  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bfe98) locale list changing from [] to [en-US]
+12-14 16:16:29.634  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bbcf8) locale list changing from [] to [en-US]
+12-14 16:16:29.637  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847be278) locale list changing from [] to [en-US]
+12-14 16:16:29.639  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847beef8) locale list changing from [] to [en-US]
+12-14 16:16:29.643  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bb078) locale list changing from [] to [en-US]
+12-14 16:16:29.646  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c0b18) locale list changing from [] to [en-US]
+12-14 16:16:29.651  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bb6b8) locale list changing from [] to [en-US]
+12-14 16:16:29.655  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b9a98) locale list changing from [] to [en-US]
+12-14 16:16:29.658  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b9778) locale list changing from [] to [en-US]
+12-14 16:16:29.661  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bdf58) locale list changing from [] to [en-US]
+12-14 16:16:29.662  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bf218) locale list changing from [] to [en-US]
+12-14 16:16:29.663  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b8198) locale list changing from [] to [en-US]
+12-14 16:16:29.664  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b3698) locale list changing from [] to [en-US]
+12-14 16:16:29.665  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b58f8) locale list changing from [] to [en-US]
+12-14 16:16:29.666  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b5c18) locale list changing from [] to [en-US]
+12-14 16:16:29.667  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b55d8) locale list changing from [] to [en-US]
+12-14 16:16:29.669  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b26f8) locale list changing from [] to [en-US]
+12-14 16:16:29.670  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b6258) locale list changing from [] to [en-US]
+12-14 16:16:29.672  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b4f98) locale list changing from [] to [en-US]
+12-14 16:16:29.677  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b6ed8) locale list changing from [] to [en-US]
+12-14 16:16:29.680  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b1438) locale list changing from [] to [en-US]
+12-14 16:16:29.681  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b8e18) locale list changing from [] to [en-US]
+12-14 16:16:29.684  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b39b8) locale list changing from [] to [en-US]
+12-14 16:16:29.686  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b6578) locale list changing from [] to [en-US]
+12-14 16:16:29.689  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b8af8) locale list changing from [] to [en-US]
+12-14 16:16:29.690  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b2a18) locale list changing from [] to [en-US]
+12-14 16:16:29.692  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b52b8) locale list changing from [] to [en-US]
+12-14 16:16:29.693  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b84b8) locale list changing from [] to [en-US]
+12-14 16:16:29.694  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b3058) locale list changing from [] to [en-US]
+12-14 16:16:29.695  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b7b58) locale list changing from [] to [en-US]
+12-14 16:16:29.696  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b1758) locale list changing from [] to [en-US]
+12-14 16:16:29.697  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b2d38) locale list changing from [] to [en-US]
+12-14 16:16:29.697  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b4638) locale list changing from [] to [en-US]
+12-14 16:16:29.698  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b87d8) locale list changing from [] to [en-US]
+12-14 16:16:29.699  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b7838) locale list changing from [] to [en-US]
+12-14 16:16:29.700  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b6bb8) locale list changing from [] to [en-US]
+12-14 16:16:29.701  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b7518) locale list changing from [] to [en-US]
+12-14 16:16:29.702  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b3ff8) locale list changing from [] to [en-US]
+12-14 16:16:29.703  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b5f38) locale list changing from [] to [en-US]
+12-14 16:16:29.704  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b4318) locale list changing from [] to [en-US]
+12-14 16:16:29.714  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847aa6d8) locale list changing from [] to [en-US]
+12-14 16:16:29.716  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847af818) locale list changing from [] to [en-US]
+12-14 16:16:29.717  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847aeeb8) locale list changing from [] to [en-US]
+12-14 16:16:29.719  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847afb38) locale list changing from [] to [en-US]
+12-14 16:16:29.722  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ac618) locale list changing from [] to [en-US]
+12-14 16:16:29.726  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847aad18) locale list changing from [] to [en-US]
+12-14 16:16:29.726  5003  5676 I .gms.persistent: AssetManager2(0x7b9d847a9738) locale list changing from [] to [en-US]
+12-14 16:16:29.728  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847aa098) locale list changing from [] to [en-US]
+12-14 16:16:29.732  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ad5b8) locale list changing from [] to [en-US]
+12-14 16:16:29.734  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847abfd8) locale list changing from [] to [en-US]
+12-14 16:16:29.743  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847aeb98) locale list changing from [] to [en-US]
+12-14 16:16:29.744  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ae238) locale list changing from [] to [en-US]
+12-14 16:16:29.745  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a9738) locale list changing from [] to [en-US]
+12-14 16:16:29.749  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ae558) locale list changing from [] to [en-US]
+12-14 16:16:29.751  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a5598) locale list changing from [] to [en-US]
+12-14 16:16:29.754  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a3fb8) locale list changing from [] to [en-US]
+12-14 16:16:29.757  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479f4b8) locale list changing from [] to [en-US]
+12-14 16:16:29.762  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a1718) locale list changing from [] to [en-US]
+12-14 16:16:29.764  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a4c38) locale list changing from [] to [en-US]
+12-14 16:16:29.768  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a10d8) locale list changing from [] to [en-US]
+12-14 16:16:29.772  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847acc58) locale list changing from [] to [en-US]
+12-14 16:16:29.774  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847adbf8) locale list changing from [] to [en-US]
+12-14 16:16:29.777  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847aa9f8) locale list changing from [] to [en-US]
+12-14 16:16:29.777  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b1118) locale list changing from [] to [en-US]
+12-14 16:16:29.778  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847af4f8) locale list changing from [] to [en-US]
+12-14 16:16:29.780  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479faf8) locale list changing from [] to [en-US]
+12-14 16:16:29.781  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b0df8) locale list changing from [] to [en-US]
+12-14 16:16:29.781  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a6858) locale list changing from [] to [en-US]
+12-14 16:16:29.818  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a58b8) locale list changing from [] to [en-US]
+12-14 16:16:29.830  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a71b8) locale list changing from [] to [en-US]
+12-14 16:16:29.831  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479c5d8) locale list changing from [] to [en-US]
+12-14 16:16:29.831  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a8158) locale list changing from [] to [en-US]
+12-14 16:16:29.832  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a5ef8) locale list changing from [] to [en-US]
+12-14 16:16:29.833  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479c8f8) locale list changing from [] to [en-US]
+12-14 16:16:29.833  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a26b8) locale list changing from [] to [en-US]
+12-14 16:16:29.835  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a2398) locale list changing from [] to [en-US]
+12-14 16:16:29.836  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a9418) locale list changing from [] to [en-US]
+12-14 16:16:29.837  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479c2b8) locale list changing from [] to [en-US]
+12-14 16:16:29.838  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a3338) locale list changing from [] to [en-US]
+12-14 16:16:29.840  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a6b78) locale list changing from [] to [en-US]
+12-14 16:16:29.841  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479bf98) locale list changing from [] to [en-US]
+12-14 16:16:29.842  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d84797498) locale list changing from [] to [en-US]
+12-14 16:16:29.843  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a1d58) locale list changing from [] to [en-US]
+12-14 16:16:29.844  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a6218) locale list changing from [] to [en-US]
+12-14 16:16:29.862  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479b958) locale list changing from [] to [en-US]
+12-14 16:16:29.978  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:30.028   457   480 I netd    : tetherGetStats() -> {[]} <0.42ms>
+12-14 16:16:30.194  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:30.199  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:30.206  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:30.213  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:30.726  5472  5472 D InsetsController: show(ime(), fromIme=false)
+12-14 16:16:30.735  5472  5472 I ImeTracker: in.balmitra.ai:ed40e2bf: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-14 16:16:30.742   667  2236 I ImeTracker: in.balmitra.ai:ed40e2bf: onFailed at PHASE_SERVER_UPDATE_CLIENT_VISIBILITY
+12-14 16:16:30.763   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:16:30.764   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:16:30.765  5472  5472 I AssistStructure: Flattened final assist data: 512 bytes, containing 1 windows, 3 views
+12-14 16:16:30.766   667   977 D InetDiagMessage: Destroyed live tcp sockets for uids={10169} in 5ms
+12-14 16:16:30.880  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479ee78) locale list changing from [] to [en-US]
+12-14 16:16:30.989  5003  5008 W .gms.persistent: Suspending all threads took: 16.818ms
+12-14 16:16:31.106  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479ee78) locale list changing from [] to [en-US]
+12-14 16:16:31.109  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a6218) locale list changing from [] to [en-US]
+12-14 16:16:31.110  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479b958) locale list changing from [] to [en-US]
+12-14 16:16:31.111  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a1a38) locale list changing from [] to [en-US]
+12-14 16:16:31.113  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d84797498) locale list changing from [] to [en-US]
+12-14 16:16:31.115  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a3338) locale list changing from [] to [en-US]
+12-14 16:16:31.118  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a6b78) locale list changing from [] to [en-US]
+12-14 16:16:31.126  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a9418) locale list changing from [] to [en-US]
+12-14 16:16:31.127  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a8ab8) locale list changing from [] to [en-US]
+12-14 16:16:31.128  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a2398) locale list changing from [] to [en-US]
+12-14 16:16:31.129  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a26b8) locale list changing from [] to [en-US]
+12-14 16:16:31.130  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479c8f8) locale list changing from [] to [en-US]
+12-14 16:16:31.131  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479bc78) locale list changing from [] to [en-US]
+12-14 16:16:31.132  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a5ef8) locale list changing from [] to [en-US]
+12-14 16:16:31.133  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479a058) locale list changing from [] to [en-US]
+12-14 16:16:31.134  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a8158) locale list changing from [] to [en-US]
+12-14 16:16:31.136  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479c2b8) locale list changing from [] to [en-US]
+12-14 16:16:31.137  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a71b8) locale list changing from [] to [en-US]
+12-14 16:16:31.140   667   738 I WifiService: isFeatureSupported uid=1000 returns [WIFI_FEATURE_INFRA, WIFI_FEATURE_P2P, WIFI_FEATURE_MOBILE_HOTSPOT, WIFI_FEATURE_WPA3_SAE, WIFI_FEATURE_WPA3_SUITE_B, WIFI_FEATURE_OWE, WIFI_FEATURE_DPP, WIFI_FEATURE_AP_RAND_MAC, WIFI_FEATURE_MBO, WIFI_FEATURE_FILS_SHA256, WIFI_FEATURE_FILS_SHA384, WIFI_FEATURE_SAE_PK, WIFI_FEATURE_DPP_ENROLLEE_RESPONDER, WIFI_FEATURE_PASSPOINT_TERMS_AND_CONDITIONS, WIFI_FEATURE_WFD_R2, WIFI_FEATURE_DECORATED_IDENTITY, WIFI_FEATURE_TRUST_ON_FIRST_USE, WIFI_FEATURE_SET_TLS_MINIMUM_VERSION, WIFI_FEATURE_TLS_V1_3, WIFI_FEATURE_WEP, WIFI_FEATURE_WPA_PERSONAL]
+12-14 16:16:31.141  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a6858) locale list changing from [] to [en-US]
+12-14 16:16:31.142  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a0778) locale list changing from [] to [en-US]
+12-14 16:16:31.144  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b0df8) locale list changing from [] to [en-US]
+12-14 16:16:31.145  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a8798) locale list changing from [] to [en-US]
+12-14 16:16:31.147  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a5278) locale list changing from [] to [en-US]
+12-14 16:16:31.150  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b1118) locale list changing from [] to [en-US]
+12-14 16:16:31.151  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847af4f8) locale list changing from [] to [en-US]
+12-14 16:16:31.156  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847adbf8) locale list changing from [] to [en-US]
+12-14 16:16:31.158  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ad8d8) locale list changing from [] to [en-US]
+12-14 16:16:31.161  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479a698) locale list changing from [] to [en-US]
+12-14 16:16:31.173  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a4c38) locale list changing from [] to [en-US]
+12-14 16:16:31.178  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479b318) locale list changing from [] to [en-US]
+12-14 16:16:31.183  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a3fb8) locale list changing from [] to [en-US]
+12-14 16:16:31.221  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b07b8) locale list changing from [] to [en-US]
+12-14 16:16:31.233  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479f4b8) locale list changing from [] to [en-US]
+12-14 16:16:31.243  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ae558) locale list changing from [] to [en-US]
+12-14 16:16:31.246  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ab678) locale list changing from [] to [en-US]
+12-14 16:16:31.268  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a7e38) locale list changing from [] to [en-US]
+12-14 16:16:31.271   667  2237 D TelephonyManager: requestModemActivityInfo: Sending result to app: ModemActivityInfo{ mTimestamp=410210 mSleepTimeMs=42 mIdleTimeMs=14 mActivityStatsTechSpecificInfo=[{mRat=UNKNOWN,mFrequencyRange=UNKNOWN,mTxTimeMs[]=[1, 3, 6, 8, 9],mRxTimeMs=9}]}
+12-14 16:16:31.279  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847aa6d8) locale list changing from [] to [en-US]
+12-14 16:16:31.287  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ad5b8) locale list changing from [] to [en-US]
+12-14 16:16:31.299  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847aad18) locale list changing from [] to [en-US]
+12-14 16:16:31.308  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ad298) locale list changing from [] to [en-US]
+12-14 16:16:31.313   457   480 I netd    : tetherGetStats() -> {[]} <1.41ms>
+12-14 16:16:31.316  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ac618) locale list changing from [] to [en-US]
+12-14 16:16:31.321  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ab358) locale list changing from [] to [en-US]
+12-14 16:16:31.324  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847af1d8) locale list changing from [] to [en-US]
+12-14 16:16:31.331  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847afb38) locale list changing from [] to [en-US]
+12-14 16:16:31.336  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847aeeb8) locale list changing from [] to [en-US]
+12-14 16:16:31.352  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847af818) locale list changing from [] to [en-US]
+12-14 16:16:31.370  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b4318) locale list changing from [] to [en-US]
+12-14 16:16:31.391  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b5f38) locale list changing from [] to [en-US]
+12-14 16:16:31.395  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b1d98) locale list changing from [] to [en-US]
+12-14 16:16:31.400  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b3ff8) locale list changing from [] to [en-US]
+12-14 16:16:31.411  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b7518) locale list changing from [] to [en-US]
+12-14 16:16:31.420  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b7838) locale list changing from [] to [en-US]
+12-14 16:16:31.421  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b4c78) locale list changing from [] to [en-US]
+12-14 16:16:31.425  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b1758) locale list changing from [] to [en-US]
+12-14 16:16:31.446  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b3058) locale list changing from [] to [en-US]
+12-14 16:16:31.447  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b84b8) locale list changing from [] to [en-US]
+12-14 16:16:31.448  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b52b8) locale list changing from [] to [en-US]
+12-14 16:16:31.450  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b2a18) locale list changing from [] to [en-US]
+12-14 16:16:31.463  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b6898) locale list changing from [] to [en-US]
+12-14 16:16:31.468  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b3378) locale list changing from [] to [en-US]
+12-14 16:16:31.488  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b6578) locale list changing from [] to [en-US]
+12-14 16:16:31.505  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b8e18) locale list changing from [] to [en-US]
+12-14 16:16:31.528  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b1438) locale list changing from [] to [en-US]
+12-14 16:16:31.530  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b6ed8) locale list changing from [] to [en-US]
+12-14 16:16:31.535  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b39b8) locale list changing from [] to [en-US]
+12-14 16:16:31.539  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b3cd8) locale list changing from [] to [en-US]
+12-14 16:16:31.546  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b4f98) locale list changing from [] to [en-US]
+12-14 16:16:31.548  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b55d8) locale list changing from [] to [en-US]
+12-14 16:16:31.549  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b5c18) locale list changing from [] to [en-US]
+12-14 16:16:31.550  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b58f8) locale list changing from [] to [en-US]
+12-14 16:16:31.551  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b3698) locale list changing from [] to [en-US]
+12-14 16:16:31.553  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bb9d8) locale list changing from [] to [en-US]
+12-14 16:16:31.567  5472  5472 I in.balmitra.ai: AssetManager2(0x7b9d847a0778) locale list changing from [] to [en-US]
+12-14 16:16:31.573  5472  5472 I TextToSpeech: Sucessfully bound to com.google.android.tts
+12-14 16:16:31.581  5472  5644 I TextToSpeech: Connected to TTS engine
+12-14 16:16:31.585  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b8198) locale list changing from [] to [en-US]
+12-14 16:16:31.609  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b4958) locale list changing from [] to [en-US]
+12-14 16:16:31.622  2598  3026 I GoogleTTSServiceImpl: currentLocale = en-US
+12-14 16:16:31.626  2598  3026 I GoogleTTSServiceImpl: For default lang en-us is name en-US-language (en-us-x-iog-server)
+12-14 16:16:31.628  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b71f8) locale list changing from [] to [en-US]
+12-14 16:16:31.629  5472  5671 I TextToSpeech: Setting up the connection to TTS engine...
+12-14 16:16:31.672  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b20b8) locale list changing from [] to [en-US]
+12-14 16:16:31.682  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b23d8) locale list changing from [] to [en-US]
+12-14 16:16:31.710  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bf858) locale list changing from [] to [en-US]
+12-14 16:16:31.711  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bdf58) locale list changing from [] to [en-US]
+12-14 16:16:31.712  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b9a98) locale list changing from [] to [en-US]
+12-14 16:16:31.721  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b9778) locale list changing from [] to [en-US]
+12-14 16:16:31.726  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c0b18) locale list changing from [] to [en-US]
+12-14 16:16:31.730  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847beef8) locale list changing from [] to [en-US]
+12-14 16:16:31.731  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847be278) locale list changing from [] to [en-US]
+12-14 16:16:31.750  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bfe98) locale list changing from [] to [en-US]
+12-14 16:16:31.766  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bcc98) locale list changing from [] to [en-US]
+12-14 16:16:31.768  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bcfb8) locale list changing from [] to [en-US]
+12-14 16:16:31.772  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b9138) locale list changing from [] to [en-US]
+12-14 16:16:31.785  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c01b8) locale list changing from [] to [en-US]
+12-14 16:16:31.795  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b9458) locale list changing from [] to [en-US]
+12-14 16:16:31.799  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c07f8) locale list changing from [] to [en-US]
+12-14 16:16:31.811  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bdc38) locale list changing from [] to [en-US]
+12-14 16:16:31.817  5472  5472 W TextToSpeech: stop failed: TTS engine connection not fully set up
+12-14 16:16:31.819  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bad58) locale list changing from [] to [en-US]
+12-14 16:16:31.820  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ba3f8) locale list changing from [] to [en-US]
+12-14 16:16:31.821  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bd2d8) locale list changing from [] to [en-US]
+12-14 16:16:31.822  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bd5f8) locale list changing from [] to [en-US]
+12-14 16:16:31.823  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bebd8) locale list changing from [] to [en-US]
+12-14 16:16:31.823  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c04d8) locale list changing from [] to [en-US]
+12-14 16:16:31.825  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b0498) locale list changing from [] to [en-US]
+12-14 16:16:31.826  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ac938) locale list changing from [] to [en-US]
+12-14 16:16:31.845  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c2738) locale list changing from [] to [en-US]
+12-14 16:16:31.852  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c1ab8) locale list changing from [] to [en-US]
+12-14 16:16:31.863  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c3098) locale list changing from [] to [en-US]
+12-14 16:16:31.903  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c5c58) locale list changing from [] to [en-US]
+12-14 16:16:31.936  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c2a58) locale list changing from [] to [en-US]
+12-14 16:16:31.975  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c65b8) locale list changing from [] to [en-US]
+12-14 16:16:31.984   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:16:31.985   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:16:31.988  5472  5472 I ImeTracker: in.balmitra.ai:20c0627a: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-14 16:16:31.988   667   977 D InetDiagMessage: Destroyed live tcp sockets for uids={10201} in 8ms
+12-14 16:16:31.988  5472  5472 I ImeTracker: in.balmitra.ai:20c0627a: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-14 16:16:31.988  5472  5472 D CompatChangeReporter: Compat change id reported: 395521150; UID 10218; state: ENABLED
+12-14 16:16:31.988  5472  5472 D InsetsController: hide(ime(), fromIme=false)
+12-14 16:16:31.997  5472  5472 I ImeTracker: in.balmitra.ai:a9ac27d7: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false
+12-14 16:16:31.999   667  2237 I ImeTracker: in.balmitra.ai:a9ac27d7: onFailed at PHASE_SERVER_UPDATE_CLIENT_VISIBILITY
+12-14 16:16:32.072  2598  3026 I GoogleTTSServiceImpl: currentLocale = en-US
+12-14 16:16:32.080  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c0e38) locale list changing from [] to [en-US]
+12-14 16:16:32.081  2598  3026 I GoogleTTSServiceImpl: currentLocale = en-US
+12-14 16:16:32.081  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c20f8) locale list changing from [] to [en-US]
+12-14 16:16:32.082  2598  3026 I GoogleTTSServiceImpl: currentLocale = en-US
+12-14 16:16:32.083  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c7558) locale list changing from [] to [en-US]
+12-14 16:16:32.083  2598  3026 I GoogleTTSServiceImpl: For default lang en- is name en-US-language (en-us-x-iog-server)
+12-14 16:16:32.084  2598  3026 I GoogleTTSServiceImpl: currentLocale = en-US
+12-14 16:16:32.084  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c6f18) locale list changing from [] to [en-US]
+12-14 16:16:32.085  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d84799d38) locale list changing from [] to [en-US]
+12-14 16:16:32.086  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a8478) locale list changing from [] to [en-US]
+12-14 16:16:32.088  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bc338) locale list changing from [] to [en-US]
+12-14 16:16:32.089  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479d258) locale list changing from [] to [en-US]
+12-14 16:16:32.090  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a0138) locale list changing from [] to [en-US]
+12-14 16:16:32.124  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a5bd8) locale list changing from [] to [en-US]
+12-14 16:16:32.132  2598  3026 I GoogleTTSServiceImpl: onIsValidVoiceName(en-us-x-tpf-local): SUCCESS
+12-14 16:16:32.136  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479f7d8) locale list changing from [] to [en-US]
+12-14 16:16:32.141  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a74d8) locale list changing from [] to [en-US]
+12-14 16:16:32.143  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479aff8) locale list changing from [] to [en-US]
+12-14 16:16:32.188  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a2078) locale list changing from [] to [en-US]
+12-14 16:16:32.194  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a2cf8) locale list changing from [] to [en-US]
+12-14 16:16:32.195  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a45f8) locale list changing from [] to [en-US]
+12-14 16:16:32.196  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a90f8) locale list changing from [] to [en-US]
+12-14 16:16:32.197  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479a378) locale list changing from [] to [en-US]
+12-14 16:16:32.198  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479a9b8) locale list changing from [] to [en-US]
+12-14 16:16:32.201  5472  5478 W in.balmitra.ai: Suspending all threads took: 8.718ms
+12-14 16:16:32.204   667   971 D WifiClientModeImpl[92462:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2437 RxLinkSpeed=2
+12-14 16:16:32.204   667   971 D WifiDataStall: tx tput in kbps: 37000
+12-14 16:16:32.204   667   971 D WifiDataStall: rx tput in kbps: 37000
+12-14 16:16:32.207   667   971 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-14 16:16:32.207   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:32.210   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:32.210   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:32.210   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:32.212   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:32.212   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:32.212   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:32.212   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:32.220   667   971 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 728316812 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-14 16:16:32.220   667   971 D WifiScoreCard: txRate: 7 txSpeed: 1
+12-14 16:16:32.220   667   971 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 557706678 RSSI -50 txSpeed 1
+12-14 16:16:32.222   667   971 D WifiClientModeImpl[92462:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 2 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=1 tx=6.0, 0.0, 0.0 rx=6.2 bcn=0 [on:0 tx:0 rx:0 period:3021] from screen [on:0 period:1948862494] score=60
+12-14 16:16:32.372  5472  5478 I in.balmitra.ai: Background concurrent mark compact GC freed 10MB AllocSpace bytes, 2(48KB) LOS objects, 49% free, 8925KB/17MB, paused 23.149ms,26.529ms total 268.929ms
+12-14 16:16:32.530  5003  5003 D WearableService: Creating wearable service asynchronously.
+12-14 16:16:32.533  5003  5028 D WearableService: onGetService: waiting for onCreate to be completed.
+12-14 16:16:32.548  5003  5029 I Wear_Controller: Wearable module requires a companion app to be installed.
+12-14 16:16:32.548  5003  5029 I WearableService: onCreate: Wearable Services not starting. Wear is not available on this device.
+12-14 16:16:32.550  5003  5028 W WearableService: onGetService: Wear is not available on this device.
+12-14 16:16:32.727  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a6e98) locale list changing from [] to [en-US]
+12-14 16:16:32.730  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a13f8) locale list changing from [] to [en-US]
+12-14 16:16:32.731  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a3018) locale list changing from [] to [en-US]
+12-14 16:16:32.733  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479fe18) locale list changing from [] to [en-US]
+12-14 16:16:32.734  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479e838) locale list changing from [] to [en-US]
+12-14 16:16:32.737  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a5ef8) locale list changing from [] to [en-US]
+12-14 16:16:32.739  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479bc78) locale list changing from [] to [en-US]
+12-14 16:16:32.740  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a2398) locale list changing from [] to [en-US]
+12-14 16:16:32.740  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a6b78) locale list changing from [] to [en-US]
+12-14 16:16:32.741  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a3338) locale list changing from [] to [en-US]
+12-14 16:16:32.741  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a1a38) locale list changing from [] to [en-US]
+12-14 16:16:32.742  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479bf98) locale list changing from [] to [en-US]
+12-14 16:16:32.743  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d84797498) locale list changing from [] to [en-US]
+12-14 16:16:32.780  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479a9b8) locale list changing from [] to [en-US]
+12-14 16:16:32.781  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a45f8) locale list changing from [] to [en-US]
+12-14 16:16:32.782  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479a378) locale list changing from [] to [en-US]
+12-14 16:16:32.784  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a74d8) locale list changing from [] to [en-US]
+12-14 16:16:32.785  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a5bd8) locale list changing from [] to [en-US]
+12-14 16:16:32.787  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479d258) locale list changing from [] to [en-US]
+12-14 16:16:32.787  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479ded8) locale list changing from [] to [en-US]
+12-14 16:16:32.788  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bc338) locale list changing from [] to [en-US]
+12-14 16:16:32.789  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479e518) locale list changing from [] to [en-US]
+12-14 16:16:32.789  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a8478) locale list changing from [] to [en-US]
+12-14 16:16:32.790  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d84799d38) locale list changing from [] to [en-US]
+12-14 16:16:32.791  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c6f18) locale list changing from [] to [en-US]
+12-14 16:16:32.793  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c7558) locale list changing from [] to [en-US]
+12-14 16:16:32.795  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c20f8) locale list changing from [] to [en-US]
+12-14 16:16:32.800  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c81d8) locale list changing from [] to [en-US]
+12-14 16:16:32.801  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c0e38) locale list changing from [] to [en-US]
+12-14 16:16:32.822  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:32.830  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c4cb8) locale list changing from [] to [en-US]
+12-14 16:16:32.841  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c65b8) locale list changing from [] to [en-US]
+12-14 16:16:32.843  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c3098) locale list changing from [] to [en-US]
+12-14 16:16:32.855  1060  1148 E FrameTracker: force finish cuj, time out: J<DEFAULT_TASK_TO_TASK_ANIMATION>
+12-14 16:16:32.856  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b0ad8) locale list changing from [] to [en-US]
+12-14 16:16:32.858  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ac938) locale list changing from [] to [en-US]
+12-14 16:16:32.871  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c7b98) locale list changing from [] to [en-US]
+12-14 16:16:32.874  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ba0d8) locale list changing from [] to [en-US]
+12-14 16:16:32.875  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c2418) locale list changing from [] to [en-US]
+12-14 16:16:32.877  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c04d8) locale list changing from [] to [en-US]
+12-14 16:16:32.886  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bfb78) locale list changing from [] to [en-US]
+12-14 16:16:32.893  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bebd8) locale list changing from [] to [en-US]
+12-14 16:16:32.905  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bd2d8) locale list changing from [] to [en-US]
+12-14 16:16:32.907  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bc978) locale list changing from [] to [en-US]
+12-14 16:16:32.916  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bad58) locale list changing from [] to [en-US]
+12-14 16:16:32.920  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847be8b8) locale list changing from [] to [en-US]
+12-14 16:16:32.994   457   480 I netd    : tetherGetStats() -> {[]} <12.00ms>
+12-14 16:16:32.999  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ba3f8) locale list changing from [] to [en-US]
+12-14 16:16:33.004   667   667 W ServiceConnector.Impl: mayInterruptIfRunning not supported - ignoring
+12-14 16:16:33.005  5472  5644 I TextToSpeech: Disconnected from TTS engine
+12-14 16:16:33.037  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bdc38) locale list changing from [] to [en-US]
+12-14 16:16:33.045  2077  2077 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.notifications.registration.service.NotificationsRegistrationTaskBoundService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-14 16:16:33.045  2077  2077 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.notifications.registration.service.NotificationsRegistrationTaskBoundService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-14 16:16:33.054  2077  2077 I GmsCoreXrpcWrapper: Returning a channel provider with trafficStatsTag=67175169 trafficStatsUid=-1
+12-14 16:16:33.079  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bd918) locale list changing from [] to [en-US]
+12-14 16:16:33.082  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b9db8) locale list changing from [] to [en-US]
+12-14 16:16:33.083  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847c01b8) locale list changing from [] to [en-US]
+12-14 16:16:33.084  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bc018) locale list changing from [] to [en-US]
+12-14 16:16:33.084  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b9138) locale list changing from [] to [en-US]
+12-14 16:16:33.085  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bcfb8) locale list changing from [] to [en-US]
+12-14 16:16:33.086  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bcc98) locale list changing from [] to [en-US]
+12-14 16:16:33.109  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bb398) locale list changing from [] to [en-US]
+12-14 16:16:33.111  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bc658) locale list changing from [] to [en-US]
+12-14 16:16:33.154  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bbcf8) locale list changing from [] to [en-US]
+12-14 16:16:33.160   667  1657 D FileUtils: Rounded bytes from 2593075200 to 4000000000
+12-14 16:16:33.163  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847be278) locale list changing from [] to [en-US]
+12-14 16:16:33.164  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847beef8) locale list changing from [] to [en-US]
+12-14 16:16:33.164  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ba718) locale list changing from [] to [en-US]
+12-14 16:16:33.166  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b9778) locale list changing from [] to [en-US]
+12-14 16:16:33.167  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bb078) locale list changing from [] to [en-US]
+12-14 16:16:33.168  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bb6b8) locale list changing from [] to [en-US]
+12-14 16:16:33.169  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bf538) locale list changing from [] to [en-US]
+12-14 16:16:33.170  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b23d8) locale list changing from [] to [en-US]
+12-14 16:16:33.174  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b71f8) locale list changing from [] to [en-US]
+12-14 16:16:33.214  5003  5063 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.notifications.registration.service.NotificationsRegistrationTaskBoundService started execution. cause:4 exec_start_elapsed_seconds: 411 [CONTEXT service_id=218 ]
+12-14 16:16:33.256  2077  2090 I gle.android.gms: Waiting for a blocking GC ProfileSaver
+12-14 16:16:33.261  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b4958) locale list changing from [] to [en-US]
+12-14 16:16:33.283  2077  2090 I gle.android.gms: WaitForGcToComplete blocked ProfileSaver on Background for 27.091ms
+12-14 16:16:33.295  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847bb9d8) locale list changing from [] to [en-US]
+12-14 16:16:33.300  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b3698) locale list changing from [] to [en-US]
+12-14 16:16:33.315  5472  5478 I in.balmitra.ai: NativeAlloc concurrent mark compact GC freed 2160KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 8233KB/16MB, paused 1.192ms,2.027ms total 119.813ms
+12-14 16:16:33.320  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b8198) locale list changing from [] to [en-US]
+12-14 16:16:33.370  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b4f98) locale list changing from [] to [en-US]
+12-14 16:16:33.371  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b6258) locale list changing from [] to [en-US]
+12-14 16:16:33.372  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b3cd8) locale list changing from [] to [en-US]
+12-14 16:16:33.373  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b6ed8) locale list changing from [] to [en-US]
+12-14 16:16:33.394  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b8e18) locale list changing from [] to [en-US]
+12-14 16:16:33.395  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b1a78) locale list changing from [] to [en-US]
+12-14 16:16:33.398  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b8af8) locale list changing from [] to [en-US]
+12-14 16:16:33.403  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b3378) locale list changing from [] to [en-US]
+12-14 16:16:33.417  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b7b58) locale list changing from [] to [en-US]
+12-14 16:16:33.426  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b3058) locale list changing from [] to [en-US]
+12-14 16:16:33.432  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847aa3b8) locale list changing from [] to [en-US]
+12-14 16:16:33.472  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b2d38) locale list changing from [] to [en-US]
+12-14 16:16:33.526  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b7518) locale list changing from [] to [en-US]
+12-14 16:16:33.533  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b87d8) locale list changing from [] to [en-US]
+12-14 16:16:33.536  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b4638) locale list changing from [] to [en-US]
+12-14 16:16:33.538  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b6bb8) locale list changing from [] to [en-US]
+12-14 16:16:33.545  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b0178) locale list changing from [] to [en-US]
+12-14 16:16:33.547  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b7838) locale list changing from [] to [en-US]
+12-14 16:16:33.549  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b5f38) locale list changing from [] to [en-US]
+12-14 16:16:33.551  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847b4318) locale list changing from [] to [en-US]
+12-14 16:16:33.554  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847aeeb8) locale list changing from [] to [en-US]
+12-14 16:16:33.562  5003  5003 I TrustedTime: TrustedTimeMaintenanceTaskService destroyed [CONTEXT service_id=326 ]
+12-14 16:16:33.577  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847afb38) locale list changing from [] to [en-US]
+12-14 16:16:33.578  2077  2077 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.auth.service.START xflg=0x4 pkg=com.google.android.gms }
+12-14 16:16:33.579  2077  2077 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.auth.service.START xflg=0x4 pkg=com.google.android.gms }
+12-14 16:16:33.594  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847af1d8) locale list changing from [] to [en-US]
+12-14 16:16:33.595  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847aa098) locale list changing from [] to [en-US]
+12-14 16:16:33.616  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ad298) locale list changing from [] to [en-US]
+12-14 16:16:33.617  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ac618) locale list changing from [] to [en-US]
+12-14 16:16:33.631  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ae878) locale list changing from [] to [en-US]
+12-14 16:16:33.644  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ad5b8) locale list changing from [] to [en-US]
+12-14 16:16:33.654  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a9738) locale list changing from [] to [en-US]
+12-14 16:16:33.656  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847aa6d8) locale list changing from [] to [en-US]
+12-14 16:16:33.668  5003  5028 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+12-14 16:16:33.716  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a7e38) locale list changing from [] to [en-US]
+12-14 16:16:33.788  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ae238) locale list changing from [] to [en-US]
+12-14 16:16:33.789  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847afe58) locale list changing from [] to [en-US]
+12-14 16:16:33.790  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847ae558) locale list changing from [] to [en-US]
+12-14 16:16:33.791  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d847a9d78) locale list changing from [] to [en-US]
+12-14 16:16:33.800  1506  1605 I .apps.wellbeing: AssetManager2(0x7b9d8479f4b8) locale list changing from [] to [en-US]
+12-14 16:16:33.830   667  2243 D FileUtils: Rounded bytes from 2593075200 to 4000000000
+12-14 16:16:33.828  4155  4155 W binder:4155_2: type=1400 audit(0.0:397): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=338 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-14 16:16:33.837  4155  4164 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-14 16:16:33.836  4155  4155 W binder:4155_2: type=1400 audit(0.0:398): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=63 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-14 16:16:33.842  4155  4164 W libc    : Access denied finding property "service.adb.tls.port"
+12-14 16:16:33.844  2077  2077 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.pay.service.BIND dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-14 16:16:33.900   457  5752 I resolv  : GetAddrInfoHandler::run: {101 786533 101 983141 10144 0}
+12-14 16:16:33.952  5003  5028 W GmsUrlRequestImpl: Content-Type header is overwritten.
+12-14 16:16:33.989   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:16:33.989   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:16:33.989   667   977 D InetDiagMessage: Destroyed live tcp sockets for uids={10219} in 1ms
+12-14 16:16:34.245  5003  5028 W GLSUser : [AppCertManager] Exception while requesting key:
+12-14 16:16:34.245  5003  5028 W GLSUser : java.util.concurrent.ExecutionException: cilv: Parse Proto Exception with response code 400
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at ggaz.j(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at ggbi.u(:com.google.android.gms@252635038@25.26.35 (260800-783060121):71)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at agui.b(:com.google.android.gms@252635038@25.26.35 (260800-783060121):439)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at agug.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):83)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at agug.fy(:com.google.android.gms@252635038@25.26.35 (260800-783060121):16)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at uza.onTransact(:com.google.android.gms@252635038@25.26.35 (260800-783060121):97)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at android.os.Binder.transact(Binder.java:1273)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at cack.onTransact(:com.google.android.gms@252635038@25.26.35 (260800-783060121):10)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at android.os.Binder.transact(Binder.java:1273)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at bpxw.onTransact(:com.google.android.gms@252635038@25.26.35 (260800-783060121):157)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at android.os.Binder.execTransactInternal(Binder.java:1421)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at android.os.Binder.execTransact(Binder.java:1365)
+12-14 16:16:34.245  5003  5028 W GLSUser : Caused by: cilv: Parse Proto Exception with response code 400
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at cina.b(:com.google.android.gms@252635038@25.26.35 (260800-783060121):71)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at cipp.d(:com.google.android.gms@252635038@25.26.35 (260800-783060121):18)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at ciqg.onSucceeded(:com.google.android.gms@252635038@25.26.35 (260800-783060121):9)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at m1.ng.onSucceeded(:com.google.android.gms.dynamite_cronetdynamite@252635038@25.26.35 (260800-0):3)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at m1.md.run(:com.google.android.gms.dynamite_cronetdynamite@252635038@25.26.35 (260800-0):21)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at m1.lx.run(:com.google.android.gms.dynamite_cronetdynamite@252635038@25.26.35 (260800-0):31)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at java.lang.Thread.run(Thread.java:1119)
+12-14 16:16:34.245  5003  5028 W GLSUser : Caused by: gztt: Protocol message contained an invalid tag (zero).
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at gzqp.k(:com.google.android.gms@252635038@25.26.35 (260800-783060121):43)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at gzut.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):398)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at gzut.i(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at gzsx.oo(:com.google.android.gms@252635038@25.26.35 (260800-783060121):23)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at gzss.g(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at gzql.e(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at gzql.d(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at gzql.p(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at cina.g(:com.google.android.gms@252635038@25.26.35 (260800-783060121):69)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	at cina.b(:com.google.android.gms@252635038@25.26.35 (260800-783060121):11)
+12-14 16:16:34.245  5003  5028 W GLSUser : 	... 11 more
+12-14 16:16:34.246  5003  5028 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+12-14 16:16:34.313   457  5753 I resolv  : GetAddrInfoHandler::run: {101 786533 101 983141 10144 0}
+12-14 16:16:34.315   457  5754 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 16:16:34.315   457  5755 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 16:16:34.349   457  5754 I resolv  : res_nsend: used send_dg 273 terrno: 0
+12-14 16:16:34.350   457  5754 I resolv  : doQuery: rcode=0, ancount=8, return value=273
+12-14 16:16:34.357   457  5755 I resolv  : res_nsend: used send_dg 177 terrno: 0
+12-14 16:16:34.358   457  5755 I resolv  : doQuery: rcode=0, ancount=8, return value=177
+12-14 16:16:34.403  1060  1176 E FrameTracker: force finish cuj, time out: J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:34.403  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 59621, 23309780, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:34.404  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 59621, 23309780, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:34.405  1060  1176 W FrameTracker: Missed SF frame:JANK_COMPOSER, 59628, 23673214, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:34.405  1060  1176 W FrameTracker: Missed App frame:JANK_APPLICATION, 59636, 88726748, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:34.405  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 59658, 127037082, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:34.405  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 59658, 127037082, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:34.405  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 59688, 151948784, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:34.406  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 59688, 151948784, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:34.406  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 59703, 166887418, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:34.406  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 59703, 166887418, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:34.406  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 59756, 133099422, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:34.407  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 59756, 133099422, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:34.407  1060  1138 V PerfettoTrigger: Not triggering com.android.telemetry.interaction-jank-monitor-39 - not enough time since last trigger
+12-14 16:16:34.617  5003  5676 I SQLiteConnection: Long db operation: /data/user/0/com.google.android.gms/databases/phenotype.db
+12-14 16:16:34.621  5003  5676 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(6, com.google.android.libraries.mdi.sync#com.google.android.youtube) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-14 16:16:34.649  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:34.668  5003  5676 I HeterodyneSyncer: Removed 0 invalid users [CONTEXT service_id=51 ]
+12-14 16:16:34.747  5003  5007 I .gms.persistent: Compiler allocated 6471KB to compile eegs eegt.t(ganp, giba, java.lang.String, boolean, gamn, ganp, boolean, gzsr)
+12-14 16:16:34.755  5003  5676 D nativeloader: Load /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64/libbrotli_native.so using class loader ns product-clns-9 (caller=/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk): ok
+12-14 16:16:34.771   457  5757 I resolv  : GetAddrInfoHandler::run: {101 786533 101 983141 10144 0}
+12-14 16:16:34.776   457  5758 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 16:16:34.777   457  5759 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 16:16:34.777   457  5759 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x70c8ed00cf50
+12-14 16:16:34.777   457  5759 I resolv  : doQuery: rcode=0, ancount=8, return value=164
+12-14 16:16:34.779   457  5758 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x70c8dd011fd0
+12-14 16:16:34.779   457  5758 I resolv  : doQuery: rcode=0, ancount=8, return value=260
+12-14 16:16:34.953  2077  4955 I cn_CronetUrlRequestContext: destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@54a50d8
+12-14 16:16:34.996  2077  3465 I NotificationsModuleTask: Registered accounts to Chime successfully. registration reason = REGISTRATION_ID_CHANGED [CONTEXT service_id=358 ]
+12-14 16:16:35.000  5003  5533 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.notifications.registration.service.NotificationsRegistrationTaskBoundService finished executing. cause:4 result: 1 elapsed_millis: 1975 uptime_millis: 1975 exec_start_elapsed_seconds: 411 [CONTEXT service_id=218 ]
+12-14 16:16:35.016  2077  2077 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.notifications.registration.service.NotificationsRegistrationTaskBoundService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-14 16:16:35.049   457   480 I netd    : tetherGetStats() -> {[]} <0.78ms>
+12-14 16:16:35.119  5003  5063 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService started execution. cause:5 exec_start_elapsed_seconds: 414 [CONTEXT service_id=218 ]
+12-14 16:16:35.228   667   971 D WifiClientModeImpl[92462:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=6 freq=2437 RxLinkSpeed=2
+12-14 16:16:35.229   667   971 D WifiDataStall: tx tput in kbps: 37000
+12-14 16:16:35.230   667   971 D WifiDataStall: rx tput in kbps: 37000
+12-14 16:16:35.231   667   971 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-14 16:16:35.232   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:35.232   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:35.233   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:35.234   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:35.234   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:35.234   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:35.234   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:35.235   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:35.235   667   971 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 728316812 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 6Mbps, Tx Link speed: 6Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-14 16:16:35.235   667   971 D WifiScoreCard: txRate: 15 txSpeed: 6
+12-14 16:16:35.236   667   971 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 557706678 RSSI -50 txSpeed 6
+12-14 16:16:35.236   667   971 D WifiClientModeImpl[92462:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 2 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=6 tx=14.7, 0.0, 0.0 rx=13.8 bcn=0 [on:0 tx:0 rx:0 period:3014] from screen [on:0 period:1948865508] score=60
+12-14 16:16:35.271   667   977 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:16:35.280   667   977 D InetDiagMessage: Destroyed 1 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:16:35.281   667   977 D InetDiagMessage: Destroyed live tcp sockets for uids={10137} in 10ms
+12-14 16:16:35.381  1060  1176 E FrameTracker: force finish cuj, time out: J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:35.381  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 60352, 20742294, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:35.382  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 60352, 20742294, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:35.382  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 60374, 24210928, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:35.382  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 60374, 24210928, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:35.382  1060  1176 W FrameTracker: Missed SF frame:JANK_COMPOSER, 60381, 21103862, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:35.383  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 60403, 68657396, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:35.383  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 60403, 68657396, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:35.383  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 60447, 98946564, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:35.383  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 60447, 98946564, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:35.383  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 60477, 72214466, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:35.383  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 60477, 72214466, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:35.384  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 60492, 85154500, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:35.384  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 60492, 85154500, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:35.384  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 60501, 80902502, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:35.384  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 60501, 80902502, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:35.384  1060  1176 W FrameTracker: Missed App frame:UNKNOWN: 3, 60509, 141609336, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:35.385  1060  1176 W FrameTracker: Missed SF frame:UNKNOWN: 3, 60509, 141609336, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+12-14 16:16:35.391  1060  1138 V PerfettoTrigger: Not triggering com.android.telemetry.interaction-jank-monitor-39 - not enough time since last trigger
+12-14 16:16:35.515   457  5761 I resolv  : GetAddrInfoHandler::run: {101 786533 101 983141 10144 0}
+12-14 16:16:35.520   457  5762 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 16:16:35.520   457  5763 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 16:16:35.522   457  5762 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x70c8dd012a50
+12-14 16:16:35.522   457  5762 I resolv  : doQuery: rcode=0, ancount=8, return value=261
+12-14 16:16:35.522   457  5763 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x70c8ed00ae50
+12-14 16:16:35.522   457  5763 I resolv  : doQuery: rcode=0, ancount=8, return value=165
+12-14 16:16:36.150  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:36.651  5472  5472 I Choreographer: Skipped 31 frames!  The application may be doing too much work on its main thread.
+12-14 16:16:36.840  5003  5007 W .gms.persistent: Missing inline cache for java.lang.Object axms.next()
+12-14 16:16:36.840  5003  5007 W .gms.persistent: Missing inline cache for java.lang.Object axms.next()
+12-14 16:16:36.841  5003  5007 W .gms.persistent: Missing inline cache for java.lang.Object axms.next()
+12-14 16:16:36.842  5003  5007 W .gms.persistent: Missing inline cache for java.lang.Object axms.next()
+12-14 16:16:36.845  5003  5007 W .gms.persistent: Missing inline cache for java.lang.Object axms.next()
+12-14 16:16:36.845  5003  5007 W .gms.persistent: Missing inline cache for java.lang.Object axms.next()
+12-14 16:16:36.846  5003  5007 W .gms.persistent: Missing inline cache for java.lang.Object axms.next()
+12-14 16:16:36.846  5003  5007 W .gms.persistent: Missing inline cache for java.lang.Object axms.next()
+12-14 16:16:37.134  2598  2615 W gle.android.tts: Suspending all threads took: 47.020ms
+12-14 16:16:37.442  3173  3492 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-14 16:16:37.586  5003  5003 D WearableService: Creating wearable service asynchronously.
+12-14 16:16:37.607  5003  5028 D WearableService: onGetService: waiting for onCreate to be completed.
+12-14 16:16:37.616  5003  5029 I Wear_Controller: Wearable module requires a companion app to be installed.
+12-14 16:16:37.617  5003  5029 I WearableService: onCreate: Wearable Services not starting. Wear is not available on this device.
+12-14 16:16:37.632  5003  5028 W WearableService: onGetService: Wear is not available on this device.
+12-14 16:16:38.254   667   971 D WifiClientModeImpl[92462:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2437 RxLinkSpeed=2
+12-14 16:16:38.254   667   971 D WifiDataStall: tx tput in kbps: 37000
+12-14 16:16:38.254   667   971 D WifiDataStall: rx tput in kbps: 37000
+12-14 16:16:38.254   667   971 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-14 16:16:38.255   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:38.255   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:38.255   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:38.255   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:38.255   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:38.256   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:38.256   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:38.256   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:38.256   667   971 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 728316812 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-14 16:16:38.257   667   971 D WifiScoreCard: txRate: 38 txSpeed: 1
+12-14 16:16:38.257   667   971 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 557706678 RSSI -50 txSpeed 1
+12-14 16:16:38.257   667   971 D WifiClientModeImpl[92462:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 2 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=1 tx=37.5, 0.0, 0.0 rx=121.5 bcn=0 [on:0 tx:0 rx:0 period:3021] from screen [on:0 period:1948868529] score=60
+12-14 16:16:38.459  5472  5472 I in.balmitra.ai: AssetManager2(0x7b9d847b39b8) locale list changing from [] to [en-US]
+12-14 16:16:38.460  5472  5472 I TextToSpeech: Sucessfully bound to com.google.android.tts
+12-14 16:16:38.466  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:38.477  5472  5620 I TextToSpeech: Connected to TTS engine
+12-14 16:16:38.480  2598  3026 I GoogleTTSServiceImpl: currentLocale = en-US
+12-14 16:16:38.482  2598  3026 I GoogleTTSServiceImpl: For default lang en-us is name en-US-language (en-us-x-iog-server)
+12-14 16:16:38.484  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:38.577  5472  5671 I TextToSpeech: Setting up the connection to TTS engine...
+12-14 16:16:38.649  5472  5472 W TextToSpeech: stop failed: TTS engine connection not fully set up
+12-14 16:16:38.664  5003  5089 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService finished executing. cause:5 result: 1 elapsed_millis: 3599 uptime_millis: 3599 exec_start_elapsed_seconds: 414 [CONTEXT service_id=218 ]
+12-14 16:16:38.851  5003  5089 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService started execution. cause:5 exec_start_elapsed_seconds: 417 [CONTEXT service_id=218 ]
+12-14 16:16:38.856  2598  3026 I GoogleTTSServiceImpl: currentLocale = en-US
+12-14 16:16:38.859  2598  3823 I GoogleTTSServiceImpl: currentLocale = en-US
+12-14 16:16:38.860  2598  3026 I GoogleTTSServiceImpl: currentLocale = en-US
+12-14 16:16:38.863  2598  3026 I GoogleTTSServiceImpl: For default lang en- is name en-US-language (en-us-x-iog-server)
+12-14 16:16:38.864  2598  3823 I GoogleTTSServiceImpl: currentLocale = en-US
+12-14 16:16:38.896  5003  5089 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService finished executing. cause:5 result: 3 elapsed_millis: 82 uptime_millis: 82 exec_start_elapsed_seconds: 417 [CONTEXT service_id=218 ]
+12-14 16:16:38.907  2598  3004 I GoogleTTSServiceImpl: onIsValidVoiceName(en-us-x-tpf-local): SUCCESS
+12-14 16:16:38.979  5003  5765 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 417 [CONTEXT service_id=218 ]
+12-14 16:16:38.982  5003  5765 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 20 uptime_millis: 20 exec_start_elapsed_seconds: 417 [CONTEXT service_id=218 ]
+12-14 16:16:39.031   457   480 I netd    : tetherGetStats() -> {[]} <0.41ms>
+12-14 16:16:39.107  5472  5472 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@5de7233
+12-14 16:16:39.116  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:39.122  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:39.128  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:39.132  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:39.135  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:39.139  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:39.144  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:39.150  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:39.159  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:39.161  5472  5478 I in.balmitra.ai: Background concurrent mark compact GC freed 9864KB AllocSpace bytes, 1(24KB) LOS objects, 49% free, 8993KB/17MB, paused 2.590ms,16.102ms total 279.526ms
+12-14 16:16:39.172  5472  5472 W HWUI    : Image decoding logging dropped!
+12-14 16:16:39.252   667   667 W ServiceConnector.Impl: mayInterruptIfRunning not supported - ignoring
+12-14 16:16:39.252  5472  5620 I TextToSpeech: Disconnected from TTS engine
+12-14 16:16:40.282   457   480 I netd    : tetherGetStats() -> {[]} <1.29ms>
+12-14 16:16:40.409   667   718 I GnssLocationProvider: WakeLock acquired by handleDownloadPsdsData()
+12-14 16:16:40.415   667  5766 E GnssPsdsDownloader: No Long-Term PSDS servers were specified in the GnssConfiguration
+12-14 16:16:40.619   667  1655 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10219, packageName = null, attributionTag = null, token = android.os.Binder@a6df88c, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-14 16:16:40.638   533   556 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-14 16:16:40.671  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@100fa1e in: PAUSED
+12-14 16:16:40.671  5472  5472 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=in.balmitra.ai.MainActivity@100fa1e
+12-14 16:16:40.671  1060  1184 D SplashScreenView: Build android.window.SplashScreenView{3f5c6db V.E...... ......ID 0,0-0,0}
+12-14 16:16:40.671  1060  1184 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-14 16:16:40.671  1060  1184 D SplashScreenView: Branding: view: android.view.View{a9e9578 G.ED..... ......I. 0,0-0,0 #1020541 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-14 16:16:40.675   667  1657 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.702  5677  5695 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-14 16:16:40.705   533   533 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-14 16:16:40.706  5677  5695 I EGL_emulation: Opening libGLESv2_emulation.so
+12-14 16:16:40.739  5677  5695 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-14 16:16:40.749   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.750   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.750   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.751   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.751   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.751   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.751   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.751   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.751   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.752   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.752   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.752   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.752   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.752   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.753   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.753   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.753   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.756   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.769   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.774   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.776   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.776   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.777   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.778   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.780   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.781   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.782   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.783   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.798   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.810   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.810   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.811   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.811   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.811   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.811   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.812   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.812   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.812   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.812   667   721 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:16:40.881  5677  5677 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-14 16:16:40.946   533   614 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-14 16:16:40.969  4608  4608 I avrd    : (REDACTED) Starting %s background task %s.
+12-14 16:16:41.020  4841  4974 D WM-DelayedWorkTracker: Scheduling work 750b57c7-d487-4e49-9606-07ecc45bd5ef
+12-14 16:16:41.035  4608  4660 W acte    : Account id is not cached
+12-14 16:16:41.040  4841  4974 D WM-GreedyScheduler: Starting tracking for 750b57c7-d487-4e49-9606-07ecc45bd5ef
+12-14 16:16:41.110  4608  4675 I aukg    : Using pair HTTP connection
+12-14 16:16:41.149  4608  5247 I abhp    : [Upload] Connected
+12-14 16:16:41.150   667  1657 I WifiService: getWifiEnabledState uid=10147 state=3
+12-14 16:16:41.184  4841  4948 D WM-ConstraintTracker: fkd: initial state = NetworkState(isConnected=true, isValidated=true, isMetered=false, isNotRoaming=true)
+12-14 16:16:41.184  4841  4948 D WM-NetworkStateTracker: Registering network callback
+12-14 16:16:41.190  1308  1308 D ViewRootImpl: Skipping stats log for color mode
+12-14 16:16:41.192  1308  1308 D StatsLog: LAUNCHER_ONRESUME
+12-14 16:16:41.215  1308  1308 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-14 16:16:41.229   667  2243 D ConnectivityService: requestNetwork for uid/pid:10136/4841 activeRequest: null callbackRequest: 224 [NetworkRequest [ REQUEST id=225, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10136 RequestorUid: 10136 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC
+12-14 16:16:41.236   667   977 D ConnectivityService: NetReassign [225 : null → 101] [c 0] [a 5] [i 1]
+12-14 16:16:41.250   667   971 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=225, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10136 RequestorUid: 10136 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-14 16:16:41.251   667   971 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=225, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10136 RequestorUid: 10136 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-14 16:16:41.251   667   971 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=225, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10136 RequestorUid: 10136 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-14 16:16:41.251  4608  4655 W dncx    : Upload request without a content type.
+12-14 16:16:41.251   667   971 V WifiNetworkFactory: Accepted network request NetworkRequest [ REQUEST id=225, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10136 RequestorUid: 10136 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-14 16:16:41.251   667   971 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=225, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10136 RequestorUid: 10136 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-14 16:16:41.262   667   971 D WifiClientModeImpl[92462:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=48 freq=2437 RxLinkSpeed=2
+12-14 16:16:41.262   667   971 D WifiDataStall: tx tput in kbps: 37000
+12-14 16:16:41.262   667   971 D WifiDataStall: rx tput in kbps: 37000
+12-14 16:16:41.262   667   971 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-14 16:16:41.262   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:41.263   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:41.263   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:41.263   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:41.263   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:41.263   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:41.263   667   971 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 16:16:41.263   667   971 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 16:16:41.271  4841  4841 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=750b57c7-d487-4e49-9606-07ecc45bd5ef, generation=0)
+12-14 16:16:41.272  4841  5231 D WM-NetworkStateTracker: Network capabilities changed: [ Transports: WIFI Capabilities: NOT_METERED&INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&VALIDATED&NOT_ROAMING&FOREGROUND&NOT_CONGESTED&NOT_SUSPENDED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED LinkUpBandwidth>=12000Kbps LinkDnBandwidth>=30000Kbps TransportInfo: <SSID: <unknown ssid>, BSSID: 02:00:00:00:00:00, MAC: 02:00:00:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 6Mbps, Tx Link speed: 6Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: -1, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: -1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none><none>MLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>> SignalStrength: -50 UnderlyingNetworks: Null]
+12-14 16:16:41.286   667   971 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 728316812 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 48Mbps, Tx Link speed: 48Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-14 16:16:41.286   667   971 D WifiScoreCard: txRate: 15 txSpeed: 48
+12-14 16:16:41.286   667   971 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 557706678 RSSI -50 txSpeed 48
+12-14 16:16:41.287   667   971 D WifiClientModeImpl[92462:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 2 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=48 tx=14.1, 0.0, 0.0 rx=45.2 bcn=0 [on:0 tx:0 rx:0 period:3030] from screen [on:0 period:1948871559] score=60
+12-14 16:16:41.288  4608  4608 E rdv     : onError
+12-14 16:16:41.288  4608  4608 E rdv     : afvv: errorCode: 65561, engine: 2
+12-14 16:16:41.288  4608  4608 E rdv     : 	at auki.a(PG:23)
+12-14 16:16:41.288  4608  4608 E rdv     : 	at abhl.hv(PG:13)
+12-14 16:16:41.288  4608  4608 E rdv     : 	at fyqd.e(PG:9)
+12-14 16:16:41.288  4608  4608 E rdv     : 	at ahbi.d(PG:154)
+12-14 16:16:41.288  4608  4608 E rdv     : 	at ahbi.iW(PG:26)
+12-14 16:16:41.288  4608  4608 E rdv     : 	at abhm.c(PG:102)
+12-14 16:16:41.288  4608  4608 E rdv     : 	at abhn.run(PG:1)
+12-14 16:16:41.288  4608  4608 E rdv     : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)
+12-14 16:16:41.288  4608  4608 E rdv     : 	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+12-14 16:16:41.288  4608  4608 E rdv     : 	at aggv.run(PG:20)
+12-14 16:16:41.288  4608  4608 E rdv     : 	at aght.run(PG:3)
+12-14 16:16:41.288  4608  4608 E rdv     : 	at aght.run(PG:3)
+12-14 16:16:41.288  4608  4608 E rdv     : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-14 16:16:41.288  4608  4608 E rdv     : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-14 16:16:41.288  4608  4608 E rdv     : 	at java.lang.Thread.run(Thread.java:1119)
+12-14 16:16:41.288  4608  4608 E rdv     : 	at aggj.run(PG:42)
+12-14 16:16:41.288  4608  4608 E rdv     : Caused by: afvx: errorCode: 65586, engine: 2
+12-14 16:16:41.288  4608  4608 E rdv     : 	at abhl.hv(PG:6)
+12-14 16:16:41.288  4608  4608 E rdv     : 	... 14 more
+12-14 16:16:41.288  4608  4608 E rdv     : Caused by: afvt: errorCode: 401, engine: 2
+12-14 16:16:41.288  4608  4608 E rdv     : 	at rds.b(PG:30)
+12-14 16:16:41.288  4608  4608 E rdv     : 	at abii.hJ(PG:11)
+12-14 16:16:41.288  4608  4608 E rdv     : 	at ahbi.d(PG:129)
+12-14 16:16:41.288  4608  4608 E rdv     : 	... 12 more
+12-14 16:16:41.289  4608  5247 I aukg    : Using pair HTTP connection
+12-14 16:16:41.290  1308  1308 D BaseDepthController: setSurface:
+12-14 16:16:41.290  1308  1308 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-14 16:16:41.290  1308  1308 D BaseDepthController: 	mBaseSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0x6ad030c
+12-14 16:16:41.294  4608  5248 I abhp    : [Upload] Connected
+12-14 16:16:41.314  1308  1328 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-14 16:16:41.324  4841  4948 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=750b57c7-d487-4e49-9606-07ecc45bd5ef, generation=0)
+12-14 16:16:41.342  1308  1312 W s.nexuslauncher: Suspending all threads took: 20.799ms
+12-14 16:16:41.366   667  2236 I WifiService: getWifiEnabledState uid=10147 state=3
+12-14 16:16:41.377  4841  4948 D WM-Processor: fgy: processing WorkGenerationalId(workSpecId=750b57c7-d487-4e49-9606-07ecc45bd5ef, generation=0)
+12-14 16:16:41.381   457   480 I netd    : tetherGetStats() -> {[]} <0.44ms>
+12-14 16:16:41.386  4841  4912 D WM-Processor: Work WorkGenerationalId(workSpecId=750b57c7-d487-4e49-9606-07ecc45bd5ef, generation=0) is already enqueued for processing
+12-14 16:16:41.409  4608  4608 W qrh     : Failed to sync device settings.
+12-14 16:16:41.410  4608  4608 I qrh     : Retrying to sync device settings.
+12-14 16:16:41.423  3091  3164 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 16:16:41.423  3091  3164 I AiAiEcho: EchoTargets:
+12-14 16:16:41.423  3091  3164 I AiAiEcho: Filtered by AiAi flag check:
+12-14 16:16:41.423  3091  3164 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 16:16:41.423  3091  3164 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 16:16:41.424  3091  3164 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 16:16:41.424  1308  1312 I s.nexuslauncher: NativeAlloc concurrent mark compact GC freed 916KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 6533KB/12MB, paused 22.689ms,1.248ms total 540.840ms
+12-14 16:16:41.425  1308  1308 D SsBaseTemplateCard: No text view can be set up
+12-14 16:16:41.425  1308  1308 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:16:41.426  1308  1308 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:16:41.426  1308  1308 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:16:41.426  1308  1308 I SsBaseTemplateCard: Secondary card pane is null
+12-14 16:16:41.430  4841  4841 D WM-WorkerWrapper: Starting work for com.google.apps.tiktok.contrib.work.TikTokListenableWorker
+12-14 16:16:41.432  4841  5014 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: TIKTOK_WORK_EXECUTION_MONITOR_ON_WORK_STARTED, function parameters: [750b57c7-d487-4e49-9606-07ecc45bd5ef,com.android.dialer.voicemail.service.impl.VvmTaskWorker], return value: <empty>
+12-14 16:16:41.437  4841  5014 I DialerVvmTaskWorkerDelegate: com.android.dialer.voicemail.service.impl.scheduler.VvmTaskWorker$VvmTaskWorkerDelegate.executeVvmJob:191 Beginning execution of job ID: 2
+12-14 16:16:41.438  4841  5014 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:66 event: VVM_TASK_WORKER_EXECUTE_VVM_JOB, function parameters: [2], return value: <empty> [CONTEXT enable_persistent_logger=true ]
+12-14 16:16:41.446  1308  1314 W System  : A resource failed to call release.
+12-14 16:16:41.446  1308  1314 W System  : A resource failed to call release.
+12-14 16:16:41.446  1308  1314 W System  : A resource failed to call release.
+12-14 16:16:41.447  5472  5472 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-14 16:16:41.454  4841  4937 I DialerVvmCarrierIdentifierImpl: com.android.dialer.voicemail.service.impl.carriermapping.VvmCarrierIdentifierImpl.getVvmCarrierNameBlocking:120 Looking up carrier name for phone account handle: 1 [CONTEXT ratelimit_period="1 MINUTES" skipped=112 ]
+12-14 16:16:41.456  4841  4951 I DialerRestVoicemailEnabledFn: com.android.dialer.voicemail.service.impl.vvmclients.rest.RestVoicemailEnabledFn.isEnabled:67 device is supported, enabling. [CONTEXT ratelimit_period="1 MINUTES" skipped=674 ]
+12-14 16:16:41.468  5472  5600 D HWUI    : endAllActiveAnimators on 0x7b9eb4817f90 (UnprojectedRipple) with handle 0x7b9ec47ed090
+12-14 16:16:41.511  1308  1308 D StateManager: createAtomicAnimation - fromState: Background, toState: Normal, partial trace:
+12-14 16:16:41.511  1308  1308 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:22)
+12-14 16:16:41.511  1308  1308 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:11)
+12-14 16:16:41.511  1308  1308 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:339)
+12-14 16:16:41.512  1308  1308 D b/311077782: LauncherAnimationRunner.setAnimation
+12-14 16:16:41.537  4841  5014 I DialerVvmExecutorImpl: com.android.dialer.voicemail.service.impl.scheduler.VvmExecutorImpl.execute:229 Beginning VVM action: SYNC with retryCount: 0 for ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} [CONTEXT enable_persistent_logger=true ]
+12-14 16:16:41.572  4608  4608 W JobInfo : Job 'com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService#-353' has a deadline with functional constraints and an extremely short time window of 0 ms (delay=120000, deadline=120000). The functional constraints are not likely to be satisfied when the job runs.
+12-14 16:16:41.575   667  1657 W JobInfo : Job 'com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService#-353' has a deadline with functional constraints and an extremely short time window of 0 ms (delay=120000, deadline=120000). The functional constraints are not likely to be satisfied when the job runs.
+12-14 16:16:41.587   667  1657 W JobInfo : Job 'com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService#-353' has a deadline with functional constraints and an extremely short time window of 0 ms (delay=120000, deadline=120000). The functional constraints are not likely to be satisfied when the job runs.
+12-14 16:16:41.588  5472  5472 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@5de7233
+12-14 16:16:41.637  5472  5472 I AutofillManager: onInvisibleForAutofill(): expiringResponse
+12-14 16:16:41.645  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@100fa1e in: STOPPED
+12-14 16:16:41.645  5472  5472 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=in.balmitra.ai.MainActivity@100fa1e
+12-14 16:16:41.654  5472  5472 D AutofillManager: onActivityFinishing(): calling cancelLocked()
+12-14 16:16:41.655  5472  5472 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Activity$$ExternalSyntheticLambda0@58e63d0
+12-14 16:16:41.655  5472  5472 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@100fa1e in: DESTROYED
+12-14 16:16:41.655  5472  5472 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-14 16:16:41.684  4841  4951 E DialerRestVvmCarrierService: com.android.dialer.voicemail.service.impl.vvmclients.rest.RestVvmCarrierService.getMsisdn:420 Retrieved phone number in an unexpected format: +15551234567 [CONTEXT disable_client_error_logging=true ]
+12-14 16:16:41.684  4841  4951 E DialerRestVvmCarrierService: zxo: MEDIUM
+12-14 16:16:41.684  4841  4951 E DialerRestVvmCarrierService: 	at a.cN(PG:15)
+12-14 16:16:41.684  4841  4951 E DialerRestVvmCarrierService: 	at pxq.apply(PG:489)
+12-14 16:16:41.684  4841  4951 E DialerRestVvmCarrierService: 	at zcp.apply(PG:13)
+12-14 16:16:41.684  4841  4951 E DialerRestVvmCarrierService: 	at aaka.d(PG:3)
+12-14 16:16:41.684  4841  4951 E DialerRestVvmCarrierService: 	at aakb.run(PG:38)
+12-14 16:16:41.684  4841  4951 E DialerRestVvmCarrierService: 	at umz.run(PG:7)
+12-14 16:16:41.684  4841  4951 E DialerRestVvmCarrierService: 	at aadu.run(PG:44)
+12-14 16:16:41.684  4841  4951 E DialerRestVvmCarrierService: 	at tdt.run(PG:78)
+12-14 16:16:41.684  4841  4951 E DialerRestVvmCarrierService: 	at cp.run(PG:143)
+12-14 16:16:41.684  4841  4951 E DialerRestVvmCarrierService: 	at java.lang.Thread.run(Thread.java:1119)
+12-14 16:16:41.684  4841  4951 E DialerRestVvmCarrierService: 	at uoe.run(PG:61)
+12-14 16:16:41.686  5472  5573 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@eb9e8e9]
+12-14 16:16:41.687  4841  4951 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:54 Impression: ANDROID_API_UNEXPECTED_PHONE_NUMBER_FORMAT
+12-14 16:16:41.706  5472  5472 D ViewRootImpl: Skipping stats log for color mode
+12-14 16:16:41.710  3944  3944 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:244995893
+12-14 16:16:41.737  4841  4850 W .android.dialer: Suspending all threads took: 11.377ms
+12-14 16:16:41.800  5472  5573 I TestRunner: finished: fullOfflineJourney(in.balmitra.ai.DemoJourneyTest)

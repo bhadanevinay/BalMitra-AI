@@ -1,0 +1,403 @@
+12-14 16:03:40.899  6035  6050 I TestRunner: started: profileIsolationAndParentDeletionWork(in.balmitra.ai.DemoJourneyTest)
+12-14 16:03:40.917  6035  6050 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@c5521b5]
+12-14 16:03:40.928  1115  1115 D RecentsView: onTaskRemoved: 122, not handling task stack changes
+12-14 16:03:40.928  1115  1115 D RecentsView: onTaskRemoved: 122, not handling task stack changes
+12-14 16:03:40.942  6035  6050 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-14 16:03:40.961  1115  1115 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 16:03:40.962   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:40.964   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:40.977   709  5798 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@3c9c08c2 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-14 16:03:40.988  1115  1115 D WorkspaceRevealAnim: onAnimationEnd: workspace alpha = 1.0
+12-14 16:03:41.006  1115  1115 D RecentsView: onTaskDisplayChanged: 124, new displayId = 0
+12-14 16:03:41.029  6091  6091 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-14 16:03:41.035  1115  1115 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused|state_user_active] -[]
+12-14 16:03:41.036   973  1045 W DisconnectHandler: No disconnect change found in the transition, not handling request.
+12-14 16:03:41.050   709   950 I Surface : Creating surface for consumer unnamed-709-12 with slotExpansion=1 for 64 slots
+12-14 16:03:41.050   709   950 I Surface : Creating surface for consumer ImageReader-864x1920f1m1-709-12 with slotExpansion=1 for 64 slots
+12-14 16:03:41.050   709   950 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+12-14 16:03:41.063   709  1022 W InputChannel-JNI: Channel already disposed.
+12-14 16:03:41.076  6091  6091 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-14 16:03:41.078   709   950 E ConsumerBase: [ImageReader-864x1920f1m1-709-12] abandonLocked: ConsumerBase is abandoned!
+12-14 16:03:41.084  6091  6091 D ViewRootImpl: Skipping stats log for color mode
+12-14 16:03:41.088  1115  1115 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused] -[state_user_active]
+12-14 16:03:41.089  1115  1115 D BaseActivity: Launcher flags updated: [state_started|state_window_focused] -[state_resumed|state_deferred_resumed]
+12-14 16:03:41.089  1115  1115 W SplitSelectStateCtor: Missing session instanceIds
+12-14 16:03:41.089  1115  1115 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-14 16:03:41.092   973  1078 I Surface : Creating surface for consumer unnamed-973-21 with slotExpansion=1 for 64 slots
+12-14 16:03:41.099   973  1078 I Surface : Creating surface for consumer VRI[ai]#21(BLAST Consumer)21 with slotExpansion=1 for 64 slots
+12-14 16:03:41.112   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:41.112   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:41.125  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@b592869 in: PRE_ON_CREATE
+12-14 16:03:41.126  6035  6035 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-14 16:03:41.132  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@b592869 in: CREATED
+12-14 16:03:41.132  6035  6035 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=in.balmitra.ai.MainActivity@b592869
+12-14 16:03:41.133  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@b592869 in: STARTED
+12-14 16:03:41.133  6035  6035 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=in.balmitra.ai.MainActivity@b592869
+12-14 16:03:41.134   560   597 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x70682be12970) with descriptor: '(not cached)'
+12-14 16:03:41.137  1115  1115 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 16:03:41.137  1115  1115 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 16:03:41.138  1115  1115 D RecentsView: onTaskRemoved: 123, not handling task stack changes
+12-14 16:03:41.138  1115  1115 D RecentsView: onTaskRemoved: 123, not handling task stack changes
+12-14 16:03:41.147  1115  1115 D BaseActivity: Launcher flags updated: [state_started] -[state_window_focused]
+12-14 16:03:41.152  1115  1115 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 16:03:41.152  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@b592869 in: RESUMED
+12-14 16:03:41.152  6035  6035 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=in.balmitra.ai.MainActivity@b592869
+12-14 16:03:41.183   709   724 W InputChannel-JNI: Channel already disposed.
+12-14 16:03:41.217   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:41.217   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:41.231  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@dbd639e
+12-14 16:03:41.247  1115  1190 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=106 windowingMode=0 user=0 lastActiveTime=37946] null, [id=123 windowingMode=1 user=0 lastActiveTime=1031216] null, [id=124 windowingMode=1 user=0 lastActiveTime=1032053] null]
+12-14 16:03:41.269   709   724 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-14 16:03:41.270  6035  6035 D VRI[MainActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84]
+12-14 16:03:41.264   709   709 W binder:709_1: type=1400 audit(0.0:786): avc:  denied  { read } for  name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=404 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+12-14 16:03:41.276  1115  1115 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 16:03:41.295  1115  1115 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 16:03:41.306  6035  6035 I Surface : Creating surface for consumer unnamed-6035-2 with slotExpansion=1 for 64 slots
+12-14 16:03:41.306  6035  6035 I Surface : Creating surface for consumer VRI[MainActivity]#2(BLAST Consumer)2 with slotExpansion=1 for 64 slots
+12-14 16:03:41.416   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:41.416   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:41.431   709   729 I ActivityTaskManager: Displayed in.balmitra.ai/.MainActivity for user 0: +464ms
+12-14 16:03:41.528   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:41.529   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:41.535   709   828 W InputChannel-JNI: Channel already disposed.
+12-14 16:03:41.545  1444  1444 I SubtypeOperator: SubtypeOperator$1.onUnbindInput():64
+12-14 16:03:41.560  1444  1444 I SubtypeOperator: SubtypeOperator$1.onBindInput():53
+12-14 16:03:41.586  1444  1444 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2477
+12-14 16:03:41.588  1247  1247 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-14 16:03:41.589  1444  1444 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1614 onStartInput(EditorInfo{EditorInfo{packageName=in.balmitra.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[], initialToolType=0}}, false)
+12-14 16:03:41.595  1444  1444 I LatinInputMethodServiceBase: LatinInputMethodServiceBase.updateInputViewCoverNavigation():364 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-14 16:03:41.622  1444  5684 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 0, locked = false
+12-14 16:03:41.630  1444  5684 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 1, locked = false
+12-14 16:03:41.631  1115  1115 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-14 16:03:41.638  1115  1115 D SmartspaceInteractor: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-14 16:03:41.638   973  1238 D WallpaperService: onVisibilityChanged(false): com.android.systemui.wallpapers.ImageWallpaper$CanvasEngine@3571449
+12-14 16:03:41.714  1115  1115 D BaseActivity: Launcher flags updated: [] -[state_started]
+12-14 16:03:41.714  1115  1115 D BaseDepthController: setSurface:
+12-14 16:03:41.714  1115  1115 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-14 16:03:41.714  1115  1115 D BaseDepthController: 	mBaseSurface: null
+12-14 16:03:41.715  1115  1115 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-14 16:03:41.716  1115  1115 D LauncherStateManager: StateManager.goToState: fromState: Normal, toState: Normal, partial trace:
+12-14 16:03:41.716  1115  1115 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:26)
+12-14 16:03:41.716  1115  1115 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:35)
+12-14 16:03:41.716  1115  1115 D LauncherStateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:31)
+12-14 16:03:41.716  1115  1115 D LauncherStateManager: StateManager.onRepeatStateSetAborted: state: Normal
+12-14 16:03:41.716  1115  1115 D KeyboardStateManager: hideKeyboard
+12-14 16:03:41.716  1115  1115 D KeyboardStateManager: isImeShown: false
+12-14 16:03:41.716  1115  1115 D StatsLog: LAUNCHER_ONSTOP
+12-14 16:03:41.717  1115  1115 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-14 16:03:41.745   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:41.745   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:41.846   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:41.847   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:41.962   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:42.063  6035  6035 I ActivityThread: Schedule relaunch activity: in.balmitra.ai.MainActivity
+12-14 16:03:42.064   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:42.069  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@b592869 in: PAUSED
+12-14 16:03:42.069  6035  6035 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=in.balmitra.ai.MainActivity@b592869
+12-14 16:03:42.072  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@b592869 in: STOPPED
+12-14 16:03:42.072  6035  6035 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=in.balmitra.ai.MainActivity@b592869
+12-14 16:03:42.080  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-14 16:03:42.082  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@b592869 in: DESTROYED
+12-14 16:03:42.084  6035  6035 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-14 16:03:42.093  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@846b535 in: PRE_ON_CREATE
+12-14 16:03:42.093  6035  6035 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was DESTROYED
+12-14 16:03:42.094  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@d4f7dca
+12-14 16:03:42.122  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@846b535 in: CREATED
+12-14 16:03:42.123  6035  6035 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=in.balmitra.ai.MainActivity@846b535
+12-14 16:03:42.125  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@846b535 in: STARTED
+12-14 16:03:42.126  6035  6035 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=in.balmitra.ai.MainActivity@846b535
+12-14 16:03:42.129  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@846b535 in: RESUMED
+12-14 16:03:42.129  6035  6035 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=in.balmitra.ai.MainActivity@846b535
+12-14 16:03:42.260   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:42.274   709   874 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:03:42.281   709   874 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:03:42.282   709   874 D InetDiagMessage: Destroyed live tcp sockets for uids={10163} in 10ms
+12-14 16:03:42.360   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:42.459   709   868 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-14 16:03:42.500  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@26fb35c
+12-14 16:03:42.536   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:42.648   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:42.748   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:42.849   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:42.965   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:43.065   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:43.184   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:43.328   709   874 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:03:43.328   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:43.334   709   874 D InetDiagMessage: Destroyed 4 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:03:43.335   709   874 D InetDiagMessage: Destroyed live tcp sockets for uids={10170} in 8ms
+12-14 16:03:43.340   709  1022 D ConnectivityService: Returning BLOCKED NetworkInfo to uid=10170
+12-14 16:03:43.340   709   874 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:03:43.342   709   874 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:03:43.343   709   874 D InetDiagMessage: Destroyed live tcp sockets for uids={20170} in 8ms
+12-14 16:03:43.347  2434  2793 I SP      : All downloads are paused waiting for connectivity.
+12-14 16:03:43.514   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:43.630   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:43.740  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@d4f7dca
+12-14 16:03:43.744   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:43.855   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:43.961   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:44.062   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:44.178   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:44.281   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:44.384   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:44.461  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@26fb35c
+12-14 16:03:44.563   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:44.674   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:44.772  1247  1247 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mdd.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-14 16:03:44.779   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:44.790   709  1022 W InputChannel-JNI: Channel already disposed.
+12-14 16:03:44.818  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@2f0b336
+12-14 16:03:44.818  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@8daf237
+12-14 16:03:44.861  6035  6035 I Surface : Creating surface for consumer unnamed-6035-3 with slotExpansion=1 for 64 slots
+12-14 16:03:44.863  6035  6035 I Surface : Creating surface for consumer VRI[MainActivity]#3(BLAST Consumer)3 with slotExpansion=1 for 64 slots
+12-14 16:03:44.922   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:45.005   709   828 W InputChannel-JNI: Channel already disposed.
+12-14 16:03:45.007  1444  1444 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2477
+12-14 16:03:45.009  1444  1444 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1614 onStartInput(EditorInfo{EditorInfo{packageName=in.balmitra.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[], initialToolType=0}}, false)
+12-14 16:03:45.010  1444  5635 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 0, locked = false
+12-14 16:03:45.013  1444  1444 I LatinInputMethodServiceBase: LatinInputMethodServiceBase.updateInputViewCoverNavigation():364 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-14 16:03:45.015  1444  5675 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 1, locked = false
+12-14 16:03:45.114   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:45.215  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-14 16:03:45.231   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:45.268  6035  6063 D HWUI    : endAllActiveAnimators on 0x77df84469970 (UnprojectedRipple) with handle 0x77e014484d10
+12-14 16:03:45.349   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:45.477   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:45.496   709   828 W InputChannel-JNI: Channel already disposed.
+12-14 16:03:45.496  1444  1444 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2477
+12-14 16:03:45.498  1444  1444 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1614 onStartInput(EditorInfo{EditorInfo{packageName=in.balmitra.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[], initialToolType=0}}, false)
+12-14 16:03:45.500  1444  1444 I LatinInputMethodServiceBase: LatinInputMethodServiceBase.updateInputViewCoverNavigation():364 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-14 16:03:45.501   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:45.502   709   868 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-14 16:03:45.511   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:45.511   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:45.512  1444  5687 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 0, locked = false
+12-14 16:03:45.514  1247  2766 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+12-14 16:03:45.515   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:45.515   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:45.515  1444  5687 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 1, locked = false
+12-14 16:03:45.516   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:45.516   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:45.517  1247  2766 W libbinder.Binder: Large reply transaction of 1056768 bytes, interface descriptor , function: UNKNOWN_FUNCTION_NAME, code: 1, flags: 17
+12-14 16:03:45.526   709   874 D ConnectivityService: NetReassign [no changes] [c 0] [a 3] [i 2]
+12-14 16:03:45.530  1247  1247 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-14 16:03:45.532  1247  4611 I NearbyMediums: Wifi changed new SSID: "AndroidWifi"
+12-14 16:03:45.532  1247  4611 I NearbyMediums: WifiLanConnectivityInfo is not changed, skip notify.
+12-14 16:03:45.538  1080  1210 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+12-14 16:03:45.548  1080  1210 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+12-14 16:03:45.548  1080  1210 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+12-14 16:03:45.596   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:45.705   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:45.810   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:45.917   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:46.020  1247  4611 I NearbySharing: Network state changed: NetworkState(isRestricted=false, isOnline=true, isCongested=false, isMetered=false, isWifiConnected=true)
+12-14 16:03:46.026   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:46.131   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:46.240   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:46.339  1111  1283 D SatelliteController: isInCarrierRoamingNbIotNtn: satellite is disabled
+12-14 16:03:46.339  1111  1283 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+12-14 16:03:46.339  1111  1283 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-14 16:03:46.339  1111  1283 V SatelliteController: satelliteConfigParser is not ready
+12-14 16:03:46.339  1111  1283 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-14 16:03:46.340   709   725 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:46.341  1111  1283 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+12-14 16:03:46.341  1111  1283 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+12-14 16:03:46.342  1111  1283 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-14 16:03:46.342  1111  1283 V SatelliteController: satelliteConfigParser is not ready
+12-14 16:03:46.342  1111  1283 D SatelliteController: getCarrierRoamingNtnConnectTypeViaConfigUpdater: return null (satelliteConfig is null)
+12-14 16:03:46.343   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:46.343  1111  1283 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+12-14 16:03:46.344  1111  1283 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-14 16:03:46.344  1111  1283 V SatelliteController: satelliteConfigParser is not ready
+12-14 16:03:46.345  1111  1283 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-14 16:03:46.346  1111  1283 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+12-14 16:03:46.346  1111  1283 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-14 16:03:46.346  1111  1283 V SatelliteController: satelliteConfigParser is not ready
+12-14 16:03:46.346  1111  1283 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-14 16:03:46.347  1111  1283 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+12-14 16:03:46.347  1111  1283 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+12-14 16:03:46.347  1111  1283 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-14 16:03:46.347  1111  1283 V SatelliteController: satelliteConfigParser is not ready
+12-14 16:03:46.347  1111  1283 D SatelliteController: getCarrierRoamingNtnConnectTypeViaConfigUpdater: return null (satelliteConfig is null)
+12-14 16:03:46.348  1111  1283 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+12-14 16:03:46.348  1111  1283 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-14 16:03:46.348  1111  1283 V SatelliteController: satelliteConfigParser is not ready
+12-14 16:03:46.349  1111  1283 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-14 16:03:46.446   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:46.561   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:46.582  1247  1247 D BoundBrokerSvc: onUnbind: Intent { act=com.google.firebase.dynamiclinks.service.START xflg=0x4 pkg=com.google.android.gms }
+12-14 16:03:46.674   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:46.779   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:46.881   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:46.999   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:47.034   709  1167 W InputChannel-JNI: Channel already disposed.
+12-14 16:03:47.046  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@ead0c46
+12-14 16:03:47.047  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@d8fbe07
+12-14 16:03:47.097  6035  6035 I Surface : Creating surface for consumer unnamed-6035-4 with slotExpansion=1 for 64 slots
+12-14 16:03:47.099  6035  6035 I Surface : Creating surface for consumer VRI[MainActivity]#4(BLAST Consumer)4 with slotExpansion=1 for 64 slots
+12-14 16:03:47.137   709   720 I system_server: Background young concurrent mark compact GC freed 22MB AllocSpace bytes, 10(232KB) LOS objects, 38% free, 38MB/62MB, paused 1.854ms,5.423ms total 119.414ms
+12-14 16:03:47.142   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:47.255   709   828 W InputChannel-JNI: Channel already disposed.
+12-14 16:03:47.256  1444  1444 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2477
+12-14 16:03:47.256  1444  1444 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1614 onStartInput(EditorInfo{EditorInfo{packageName=in.balmitra.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[], initialToolType=0}}, false)
+12-14 16:03:47.258  1444  1444 I LatinInputMethodServiceBase: LatinInputMethodServiceBase.updateInputViewCoverNavigation():364 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-14 16:03:47.261  1444  5684 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 0, locked = false
+12-14 16:03:47.273  1444  5684 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 1, locked = false
+12-14 16:03:47.298   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:47.399   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:47.452  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-14 16:03:47.489  6035  6063 D HWUI    : endAllActiveAnimators on 0x77df844eec40 (UnprojectedRipple) with handle 0x77e01444e620
+12-14 16:03:47.530   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:47.684   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:47.695   709   828 W InputChannel-JNI: Channel already disposed.
+12-14 16:03:47.699  1444  1444 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2477
+12-14 16:03:47.700  1444  1444 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1614 onStartInput(EditorInfo{EditorInfo{packageName=in.balmitra.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[], initialToolType=0}}, false)
+12-14 16:03:47.700  1444  1444 I LatinInputMethodServiceBase: LatinInputMethodServiceBase.updateInputViewCoverNavigation():364 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-14 16:03:47.700  1444  5635 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 0, locked = false
+12-14 16:03:47.701  1444  5635 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 1, locked = false
+12-14 16:03:47.814   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:47.829   709  1527 W InputChannel-JNI: Channel already disposed.
+12-14 16:03:47.842  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@d9a2b31
+12-14 16:03:47.843  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@cb38216
+12-14 16:03:47.886  6035  6035 I Surface : Creating surface for consumer unnamed-6035-5 with slotExpansion=1 for 64 slots
+12-14 16:03:47.886  6035  6035 I Surface : Creating surface for consumer VRI[MainActivity]#5(BLAST Consumer)5 with slotExpansion=1 for 64 slots
+12-14 16:03:47.924   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:48.016   709   828 W InputChannel-JNI: Channel already disposed.
+12-14 16:03:48.021  1444  1444 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2477
+12-14 16:03:48.028  1444  1444 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1614 onStartInput(EditorInfo{EditorInfo{packageName=in.balmitra.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[], initialToolType=0}}, false)
+12-14 16:03:48.029  1444  1444 I LatinInputMethodServiceBase: LatinInputMethodServiceBase.updateInputViewCoverNavigation():364 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-14 16:03:48.034   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:48.035  1444  5675 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 0, locked = false
+12-14 16:03:48.038  1444  5675 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 1, locked = false
+12-14 16:03:48.138  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-14 16:03:48.148   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:48.162  6035  6063 D HWUI    : endAllActiveAnimators on 0x77df844bf4a0 (UnprojectedRipple) with handle 0x77e01448dbc0
+12-14 16:03:48.308   709   828 W InputChannel-JNI: Channel already disposed.
+12-14 16:03:48.313  1444  1444 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2477
+12-14 16:03:48.314   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:48.325  1444  5687 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 0, locked = false
+12-14 16:03:48.326  1444  1444 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1614 onStartInput(EditorInfo{EditorInfo{packageName=in.balmitra.ai, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[], initialToolType=0}}, false)
+12-14 16:03:48.326  1444  1444 I LatinInputMethodServiceBase: LatinInputMethodServiceBase.updateInputViewCoverNavigation():364 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-14 16:03:48.336  1444  5684 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 1, locked = false
+12-14 16:03:48.340   552   577 D AudioFlinger: onStateChanged: pid:2434  uid:10170  state:frozen - no freeze activity
+12-14 16:03:48.347   709   874 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 16:03:48.350   709   874 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 16:03:48.350   709   874 D InetDiagMessage: Destroyed live tcp sockets for uids={10170} in 3ms
+12-14 16:03:48.365  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@d4f7dca
+12-14 16:03:48.429   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:48.528   709   868 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-14 16:03:48.538   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:48.538   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:48.539   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:48.545  6035  6040 I in.balmitra.ai: Compiler allocated 5660KB to compile void in.balmitra.ai.ui.AppUiKt$HomeScreen$1.invoke(androidx.compose.foundation.layout.ColumnScope, androidx.compose.runtime.Composer, int)
+12-14 16:03:48.549   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:48.555  1247  1536 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+12-14 16:03:48.555  1247  1536 W libbinder.Binder: Large reply transaction of 1056768 bytes, interface descriptor , function: UNKNOWN_FUNCTION_NAME, code: 1, flags: 17
+12-14 16:03:48.556   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:48.561   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:48.561   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:48.561   709   874 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 16:03:48.566   709   874 D ConnectivityService: NetReassign [no changes] [c 0] [a 3] [i 1]
+12-14 16:03:48.566  1247  5878 I NearbyMediums: Wifi changed new SSID: "AndroidWifi"
+12-14 16:03:48.566  1247  5878 I NearbyMediums: WifiLanConnectivityInfo is not changed, skip notify.
+12-14 16:03:48.677   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:48.779   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:48.782   709  1527 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@3e50e161 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-14 16:03:48.789  1115  1115 D RecentsView: onTaskDisplayChanged: 125, new displayId = 0
+12-14 16:03:48.794   560   960 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x70682be279a0) with descriptor: '(not cached)'
+12-14 16:03:48.799   973  1045 W DisconnectHandler: No disconnect change found in the transition, not handling request.
+12-14 16:03:48.808   709  1167 W InputChannel-JNI: Channel already disposed.
+12-14 16:03:48.809  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@846b535 in: PAUSED
+12-14 16:03:48.809  6035  6035 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=in.balmitra.ai.MainActivity@846b535
+12-14 16:03:48.815  6091  6106 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-14 16:03:48.815  6091  6106 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-14 16:03:48.816  6091  6106 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-14 16:03:48.826  1115  1115 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 16:03:48.826  1115  1115 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 16:03:48.831  6091  6106 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-14 16:03:48.837   973  1078 I Surface : Creating surface for consumer unnamed-973-22 with slotExpansion=1 for 64 slots
+12-14 16:03:48.839   973  1078 I Surface : Creating surface for consumer VRI[test]#22(BLAST Consumer)22 with slotExpansion=1 for 64 slots
+12-14 16:03:48.850   709  1167 W InputChannel-JNI: Channel already disposed.
+12-14 16:03:48.875   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:48.889   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:48.892  6091  6091 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@2d55338
+12-14 16:03:48.892  6091  6091 D VRI[InstrumentationActivityInvoker$EmptyActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84]
+12-14 16:03:48.896  1115  1115 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 16:03:48.903  6091  6091 I Surface : Creating surface for consumer unnamed-6091-2 with slotExpansion=1 for 64 slots
+12-14 16:03:48.905  6091  6091 I Surface : Creating surface for consumer VRI[InstrumentationActivityInvoker$EmptyActivity]#2(BLAST Consumer)2 with slotExpansion=1 for 64 slots
+12-14 16:03:48.934  1115  1139 W System  : A resource failed to call release.
+12-14 16:03:48.934  1115  1139 W System  : A resource failed to call release.
+12-14 16:03:48.934  1115  1190 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=106 windowingMode=0 user=0 lastActiveTime=37946] null, [id=124 windowingMode=1 user=0 lastActiveTime=1039743] null, [id=125 windowingMode=1 user=0 lastActiveTime=1039763] null]
+12-14 16:03:48.935  1115  1139 W System  : A resource failed to call release.
+12-14 16:03:48.935  1115  1115 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 16:03:49.008   560   597 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x70682be24ae0) with descriptor: '(not cached)'
+12-14 16:03:49.008   973  1045 W DisconnectHandler: No disconnect change found in the transition, not handling request.
+12-14 16:03:49.021  1115  1115 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 16:03:49.031  1115  1115 D ViewRootImpl: Skipping stats log for color mode
+12-14 16:03:49.031  1115  1115 D BaseActivity: Launcher flags updated: [state_started] +[state_started]
+12-14 16:03:49.034  1115  1115 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_user_active] +[state_resumed|state_user_active]
+12-14 16:03:49.035  1115  1115 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_user_active] +[]
+12-14 16:03:49.036  1115  1115 D SmartspaceInteractor: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-14 16:03:49.040  1115  1115 I Surface : Creating surface for consumer unnamed-1115-53 with slotExpansion=1 for 64 slots
+12-14 16:03:49.046  1115  1115 I Surface : Creating surface for consumer VRI[NexusLauncherActivity]#13(BLAST Consumer)13 with slotExpansion=1 for 64 slots
+12-14 16:03:49.053  1247  5878 I NearbySharing: Network state changed: NetworkState(isRestricted=false, isOnline=true, isCongested=false, isMetered=false, isWifiConnected=true)
+12-14 16:03:49.056  1115  1115 D BaseDepthController: setSurface:
+12-14 16:03:49.056  1115  1115 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-14 16:03:49.056  1115  1115 D BaseDepthController: 	mBaseSurface: Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#568)/@0xd963a34
+12-14 16:03:49.057  1115  1115 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#568)/@0xd963a34 applyImmediately: false
+12-14 16:03:49.057  1115  1115 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{34b4c69 V.ED..... .......D 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{a8db6ee V.ED..... .......D 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-14 16:03:49.063   973  1238 D WallpaperService: onVisibilityChanged(true): com.android.systemui.wallpapers.ImageWallpaper$CanvasEngine@3571449
+12-14 16:03:49.098  1115  1115 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_user_active] +[state_deferred_resumed]
+12-14 16:03:49.098  1115  1115 D StatsLog: LAUNCHER_ONRESUME
+12-14 16:03:49.114  1115  1192 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-14 16:03:49.115  1597  1840 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 16:03:49.116  1597  1840 I AiAiEcho: EchoTargets:
+12-14 16:03:49.116  1597  1840 I AiAiEcho: Filtered by AiAi flag check:
+12-14 16:03:49.116  1597  1840 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 16:03:49.116  1597  1840 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 16:03:49.117  1597  1840 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 16:03:49.121  1115  1115 D ShortcutAndWidgetContainer: appWidgetScale - [x,y]: [1.0,1.0]
+12-14 16:03:49.121  1115  1115 D NavigableAppWidgetHostView: updateScale - [fitScale,bounceScale]: [1.0,1.0]
+12-14 16:03:49.122  1115  1115 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:03:49.122  1115  1115 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:03:49.122  1115  1115 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:03:49.123  1115  1115 D SsBaseTemplateCard: Passed-in item info is null
+12-14 16:03:49.123  1115  1115 I SsBaseTemplateCard: Secondary card pane is null
+12-14 16:03:49.137  1115  1115 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 16:03:49.148   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:49.148   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:49.170  1115  1190 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=106 windowingMode=0 user=0 lastActiveTime=37946] null, [id=124 windowingMode=1 user=0 lastActiveTime=1039743] null, [id=125 windowingMode=1 user=0 lastActiveTime=1039956] null]
+12-14 16:03:49.187  6035  6035 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-14 16:03:49.206  6035  6063 D HWUI    : endAllActiveAnimators on 0x77df84454ab0 (UnprojectedRipple) with handle 0x77e014453270
+12-14 16:03:49.207  6035  6063 D HWUI    : endAllActiveAnimators on 0x77df844c88b0 (UnprojectedRipple) with handle 0x77e014491f70
+12-14 16:03:49.211  1115  1115 D LauncherStateManager: StateManager.cancelAnimation: animation ongoing: false, partial trace:
+12-14 16:03:49.211  1115  1115 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.setCurrentAnimation(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:59)
+12-14 16:03:49.211  1115  1115 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:712)
+12-14 16:03:49.211  1115  1115 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager$WallpaperOpenLauncherAnimationRunner.onAnimationStart(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:135)
+12-14 16:03:49.214  1115  1115 D LauncherStateManager: StateManager.createAtomicAnimation: fromState: Normal, toState: Normal, partial trace:
+12-14 16:03:49.214  1115  1115 D LauncherStateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:19)
+12-14 16:03:49.214  1115  1115 D LauncherStateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:10)
+12-14 16:03:49.214  1115  1115 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:753)
+12-14 16:03:49.214  1115  1115 D AllAppsTransitionController: shouldProtectHeader: false skipScrim: true state: Normal stateManager.getState(): Normal
+12-14 16:03:49.214  1115  1115 D KeyboardInsetsHandler: removePendingImeController: pendingImeController=null
+12-14 16:03:49.215  1115  1115 D b/311077782: LauncherAnimationRunner.setAnimation
+12-14 16:03:49.304  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@846b535 in: STOPPED
+12-14 16:03:49.304  6035  6035 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=in.balmitra.ai.MainActivity@846b535
+12-14 16:03:49.305  1115  1115 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused|state_user_active] +[state_window_focused]
+12-14 16:03:49.327  1444  1444 I SubtypeOperator: SubtypeOperator$1.onUnbindInput():64
+12-14 16:03:49.331  1444  1444 I SubtypeOperator: SubtypeOperator$1.onBindInput():53
+12-14 16:03:49.335  1444  1444 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2477
+12-14 16:03:49.339  1444  1444 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1614 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[], initialToolType=0}}, false)
+12-14 16:03:49.341  1444  1444 I LatinInputMethodServiceBase: LatinInputMethodServiceBase.updateInputViewCoverNavigation():364 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-14 16:03:49.351   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:49.352   560   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 16:03:49.352  1444  5635 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 0, locked = false
+12-14 16:03:49.358  1444  5635 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatusInternal():119 repeatCheckTimes = 1, locked = false
+12-14 16:03:49.364  6035  6035 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-14 16:03:49.373   709   828 W InputChannel-JNI: Channel already disposed.
+12-14 16:03:49.376  6035  6035 D LifecycleMonitor: Lifecycle status change: in.balmitra.ai.MainActivity@846b535 in: DESTROYED
+12-14 16:03:49.377  6035  6035 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-14 16:03:49.393  6035  6050 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@c5521b5]
+12-14 16:03:49.424  6035  6035 D ViewRootImpl: Skipping stats log for color mode
+12-14 16:03:49.486  6035  6050 I TestRunner: finished: profileIsolationAndParentDeletionWork(in.balmitra.ai.DemoJourneyTest)

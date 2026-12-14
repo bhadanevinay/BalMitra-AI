@@ -1,0 +1,2 @@
+12-14 16:08:46.253  6568  6584 I TestRunner: started: repositoryPersistsQuizAndSeparatesProfiles(in.balmitra.ai.LocalDataTest)
+12-14 16:08:46.383  6568  6584 I TestRunner: finished: repositoryPersistsQuizAndSeparatesProfiles(in.balmitra.ai.LocalDataTest)

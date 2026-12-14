@@ -1,0 +1,7 @@
+{
+  "scanned_files": 160,
+  "credential_findings": [],
+  "localized_string_count": 196,
+  "missing_translations": [],
+  "note": "Pattern scan is not a guarantee against all possible secret formats. No matching values are printed."
+}

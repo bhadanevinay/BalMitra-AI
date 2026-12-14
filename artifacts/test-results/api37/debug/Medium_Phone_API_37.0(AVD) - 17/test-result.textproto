@@ -1,0 +1,413 @@
+# proto-message: google.testing.platform.proto.api.core.TestSuiteResult
+# 2026-12-14T10:33:55.302554100Z:
+test_suite_meta_data {
+  scheduled_test_case_count: 7
+  device {
+    id: "emulator-5554"
+    friendly_name: "primary"
+  }
+}
+test_status: PASSED
+test_result {
+  test_case {
+    test_class: "DemoJourneyTest"
+    test_package: "in.balmitra.ai"
+    test_method: "cameraSampleSupportsRotationAndCropWithoutPermission"
+    start_time {
+      seconds: 1797244389
+      nanos: 998000000
+    }
+    end_time {
+      seconds: 1797244405
+      nanos: 160000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\logcat-in.balmitra.ai.DemoJourneyTest-cameraSampleSupportsRotationAndCropWithoutPermission.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "DemoJourneyTest"
+    test_package: "in.balmitra.ai"
+    test_method: "fullOfflineJourney"
+    start_time {
+      seconds: 1797244405
+      nanos: 249000000
+    }
+    end_time {
+      seconds: 1797244421
+      nanos: 659000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\logcat-in.balmitra.ai.DemoJourneyTest-fullOfflineJourney.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "DemoJourneyTest"
+    test_package: "in.balmitra.ai"
+    test_method: "profileIsolationAndParentDeletionWork"
+    start_time {
+      seconds: 1797244421
+      nanos: 703000000
+    }
+    end_time {
+      seconds: 1797244430
+      nanos: 296000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\logcat-in.balmitra.ai.DemoJourneyTest-profileIsolationAndParentDeletionWork.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "DemoJourneyTest"
+    test_package: "in.balmitra.ai"
+    test_method: "languageChoicePersistsBeforeLogin"
+    start_time {
+      seconds: 1797244430
+      nanos: 301000000
+    }
+    end_time {
+      seconds: 1797244433
+      nanos: 321000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\logcat-in.balmitra.ai.DemoJourneyTest-languageChoicePersistsBeforeLogin.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "LocalDataTest"
+    test_package: "in.balmitra.ai"
+    test_method: "clockRollbackBlocksCachedContent"
+    start_time {
+      seconds: 1797244433
+      nanos: 423000000
+    }
+    end_time {
+      seconds: 1797244433
+      nanos: 496000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\logcat-in.balmitra.ai.LocalDataTest-clockRollbackBlocksCachedContent.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "LocalDataTest"
+    test_package: "in.balmitra.ai"
+    test_method: "imageEncodingIsBoundedAndRotatable"
+    start_time {
+      seconds: 1797244433
+      nanos: 531000000
+    }
+    end_time {
+      seconds: 1797244434
+      nanos: 33000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\logcat-in.balmitra.ai.LocalDataTest-imageEncodingIsBoundedAndRotatable.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "LocalDataTest"
+    test_package: "in.balmitra.ai"
+    test_method: "repositoryPersistsQuizAndSeparatesProfiles"
+    start_time {
+      seconds: 1797244434
+      nanos: 39000000
+    }
+    end_time {
+      seconds: 1797244434
+      nanos: 140000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\logcat-in.balmitra.ai.LocalDataTest-repositoryPersistsQuizAndSeparatesProfiles.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\cpuinfo"
+    }
+  }
+}
+output_artifact {
+  label {
+    label: "test-results.log"
+    namespace: "com.google.testing.platform.runtime.android.driver.AndroidInstrumentationDriver"
+  }
+  source_path {
+    path: "D:\\BalMitra Ai\\android\\app\\build\\outputs\\androidTest-results\\connected\\debug\\Medium_Phone_API_37.0(AVD) - 17\\testlog\\test-results.log"
+  }
+  type: TEST_DATA
+  mime_type: "text/plain"
+}

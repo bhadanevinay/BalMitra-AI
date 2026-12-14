@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="in.balmitra.ai.DemoJourneyTest" tests="7" failures="0" errors="0" skipped="0" time="66.779" timestamp="2026-12-14T10:47:04" hostname="localhost">
+  <properties>
+    <property name="device" value="BalMitra_QA36(AVD) - 16" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="cameraSampleSupportsRotationAndCropWithoutPermission" classname="in.balmitra.ai.DemoJourneyTest" time="26.307" />
+  <testcase name="fullOfflineJourney" classname="in.balmitra.ai.DemoJourneyTest" time="18.009" />
+  <testcase name="profileIsolationAndParentDeletionWork" classname="in.balmitra.ai.DemoJourneyTest" time="13.789" />
+  <testcase name="languageChoicePersistsBeforeLogin" classname="in.balmitra.ai.DemoJourneyTest" time="5.763" />
+  <testcase name="clockRollbackBlocksCachedContent" classname="in.balmitra.ai.LocalDataTest" time="0.108" />
+  <testcase name="imageEncodingIsBoundedAndRotatable" classname="in.balmitra.ai.LocalDataTest" time="0.206" />
+  <testcase name="repositoryPersistsQuizAndSeparatesProfiles" classname="in.balmitra.ai.LocalDataTest" time="0.358" />
+</testsuite>
