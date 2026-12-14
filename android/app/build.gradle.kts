@@ -19,6 +19,7 @@ android {
         buildConfigField("String", "FIREBASE_APP_ID", "\"${setting("FIREBASE_APP_ID", "1:1053745201881:android:976b027b718e977ea874c8")}\"")
         buildConfigField("String", "FIREBASE_API_KEY", "\"${setting("FIREBASE_API_KEY", "AIzaSyCyOOVigslo_9D4dWsG-9Iq3s9_pjB0AEM")}\"")
         buildConfigField("String", "GOOGLE_WEB_CLIENT_ID", "\"${setting("GOOGLE_WEB_CLIENT_ID", "1053745201881-2ebvtokeisj9665s46bn9u8ect9n2djv.apps.googleusercontent.com")}\"")
+        buildConfigField("String", "BACKEND_URL", "\"${setting("BACKEND_URL", "https://balmitra-ai-backend.onrender.com")}\"")
     }
     buildFeatures { compose = true; buildConfig = true }
     bundle { language { enableSplit = false } }
@@ -26,13 +27,9 @@ android {
     kotlinOptions { jvmTarget = "17" }
     packaging { resources.excludes += "/META-INF/{AL2.0,LGPL2.1}" }
     buildTypes {
-        debug {
-            buildConfigField("String", "BACKEND_URL", "\"${setting("BACKEND_URL", "http://10.0.2.2:8080")}\"")
-        }
         release {
             isMinifyEnabled = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-            buildConfigField("String", "BACKEND_URL", "\"${setting("BACKEND_URL", "")}\"")
         }
     }
     testOptions { unitTests.isIncludeAndroidResources = true }
