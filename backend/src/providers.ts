@@ -235,83 +235,102 @@ export class GroqLessonProvider implements EducationProvider {
     }
 
     let extractedText = '';
-    let topicForGroq = input.text.trim();
+    let topicForPrompt = input.text.trim();
     if (input.imageBase64) {
       if (!this.ocr) throw new ApiError(503, 'provider_ineligible');
       const ocrResult = await this.ocr.extract(input.imageBase64, input.imageMimeType ?? 'image/jpeg', signal);
       extractedText = ocrResult.extractedText;
-      topicForGroq = topicForGroq
-        ? `${topicForGroq}\nOCR topic: ${ocrResult.detectedTopic}\nOCR text: ${ocrResult.extractedText}`
+      topicForPrompt = topicForPrompt
+        ? `${topicForPrompt}\nOCR topic: ${ocrResult.detectedTopic}\nOCR text: ${ocrResult.extractedText}`
         : `OCR topic: ${ocrResult.detectedTopic}\nOCR text: ${ocrResult.extractedText}`;
     }
+
+    const userPrompt = [
+      `Target standard: ${input.standard}`,
+      `Target language: ${input.language}`,
+      `Input type: ${input.inputType ?? 'text'}`,
+      standardGuidance(input.standard, input.action),
+      `Student content:\n${topicForPrompt}`,
+    ].join('\n');
 
     const model = this.config.GROQ_MODEL_ID || 'qwen/qwen3.8-27b';
     const messages: Array<{ role: 'system' | 'user' | 'assistant'; content: string }> = [
       { role: 'system', content: EDUCATIONAL_SYSTEM_PROMPT },
-      {
-        role: 'user',
-        content: [
-          `Target standard: ${input.standard}`,
-          `Target language: ${input.language}`,
-          `Input type: ${input.inputType ?? 'text'}`,
-          standardGuidance(input.standard, input.action),
-          `Student content:\n${topicForGroq}`,
-        ].join('\n'),
-      },
+      { role: 'user', content: userPrompt },
     ];
 
-    let lastError: string;
-    for (let attempt = 0; attempt < 2; attempt++) {
-      signal?.throwIfAborted();
-      const rawText = await this.callGroq(model, messages, signal);
-      try {
-        const parsed = parseModelJson(rawText);
-        mapAlternativeStatus(parsed);
-        if (parsed && typeof parsed === 'object') {
-          const obj = parsed as Record<string, unknown>;
-          if (!obj.status && obj.topic && Array.isArray(obj.sections)) obj.status = 'ok';
-          if ('standard' in obj) obj.standard = Number(obj.standard);
-          if (typeof obj.topic === 'string' && obj.topic.length > 120) obj.topic = obj.topic.slice(0, 120);
-          if (extractedText && (!obj.extractedText || typeof obj.extractedText !== 'string')) {
-            obj.extractedText = extractedText.slice(0, 500);
-          }
-          if (typeof obj.extractedText === 'string' && obj.extractedText.length > 500) {
-            obj.extractedText = obj.extractedText.slice(0, 500);
-          }
-          if (typeof obj.example === 'string' && obj.example.length > 1500) {
-            obj.example = obj.example.slice(0, 1500);
-          }
-          if (typeof obj.speechText === 'string' && obj.speechText.length > 12000) {
-            obj.speechText = obj.speechText.slice(0, 12000);
-          }
-          if (Array.isArray(obj.recap)) {
-            obj.recap = obj.recap.slice(0, 5).map(r => (typeof r === 'string' ? r.slice(0, 500) : r));
-          }
-          if (Array.isArray(obj.sections)) {
-            obj.sections = obj.sections.slice(0, 6);
-          }
-        }
-        const validated = LessonContract.safeParse(parsed);
-        if (validated.success && validated.data.standard === input.standard && validated.data.language === input.language) {
-          return validated.data;
-        }
-        lastError = validated.success
-          ? `Expected standard=${input.standard} and language=${input.language}`
-          : validated.error.issues.map(i => `${i.path.join('.')}: ${i.message}`).join('; ');
-      } catch (err) {
-        if (err instanceof ApiError) throw err;
-        lastError = err instanceof Error ? err.message : 'invalid_json';
+    try {
+      let lastError: string;
+      for (let attempt = 0; attempt < 2; attempt++) {
+        signal?.throwIfAborted();
+        const rawText = await this.callGroq(model, messages, signal);
+        const result = this.validateOrError(rawText, input, extractedText);
+        if (result.lesson) return result.lesson;
+        lastError = result.error;
+        messages.push(
+          { role: 'assistant', content: rawText.slice(0, 4000) },
+          {
+            role: 'user',
+            content: `Fix your JSON to satisfy the exact schema (${lastError}). Ensure standard=${input.standard}, language="${input.language}", exactly 3 quiz questions q1..q3 with varied correctOptionId values, and return ONLY valid JSON.`,
+          },
+        );
       }
-      messages.push(
-        { role: 'assistant', content: rawText.slice(0, 4000) },
-        {
-          role: 'user',
-          content: `Fix your JSON to satisfy the exact schema (${lastError}). Ensure standard=${input.standard}, language="${input.language}", exactly 3 quiz questions q1..q3 with varied correctOptionId values, and return ONLY valid JSON.`,
-        },
-      );
+      throw new ApiError(503, 'invalid_provider_output', true);
+    } catch (err) {
+      const canFallback =
+        this.config.GEMINI_API_KEY &&
+        err instanceof ApiError &&
+        (err.code === 'provider_rate_limited' || err.code === 'provider_unavailable' || err.code === 'invalid_provider_output');
+      if (!canFallback) throw err;
+      return this.generateWithGeminiFallback(userPrompt, input, extractedText, signal);
     }
+  }
 
-    throw new ApiError(503, 'invalid_provider_output', true);
+  private validateOrError(
+    rawText: string,
+    input: GenerationInput,
+    extractedText: string,
+  ): { lesson: LessonContent; error?: never } | { lesson?: never; error: string } {
+    try {
+      const parsed = parseModelJson(rawText);
+      mapAlternativeStatus(parsed);
+      if (parsed && typeof parsed === 'object') {
+        const obj = parsed as Record<string, unknown>;
+        if (!obj.status && obj.topic && Array.isArray(obj.sections)) obj.status = 'ok';
+        if ('standard' in obj) obj.standard = Number(obj.standard);
+        if (typeof obj.topic === 'string' && obj.topic.length > 120) obj.topic = obj.topic.slice(0, 120);
+        if (extractedText && (!obj.extractedText || typeof obj.extractedText !== 'string')) {
+          obj.extractedText = extractedText.slice(0, 500);
+        }
+        if (typeof obj.extractedText === 'string' && obj.extractedText.length > 500) {
+          obj.extractedText = obj.extractedText.slice(0, 500);
+        }
+        if (typeof obj.example === 'string' && obj.example.length > 1500) {
+          obj.example = obj.example.slice(0, 1500);
+        }
+        if (typeof obj.speechText === 'string' && obj.speechText.length > 12000) {
+          obj.speechText = obj.speechText.slice(0, 12000);
+        }
+        if (Array.isArray(obj.recap)) {
+          obj.recap = obj.recap.slice(0, 5).map(r => (typeof r === 'string' ? r.slice(0, 500) : r));
+        }
+        if (Array.isArray(obj.sections)) {
+          obj.sections = obj.sections.slice(0, 6);
+        }
+      }
+      const validated = LessonContract.safeParse(parsed);
+      if (validated.success && validated.data.standard === input.standard && validated.data.language === input.language) {
+        return { lesson: validated.data };
+      }
+      return {
+        error: validated.success
+          ? `Expected standard=${input.standard} and language=${input.language}`
+          : validated.error.issues.map(i => `${i.path.join('.')}: ${i.message}`).join('; '),
+      };
+    } catch (err) {
+      if (err instanceof ApiError) throw err;
+      return { error: err instanceof Error ? err.message : 'invalid_json' };
+    }
   }
 
   private async callGroq(
@@ -332,7 +351,7 @@ export class GroqLessonProvider implements EducationProvider {
           messages,
           response_format: { type: 'json_object' },
           temperature: 0.4,
-          max_tokens: 4096,
+          max_tokens: 3200,
         }),
         signal: combineSignal(signal, 40000),
       });
@@ -350,6 +369,52 @@ export class GroqLessonProvider implements EducationProvider {
     const text = data.choices?.[0]?.message?.content ?? '';
     if (!text.trim()) throw new ApiError(503, 'invalid_provider_output', true);
     return text;
+  }
+
+  private async generateWithGeminiFallback(
+    userPrompt: string,
+    input: GenerationInput,
+    extractedText: string,
+    signal?: AbortSignal,
+  ): Promise<LessonContent> {
+    const model = this.config?.GEMINI_MODEL_ID || 'gemini-3.5-flash-lite';
+    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
+    let response: Response;
+    try {
+      response = await fetch(endpoint, {
+        method: 'POST',
+        headers: {
+          'content-type': 'application/json',
+          'x-goog-api-key': this.config!.GEMINI_API_KEY,
+        },
+        body: JSON.stringify({
+          systemInstruction: { parts: [{ text: EDUCATIONAL_SYSTEM_PROMPT }] },
+          contents: [{ role: 'user', parts: [{ text: userPrompt }] }],
+          generationConfig: {
+            responseMimeType: 'application/json',
+            temperature: 0.4,
+            maxOutputTokens: 3200,
+          },
+        }),
+        signal: combineSignal(signal, 40000),
+      });
+    } catch (err) {
+      if (signal?.aborted) throw err;
+      throw new ApiError(503, 'provider_unavailable', true);
+    }
+
+    if (response.status === 429) throw new ApiError(429, 'provider_rate_limited', true, 15);
+    if (!response.ok) throw new ApiError(503, 'provider_unavailable', response.status >= 500);
+
+    const data = (await response.json()) as {
+      candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>;
+    };
+    const rawText = data.candidates?.[0]?.content?.parts?.map(p => p.text ?? '').join('') ?? '';
+    if (!rawText.trim()) throw new ApiError(503, 'invalid_provider_output', true);
+
+    const result = this.validateOrError(rawText, input, extractedText);
+    if (result.lesson) return result.lesson;
+    throw new ApiError(503, 'invalid_provider_output', true);
   }
 }
 

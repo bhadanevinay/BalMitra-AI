@@ -204,7 +204,7 @@ export class LearningService {
         }
         if (lease && lease.until > now) throw new ApiError(429, 'generation_in_progress', true, Math.ceil((lease.until - now) / 1000));
         if (pb?.lastAt && now - pb.lastAt < 10000) throw new ApiError(429, 'cooldown', true, Math.ceil((10000 - now + pb.lastAt) / 1000));
-        if ((pb?.count ?? 0) >= 5 || (ub?.count ?? 0) >= 10 || (input.inputType === 'image' && (pb?.images ?? 0) >= 3)) {
+        if ((pb?.count ?? 0) >= this.config.DAILY_PROFILE_LIMIT || (ub?.count ?? 0) >= this.config.DAILY_PARENT_LIMIT || (input.inputType === 'image' && (pb?.images ?? 0) >= this.config.DAILY_IMAGE_LIMIT)) {
           throw new ApiError(429, 'daily_limit', false, Math.ceil((Date.parse(`${day}T00:00:00Z`) + DAY - now) / 1000));
         }
         if (isLiveAi) {
@@ -233,10 +233,8 @@ export class LearningService {
         return l;
       }
 
-      let attempted = false;
       try {
         signal?.throwIfAborted();
-        attempted = true;
         await this.store.atomic(async tx => {
           const r = await tx.get(reqPath);
           tx.set(reqPath, { ...r, status: 'attempted', attemptedAt: this.now() });
@@ -284,15 +282,13 @@ export class LearningService {
       } catch (e) {
         await this.store.atomic(async tx => {
           const [r, pb, ub, global] = await Promise.all([reqPath, profileBucket, parentBucket, globalPath].map(k => tx.get(k)));
-          if (!attempted) {
-            tx.set(profileBucket, {
-              ...pb,
-              count: Math.max(0, (pb?.count ?? 1) - 1),
-              images: Math.max(0, (pb?.images ?? 0) - (input.inputType === 'image' ? 1 : 0)),
-            });
-            tx.set(parentBucket, { ...ub, count: Math.max(0, (ub?.count ?? 1) - 1) });
-            tx.set(globalPath, { ...global, count: Math.max(0, (global?.count ?? 1) - 1) });
-          }
+          tx.set(profileBucket, {
+            ...pb,
+            count: Math.max(0, (pb?.count ?? 1) - 1),
+            images: Math.max(0, (pb?.images ?? 0) - (input.inputType === 'image' ? 1 : 0)),
+          });
+          tx.set(parentBucket, { ...ub, count: Math.max(0, (ub?.count ?? 1) - 1) });
+          tx.set(globalPath, { ...global, count: Math.max(0, (global?.count ?? 1) - 1) });
           tx.set(reqPath, { ...r, status: 'failed' });
           tx.delete(leasePath);
         });
@@ -435,8 +431,8 @@ export class LearningService {
       [`${i.uid}:${profileId}:${day}`, `${i.uid}:${day}`].map(k => this.store.get(`usage/${hash(k)}`)),
     );
     return {
-      remaining: Math.max(0, Math.min(5 - (pb?.count ?? 0), 10 - (ub?.count ?? 0))),
-      imageRemaining: Math.max(0, 3 - (pb?.images ?? 0)),
+      remaining: Math.max(0, Math.min(this.config.DAILY_PROFILE_LIMIT - (pb?.count ?? 0), this.config.DAILY_PARENT_LIMIT - (ub?.count ?? 0))),
+      imageRemaining: Math.max(0, this.config.DAILY_IMAGE_LIMIT - (pb?.images ?? 0)),
       resetsAt: Date.parse(`${day}T00:00:00Z`) + DAY,
     };
   }

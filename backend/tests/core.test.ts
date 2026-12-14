@@ -17,7 +17,13 @@ import {
 import { LearningService, type Identity } from '../src/service.js';
 import { LessonContract, scoreQuiz, validateInputTopic, validateTopic } from '../src/contracts.js';
 
-const config = Env.parse({ DEMO_MODE: 'true', DEMO_SESSION_SECRET: 'synthetic-tests-only-not-a-real-secret' });
+const config = Env.parse({
+  DEMO_MODE: 'true',
+  DEMO_SESSION_SECRET: 'synthetic-tests-only-not-a-real-secret',
+  DAILY_PROFILE_LIMIT: '5',
+  DAILY_PARENT_LIMIT: '10',
+  DAILY_IMAGE_LIMIT: '3',
+});
 let store: DemoStore, service: LearningService, clock: number, identity: Identity, profile: any;
 
 beforeEach(async () => {
@@ -178,6 +184,52 @@ describe('live Gemini OCR + Groq + ElevenLabs + Supabase integration (mocked net
     const nar2 = await liveService.narrateLesson(user, p.id, lesson.id);
     expect(nar2).toMatchObject({ source: 'remote', cached: true });
     expect(fetchMock.mock.calls.filter(c => String(c[0]).includes('elevenlabs.io'))).toHaveLength(2);
+  });
+
+  it('falls back to Gemini on Groq 429 and refunds quota when provider fails', async () => {
+    const liveCfg = loadConfig({
+      AI_PROVIDER_ENABLED: 'true',
+      GROQ_API_KEY: 'groq-test',
+      GEMINI_API_KEY: 'gk-test',
+    });
+    const fallbackLesson = {
+      status: 'ok',
+      topic: 'Fractions',
+      subject: 'math',
+      language: 'en',
+      standard: 5,
+      extractedText: '',
+      sections: [{ heading: 'Parts of a whole', body: 'A fraction represents part of a whole.' }],
+      example: 'Half of a roti.',
+      recap: ['Numerator over denominator'],
+      speechText: 'A fraction represents a part of a whole.',
+      quiz: [
+        { id: 'q1', question: 'Top number?', options: [{ id: 'a', text: 'Numerator' }, { id: 'b', text: 'Sum' }, { id: 'c', text: 'Zero' }], correctOptionId: 'a', feedback: 'Numerator.' },
+        { id: 'q2', question: 'Bottom number?', options: [{ id: 'a', text: 'Factor' }, { id: 'b', text: 'Denominator' }, { id: 'c', text: 'Base' }], correctOptionId: 'b', feedback: 'Denominator.' },
+        { id: 'q3', question: 'Half is?', options: [{ id: 'a', text: '1/3' }, { id: 'b', text: '1/4' }, { id: 'c', text: '1/2' }], correctOptionId: 'c', feedback: 'One half is 1/2.' },
+      ],
+    };
+    let failAll = false;
+    vi.stubGlobal('fetch', vi.fn().mockImplementation((url: string) => {
+      if (failAll) return Promise.resolve(new Response('', { status: 429 }));
+      if (url.includes('api.groq.com/')) return Promise.resolve(new Response('', { status: 429 }));
+      if (url.includes('generativelanguage.googleapis.com/')) {
+        return Promise.resolve(new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: JSON.stringify(fallbackLesson) }] } }] }), { status: 200 }));
+      }
+      return Promise.reject(new Error(`Unexpected URL: ${url}`));
+    }));
+
+    const liveService = new LearningService(store, liveCfg, new GroqLessonProvider(liveCfg, new GeminiOcrAdapter(liveCfg)), () => clock);
+    const user: Identity = { uid: 'firebase-uid-2', demo: false, authTime: clock / 1000 };
+    const p = await liveService.createProfile(user, { nickname: 'Rohan', standard: 5, language: 'en', avatar: 'fox' });
+
+    const lesson = await liveService.generate(user, { profileId: p.id, text: 'Fractions', inputType: 'text', action: 'explain' }, randomUUID());
+    expect(lesson.content.topic).toBe('Fractions');
+    expect((await liveService.usage(user, p.id)).remaining).toBe(24);
+
+    failAll = true;
+    await expect(liveService.generate(user, { profileId: p.id, text: 'Gravity', inputType: 'text', action: 'explain' }, randomUUID())).rejects.toMatchObject({ status: 429 });
+    expect((await liveService.usage(user, p.id)).remaining).toBe(24);
   });
 });
 

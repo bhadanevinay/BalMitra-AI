@@ -52,6 +52,12 @@ services:
         value: "true"
       - key: DAILY_GLOBAL_AI_LIMIT
         value: "200"
+      - key: DAILY_PROFILE_LIMIT
+        value: "25"
+      - key: DAILY_PARENT_LIMIT
+        value: "50"
+      - key: DAILY_IMAGE_LIMIT
+        value: "15"
       - key: MONTHLY_TTS_CREDIT_LIMIT
         value: "100000"
       - key: RETENTION_DAYS

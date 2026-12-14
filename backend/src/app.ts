@@ -44,9 +44,9 @@ export function createApp(config: Config, service: LearningService, verify: Veri
       remoteTtsEnabled: config.REMOTE_TTS_ENABLED,
       ttsModel: config.REMOTE_TTS_ENABLED ? config.ELEVENLABS_MODEL_ID : null,
       limits: {
-        dailyLessons: 5,
-        dailyImages: 3,
-        parentDailyLessons: 10,
+        dailyLessons: config.DAILY_PROFILE_LIMIT,
+        dailyImages: config.DAILY_IMAGE_LIMIT,
+        parentDailyLessons: config.DAILY_PARENT_LIMIT,
         profiles: config.MAX_PROFILES,
         retentionDays: config.RETENTION_DAYS,
         textCharacters: 500,
