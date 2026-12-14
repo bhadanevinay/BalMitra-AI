@@ -84,7 +84,7 @@
     <string name="saving">Saving to your learning shelf</string>
     <string name="cancel">Cancel</string>
     <string name="camera_title">A closer look at one idea</string>
-    <string name="camera_instruction">Frame one concept cleanly. Crop out unrelated text.</string>
+    <string name="camera_instruction">Frame one concept cleanly. On-device OCR will read the text for you.</string>
     <string name="camera_permission">Camera access lets you capture one concept. Photos stay in a temporary private cache and are deleted after use.</string>
     <string name="enable_camera">Allow camera</string>
     <string name="permission_denied">Permission was not granted. You can still choose a photo or type a topic.</string>
@@ -96,11 +96,15 @@
     <string name="retake">Retake</string>
     <string name="flash">Toggle flash</string>
     <string name="image_error">This photo is unreadable, too large or too blurry. Choose a clear image of one concept.</string>
+    <string name="scan_photo">Read text from photo</string>
+    <string name="ocr_extracted_label">Detected text · tap to edit before generating</string>
+    <string name="no_text_in_photo">No readable text was found in this photo. Crop closer or try clearer lighting.</string>
     <string name="use_preview">Explain this photo</string>
     <string name="voice_title">Let curiosity speak</string>
     <string name="voice_instruction">Tap to talk. Review and edit your words before continuing.</string>
     <string name="start_recording">Start speaking</string>
     <string name="stop_recording">Stop listening</string>
+    <string name="use_voice_popup">Use Google voice popup</string>
     <string name="listening">Listening · up to 30 seconds</string>
     <string name="voice_unavailable">Speech recognition is unavailable on this device. Please type your topic.</string>
     <string name="voice_failed">I couldn’t hear that clearly. Try again or type a topic.</string>

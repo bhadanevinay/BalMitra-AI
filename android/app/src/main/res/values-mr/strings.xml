@@ -84,7 +84,7 @@
     <string name="saving">ज्ञानकप्प्यात जतन करत आहे</string>
     <string name="cancel">रद्द करा</string>
     <string name="camera_title">एका कल्पनेला जवळून पाहा</string>
-    <string name="camera_instruction">एक संकल्पना स्वच्छ चौकटीत ठेवा आणि इतर मजकूर क्रॉप करा.</string>
+    <string name="camera_instruction">एक संकल्पना स्वच्छ चौकटीत ठेवा. ऑन-डिव्हाइस OCR त्यातील मजकूर वाचेल.</string>
     <string name="camera_permission">कॅमेरा परवानगीने एका संकल्पनेचा फोटो घेता येतो. फोटो तात्पुरत्या खासगी साठ्यात राहतो आणि वापरानंतर हटतो.</string>
     <string name="enable_camera">कॅमेऱ्याला परवानगी द्या</string>
     <string name="permission_denied">परवानगी मिळाली नाही. गॅलरीतून फोटो निवडा किंवा विषय लिहा.</string>
@@ -96,11 +96,15 @@
     <string name="retake">पुन्हा घ्या</string>
     <string name="flash">फ्लॅश बदला</string>
     <string name="image_error">फोटो वाचता येत नाही, खूप मोठा किंवा धूसर आहे. एका संकल्पनेचा स्पष्ट फोटो निवडा.</string>
+    <string name="scan_photo">फोटोतून मजकूर वाचा</string>
+    <string name="ocr_extracted_label">वाचलेला मजकूर · धडा तयार करण्यापूर्वी बदलू शकता</string>
+    <string name="no_text_in_photo">या फोटोत वाचता येणारा मजकूर सापडला नाही. जवळून क्रॉप करा किंवा चांगल्या प्रकाशात घ्या.</string>
     <string name="use_preview">हा फोटो समजावून सांगा</string>
     <string name="voice_title">उत्सुकतेला बोलू द्या</string>
     <string name="voice_instruction">बोलण्यासाठी दाबा. पुढे जाण्याआधी तुमचे शब्द तपासा आणि बदला.</string>
     <string name="start_recording">बोलायला सुरुवात करा</string>
     <string name="stop_recording">ऐकणे थांबवा</string>
+    <string name="use_voice_popup">Google व्हॉइस पॉपअप वापरा</string>
     <string name="listening">ऐकत आहे · जास्तीत जास्त ३० सेकंद</string>
     <string name="voice_unavailable">या उपकरणावर वाणी ओळख उपलब्ध नाही. कृपया विषय लिहा.</string>
     <string name="voice_failed">स्पष्ट ऐकू आले नाही. पुन्हा प्रयत्न करा किंवा विषय लिहा.</string>

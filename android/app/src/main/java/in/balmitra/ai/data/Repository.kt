@@ -156,15 +156,16 @@ class Repository(val context: Context, private val backend: BackendClient? = nul
     ): LessonEntity = generationLock.withLock {
         val client = backend ?: return@withLock generate(profileId, text, inputType, action, stage)
         stage("validating")
-        if (imageBytes == null && !LearningPolicy.safeTopic(text)) throw LocalFailure("invalid_topic")
+        val cleanText = if (inputType == "image") text.replace(Regex("[\\r\\n;]+"), " ").trim() else text.trim()
+        if (imageBytes == null && !LearningPolicy.safeTopic(cleanText)) throw LocalFailure("invalid_topic")
         stage("loading_content")
         val idempotency = UUID.randomUUID().toString()
         val raw = if (imageBytes != null) {
-            client.postImage("lessons", profileId, action, text, imageBytes, idempotency)
+            client.postImage("lessons", profileId, action, cleanText, imageBytes, idempotency)
         } else {
             client.postJson(
                 "lessons",
-                mapOf("profileId" to profileId, "text" to text.trim(), "inputType" to inputType, "action" to action),
+                mapOf("profileId" to profileId, "text" to cleanText, "inputType" to inputType, "action" to action),
                 idempotency,
             )
         }

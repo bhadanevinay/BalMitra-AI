@@ -1,9 +1,11 @@
 package `in`.balmitra.ai.ui
 
 import android.Manifest
+import android.app.Activity
 import android.content.pm.PackageManager
 import android.graphics.Bitmap
 import android.net.Uri
+import android.speech.RecognizerIntent
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.PickVisualMediaRequest
 import androidx.activity.result.contract.ActivityResultContracts
@@ -37,9 +39,7 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 import `in`.balmitra.ai.AppState
 import `in`.balmitra.ai.R
 import `in`.balmitra.ai.media.*
-import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.withContext
 import java.io.File
 import java.util.UUID
 
@@ -50,9 +50,50 @@ fun VoiceScreen(state: AppState, back: () -> Unit, submit: (String) -> Unit) {
     var listening by remember { mutableStateOf(false) }
     var error by remember { mutableStateOf(false) }
     var permissionInfo by remember { mutableStateOf(false) }
-    val speech = remember { OfflineSpeech(context, { transcript = it }, { listening = it }, { error = true }) }
-    val lifecycle = LocalLifecycleOwner.current.lifecycle
     val language = state.profile?.language ?: state.language
+
+    val voicePopupLauncher = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
+        if (result.resultCode == Activity.RESULT_OK) {
+            val spoken = result.data?.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS)?.firstOrNull().orEmpty()
+            if (spoken.isNotBlank()) {
+                transcript = spoken.take(500)
+                error = false
+            } else {
+                error = true
+            }
+        }
+    }
+
+    val speech = remember {
+        OfflineSpeech(
+            context,
+            onText = {
+                transcript = it
+                error = false
+            },
+            onListening = { listening = it },
+            onError = { error = true },
+            onFallbackIntent = {
+                error = false
+                runCatching {
+                    voicePopupLauncher.launch(
+                        android.content.Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH)
+                            .putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
+                            .putExtra(
+                                RecognizerIntent.EXTRA_LANGUAGE,
+                                when (language) {
+                                    "hi" -> "hi-IN"
+                                    "mr" -> "mr-IN"
+                                    else -> "en-IN"
+                                },
+                            ),
+                    )
+                }.onFailure { error = true }
+            },
+        )
+    }
+
+    val lifecycle = LocalLifecycleOwner.current.lifecycle
     val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
         if (granted) speech.start(language) else error = true
     }
@@ -64,9 +105,10 @@ fun VoiceScreen(state: AppState, back: () -> Unit, submit: (String) -> Unit) {
             speech.cancel()
         }
     }
+
     PageColumn {
         PageTitle(stringResource(R.string.voice_title), stringResource(R.string.voice_instruction), back)
-        Art("microphone", Modifier.size(190.dp).align(Alignment.CenterHorizontally))
+        Art("microphone", Modifier.size(180.dp).align(Alignment.CenterHorizontally))
         if (speech.available()) {
             PrimaryButton(
                 stringResource(if (listening) R.string.stop_recording else R.string.start_recording),
@@ -84,6 +126,18 @@ fun VoiceScreen(state: AppState, back: () -> Unit, submit: (String) -> Unit) {
                 },
                 icon = if (listening) Icons.Rounded.Stop else Icons.Rounded.Mic,
             )
+            OutlinedButton(
+                {
+                    speech.cancel()
+                    error = false
+                    runCatching { voicePopupLauncher.launch(speech.recognitionIntent(language)) }.onFailure { error = true }
+                },
+                Modifier.fillMaxWidth().defaultMinSize(minHeight = 48.dp),
+            ) {
+                Icon(Icons.Rounded.GraphicEq, null)
+                Spacer(Modifier.width(8.dp))
+                Text(stringResource(R.string.use_voice_popup))
+            }
         } else {
             Text(stringResource(R.string.voice_unavailable), color = Muted)
         }
@@ -126,14 +180,18 @@ fun VoiceScreen(state: AppState, back: () -> Unit, submit: (String) -> Unit) {
 }
 
 @Composable
-fun CameraScreen(back: () -> Unit, submit: (ByteArray) -> Unit) {
+fun CameraScreen(state: AppState, back: () -> Unit, submitOcrText: (String) -> Unit) {
     val context = LocalContext.current
     val owner = LocalLifecycleOwner.current
     val scope = rememberCoroutineScope()
+    val language = state.profile?.language ?: state.language
     var permission by remember { mutableStateOf(ContextCompat.checkSelfPermission(context, Manifest.permission.CAMERA) == PackageManager.PERMISSION_GRANTED) }
     var denied by remember { mutableStateOf(false) }
     var error by remember { mutableStateOf(false) }
+    var noTextError by remember { mutableStateOf(false) }
     var bitmap by remember { mutableStateOf<Bitmap?>(null) }
+    var ocrText by remember { mutableStateOf("") }
+    var ocrReady by remember { mutableStateOf(false) }
     var loading by remember { mutableStateOf(false) }
     var flash by remember { mutableStateOf(false) }
     var camera by remember { mutableStateOf<Camera?>(null) }
@@ -142,6 +200,7 @@ fun CameraScreen(back: () -> Unit, submit: (ByteArray) -> Unit) {
     val provider = remember { ProcessCameraProvider.getInstance(context) }
     var activeProvider by remember { mutableStateOf<ProcessCameraProvider?>(null) }
     var crop by remember { mutableStateOf(Rect(.04f, .04f, .96f, .96f)) }
+
     val launcher = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) {
         permission = it
         denied = !it
@@ -149,6 +208,9 @@ fun CameraScreen(back: () -> Unit, submit: (ByteArray) -> Unit) {
     fun read(uri: Uri, temp: File? = null) {
         loading = true
         error = false
+        noTextError = false
+        ocrReady = false
+        ocrText = ""
         scope.launch {
             try {
                 bitmap = ImageTools.read(context, uri)
@@ -172,58 +234,89 @@ fun CameraScreen(back: () -> Unit, submit: (ByteArray) -> Unit) {
     PageColumn {
         PageTitle(stringResource(R.string.camera_title), stringResource(R.string.camera_instruction), back)
         if (bitmap != null) {
-            Text(stringResource(R.string.crop_help), color = Muted)
-            CropPreview(bitmap!!, crop) { crop = it }
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                OutlinedButton(
-                    { bitmap = ImageTools.rotate(bitmap!!); crop = Rect(.04f, .04f, .96f, .96f) },
-                    Modifier.weight(1f).defaultMinSize(minHeight = 48.dp),
-                ) {
-                    Icon(Icons.Rounded.Rotate90DegreesCcw, null)
-                    Spacer(Modifier.width(6.dp))
-                    Text(stringResource(R.string.rotate))
+            if (!ocrReady) {
+                Text(stringResource(R.string.crop_help), color = Muted)
+                CropPreview(bitmap!!, crop) { crop = it }
+                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    OutlinedButton(
+                        { bitmap = ImageTools.rotate(bitmap!!); crop = Rect(.04f, .04f, .96f, .96f) },
+                        Modifier.weight(1f).defaultMinSize(minHeight = 48.dp),
+                    ) {
+                        Icon(Icons.Rounded.Rotate90DegreesCcw, null)
+                        Spacer(Modifier.width(6.dp))
+                        Text(stringResource(R.string.rotate))
+                    }
+                    OutlinedButton(
+                        {
+                            val b = bitmap!!
+                            val x = (crop.left * b.width).toInt().coerceIn(0, b.width - 1)
+                            val y = (crop.top * b.height).toInt().coerceIn(0, b.height - 1)
+                            bitmap = Bitmap.createBitmap(
+                                b,
+                                x,
+                                y,
+                                ((crop.width * b.width).toInt()).coerceIn(1, b.width - x),
+                                ((crop.height * b.height).toInt()).coerceIn(1, b.height - y),
+                            )
+                            crop = Rect(0f, 0f, 1f, 1f)
+                        },
+                        Modifier.weight(1f).defaultMinSize(minHeight = 48.dp),
+                    ) {
+                        Icon(Icons.Rounded.Crop, null)
+                        Spacer(Modifier.width(6.dp))
+                        Text(stringResource(R.string.crop))
+                    }
                 }
-                OutlinedButton(
+                PrimaryButton(
+                    stringResource(R.string.scan_photo),
                     {
                         val b = bitmap!!
-                        val x = (crop.left * b.width).toInt().coerceIn(0, b.width - 1)
-                        val y = (crop.top * b.height).toInt().coerceIn(0, b.height - 1)
-                        bitmap = Bitmap.createBitmap(
-                            b,
-                            x,
-                            y,
-                            ((crop.width * b.width).toInt()).coerceIn(1, b.width - x),
-                            ((crop.height * b.height).toInt()).coerceIn(1, b.height - y),
-                        )
-                        crop = Rect(0f, 0f, 1f, 1f)
-                    },
-                    Modifier.weight(1f).defaultMinSize(minHeight = 48.dp),
-                ) {
-                    Icon(Icons.Rounded.Crop, null)
-                    Spacer(Modifier.width(6.dp))
-                    Text(stringResource(R.string.crop))
-                }
-            }
-            PrimaryButton(
-                stringResource(R.string.use_preview),
-                {
-                    val b = bitmap!!
-                    loading = true
-                    scope.launch {
-                        try {
-                            val bytes = withContext(Dispatchers.IO) { ImageTools.export(b) }
-                            bitmap = null
-                            activeProvider?.unbindAll()
-                            submit(bytes)
-                        } catch (_: Exception) {
-                            error = true
-                        } finally {
-                            loading = false
+                        loading = true
+                        error = false
+                        noTextError = false
+                        scope.launch {
+                            try {
+                                val text = OcrTools.recognize(b, language)
+                                if (text.isBlank()) {
+                                    noTextError = true
+                                } else {
+                                    ocrText = text
+                                    ocrReady = true
+                                }
+                            } catch (_: Exception) {
+                                error = true
+                            } finally {
+                                loading = false
+                            }
                         }
-                    }
-                },
-            )
-            TextButton({ bitmap = null; error = false }, Modifier.fillMaxWidth()) { Text(stringResource(R.string.retake)) }
+                    },
+                    enabled = !loading,
+                )
+            } else {
+                OutlinedTextField(
+                    ocrText,
+                    { if (it.length <= 500) ocrText = it },
+                    Modifier.fillMaxWidth(),
+                    label = { Text(stringResource(R.string.ocr_extracted_label)) },
+                    minLines = 4,
+                    maxLines = 10,
+                    shape = RoundedCornerShape(20.dp),
+                    supportingText = { Text(stringResource(R.string.characters, ocrText.length)) },
+                )
+                PrimaryButton(
+                    stringResource(R.string.open_lesson),
+                    {
+                        activeProvider?.unbindAll()
+                        bitmap = null
+                        submitOcrText(ocrText)
+                    },
+                    enabled = ocrText.isNotBlank() && !loading,
+                )
+            }
+            TextButton(
+                { bitmap = null; ocrReady = false; ocrText = ""; error = false; noTextError = false },
+                Modifier.fillMaxWidth(),
+            ) { Text(stringResource(R.string.retake)) }
         } else if (permission && !unavailable) {
             Box(Modifier.fillMaxWidth().height(350.dp).clip(RoundedCornerShape(24.dp)).background(Ink)) {
                 AndroidView(
@@ -299,6 +392,7 @@ fun CameraScreen(back: () -> Unit, submit: (ByteArray) -> Unit) {
         }
         if (loading) LinearProgressIndicator(Modifier.fillMaxWidth(), color = Purple)
         if (denied) Text(stringResource(R.string.permission_denied), color = Muted)
+        if (noTextError) Text(stringResource(R.string.no_text_in_photo), color = MaterialTheme.colorScheme.error)
         if (error) Text(stringResource(R.string.image_error), color = MaterialTheme.colorScheme.error)
         OutlinedButton(
             { gallery.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)) },

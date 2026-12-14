@@ -93,6 +93,9 @@ export function validateTopic(s: string) {
 }
 
 export function validateInputTopic(s: string, inputType: 'text' | 'voice' | 'image') {
-  if (inputType === 'image' && !s.trim()) return '';
+  if (inputType === 'image') {
+    if (!s.trim()) return '';
+    return validateTopic(s.replace(/[\r\n;]+/g, ' '));
+  }
   return validateTopic(s);
 }

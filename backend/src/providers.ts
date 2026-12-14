@@ -269,12 +269,26 @@ export class GroqLessonProvider implements EducationProvider {
         mapAlternativeStatus(parsed);
         if (parsed && typeof parsed === 'object') {
           const obj = parsed as Record<string, unknown>;
+          if (!obj.status && obj.topic && Array.isArray(obj.sections)) obj.status = 'ok';
           if ('standard' in obj) obj.standard = Number(obj.standard);
+          if (typeof obj.topic === 'string' && obj.topic.length > 120) obj.topic = obj.topic.slice(0, 120);
           if (extractedText && (!obj.extractedText || typeof obj.extractedText !== 'string')) {
             obj.extractedText = extractedText.slice(0, 500);
           }
           if (typeof obj.extractedText === 'string' && obj.extractedText.length > 500) {
             obj.extractedText = obj.extractedText.slice(0, 500);
+          }
+          if (typeof obj.example === 'string' && obj.example.length > 1500) {
+            obj.example = obj.example.slice(0, 1500);
+          }
+          if (typeof obj.speechText === 'string' && obj.speechText.length > 12000) {
+            obj.speechText = obj.speechText.slice(0, 12000);
+          }
+          if (Array.isArray(obj.recap)) {
+            obj.recap = obj.recap.slice(0, 5).map(r => (typeof r === 'string' ? r.slice(0, 500) : r));
+          }
+          if (Array.isArray(obj.sections)) {
+            obj.sections = obj.sections.slice(0, 6);
           }
         }
         const validated = LessonContract.safeParse(parsed);
@@ -318,9 +332,9 @@ export class GroqLessonProvider implements EducationProvider {
           messages,
           response_format: { type: 'json_object' },
           temperature: 0.4,
-          max_tokens: 3000,
+          max_tokens: 4096,
         }),
-        signal: combineSignal(signal, 25000),
+        signal: combineSignal(signal, 40000),
       });
     } catch (err) {
       if (signal?.aborted) throw err;

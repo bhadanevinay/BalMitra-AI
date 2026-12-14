@@ -121,9 +121,9 @@ class ParentAuth(context: Context) {
 class BackendClient(private val auth: ParentAuth) {
     private val gson = Gson()
     private val client = OkHttpClient.Builder()
-        .connectTimeout(15, TimeUnit.SECONDS)
-        .readTimeout(75, TimeUnit.SECONDS)
-        .callTimeout(90, TimeUnit.SECONDS)
+        .connectTimeout(20, TimeUnit.SECONDS)
+        .readTimeout(95, TimeUnit.SECONDS)
+        .callTimeout(110, TimeUnit.SECONDS)
         .retryOnConnectionFailure(false)
         .build()
 

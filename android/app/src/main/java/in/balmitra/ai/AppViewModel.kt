@@ -29,7 +29,8 @@ data class AppState(
     val profile get() = profiles.firstOrNull { it.id == selectedId } ?: profiles.firstOrNull()
     val myLessons
         get() = if (clockValid) {
-            lessons.filter { it.profileId == profile?.id && LearningPolicy.valid(it.createdAt, it.expiresAt, now) }
+            val refNow = maxOf(now, System.currentTimeMillis())
+            lessons.filter { it.profileId == profile?.id && LearningPolicy.valid(it.createdAt, it.expiresAt, refNow) }
         } else {
             emptyList()
         }
@@ -200,14 +201,29 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
         generation = viewModelScope.launch {
             try {
                 val l = repo.generateRemote(id, text, type, action) { s -> mutable.update { it.copy(stage = s) } }
-                mutable.update { it.copy(busy = false) }
-                refresh()
+                mutable.update {
+                    it.copy(
+                        busy = false,
+                        now = maxOf(System.currentTimeMillis(), l.createdAt),
+                        lessons = (listOf(l) + it.lessons).distinctBy { existing -> existing.id },
+                    )
+                }
+                refreshUsageOnly(id)
                 onDone(l.id)
             } catch (e: kotlinx.coroutines.CancellationException) {
                 mutable.update { it.copy(busy = false) }
                 throw e
             } catch (e: Exception) {
                 mutable.update { it.copy(busy = false, error = (e as? LocalFailure)?.key ?: "error_generic") }
+            }
+        }
+    }
+
+    private fun refreshUsageOnly(profileId: String) {
+        viewModelScope.launch {
+            runCatching {
+                val (rem, resets) = repo.fetchUsage(profileId)
+                mutable.update { it.copy(remaining = rem, resetsAt = resets) }
             }
         }
     }

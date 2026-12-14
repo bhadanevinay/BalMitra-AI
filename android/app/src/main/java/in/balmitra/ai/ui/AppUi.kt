@@ -187,8 +187,8 @@ fun BalMitraRoot(vm: AppViewModel, state: AppState, activity: Activity) {
                     }
                 }
                 composable("camera") {
-                    CameraScreen({ nav.popBackStack() }) { bytes ->
-                        vm.generateImage(bytes) { id -> nav.navigate("lesson/$id") { popUpTo("camera") { inclusive = true } } }
+                    CameraScreen(state, { nav.popBackStack() }) { ocrText ->
+                        vm.generate(ocrText, "image") { id -> nav.navigate("lesson/$id") { popUpTo("camera") { inclusive = true } } }
                     }
                 }
                 composable("lesson/{id}") { e ->
@@ -597,9 +597,25 @@ fun TextInputScreen(state: AppState, vm: AppViewModel, prefill: String, back: ()
 
 @Composable
 fun LessonScreen(id: String, state: AppState, vm: AppViewModel, back: () -> Unit, quiz: (String) -> Unit, follow: (String, String) -> Unit) {
+    var fallbackLesson by remember(id) { mutableStateOf<LessonEntity?>(null) }
+    var checkedDb by remember(id) { mutableStateOf(false) }
     val lesson = state.myLessons.firstOrNull { it.id == id }
+        ?: state.lessons.firstOrNull { it.id == id && it.expiresAt > System.currentTimeMillis() }
+        ?: fallbackLesson
     if (lesson == null) {
-        PageColumn { PageTitle(stringResource(R.string.lesson_expired), back = back) }
+        LaunchedEffect(id) {
+            fallbackLesson = vm.repo.dao.lesson(id)?.takeIf { it.expiresAt > System.currentTimeMillis() }
+            checkedDb = true
+        }
+        PageColumn {
+            if (!checkedDb) {
+                Box(Modifier.fillMaxWidth().padding(32.dp), contentAlignment = Alignment.Center) {
+                    CircularProgressIndicator(color = Purple)
+                }
+            } else {
+                PageTitle(stringResource(R.string.lesson_expired), back = back)
+            }
+        }
         return
     }
     val c = remember(lesson.content) { vm.repo.content(lesson) }
@@ -653,7 +669,7 @@ fun LessonScreen(id: String, state: AppState, vm: AppViewModel, back: () -> Unit
                         if (voice.playing) {
                             narration.pause()
                         } else if (narration.hasRemoteReady()) {
-                            narration.replay()
+                            narration.resumeRemote()
                         } else if (!loadingAudio) {
                             loadingAudio = true
                             vm.requestNarration(id) { url ->

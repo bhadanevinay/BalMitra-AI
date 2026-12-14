@@ -84,7 +84,7 @@
     <string name="saving">पढ़ाई संग्रह में सहेज रहे हैं</string>
     <string name="cancel">रद्द करें</string>
     <string name="camera_title">एक विचार को करीब से देखें</string>
-    <string name="camera_instruction">एक अवधारणा को स्पष्ट फ़्रेम करें और अतिरिक्त पाठ काटें।</string>
+    <string name="camera_instruction">एक अवधारणा को स्पष्ट फ़्रेम करें। ऑन-डिवाइस OCR इसका पाठ पढ़ लेगा।</string>
     <string name="camera_permission">कैमरा अनुमति से एक अवधारणा की तस्वीर ले सकते हैं। तस्वीर निजी अस्थायी कैश में रहेगी और उपयोग के बाद मिटेगी।</string>
     <string name="enable_camera">कैमरा अनुमति दें</string>
     <string name="permission_denied">अनुमति नहीं मिली। गैलरी से तस्वीर चुनें या विषय लिखें।</string>
@@ -96,11 +96,15 @@
     <string name="retake">फिर से लें</string>
     <string name="flash">फ़्लैश बदलें</string>
     <string name="image_error">तस्वीर अस्पष्ट, बहुत बड़ी या धुंधली है। एक अवधारणा की स्पष्ट तस्वीर चुनें।</string>
+    <string name="scan_photo">तस्वीर से पाठ पढ़ें</string>
+    <string name="ocr_extracted_label">पढ़ा गया पाठ · बनाने से पहले बदल सकते हैं</string>
+    <string name="no_text_in_photo">इस तस्वीर में पढ़ने योग्य पाठ नहीं मिला। पास से क्रॉप करें या साफ़ रोशनी में लें।</string>
     <string name="use_preview">इस तस्वीर को समझाएँ</string>
     <string name="voice_title">जिज्ञासा को बोलने दें</string>
     <string name="voice_instruction">बोलने के लिए दबाएँ। आगे बढ़ने से पहले अपने शब्द जाँचें और बदलें।</string>
     <string name="start_recording">बोलना शुरू करें</string>
     <string name="stop_recording">सुनना रोकें</string>
+    <string name="use_voice_popup">Google वॉयस पॉपअप खोलें</string>
     <string name="listening">सुन रहे हैं · अधिकतम 30 सेकंड</string>
     <string name="voice_unavailable">इस डिवाइस पर वाक् पहचान उपलब्ध नहीं है। कृपया विषय लिखें।</string>
     <string name="voice_failed">स्पष्ट सुनाई नहीं दिया। फिर कोशिश करें या विषय लिखें।</string>

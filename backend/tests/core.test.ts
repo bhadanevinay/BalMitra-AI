@@ -15,7 +15,7 @@ import {
   sanitizeImage,
 } from '../src/providers.js';
 import { LearningService, type Identity } from '../src/service.js';
-import { LessonContract, scoreQuiz, validateTopic } from '../src/contracts.js';
+import { LessonContract, scoreQuiz, validateInputTopic, validateTopic } from '../src/contracts.js';
 
 const config = Env.parse({ DEMO_MODE: 'true', DEMO_SESSION_SECRET: 'synthetic-tests-only-not-a-real-secret' });
 let store: DemoStore, service: LearningService, clock: number, identity: Identity, profile: any;
@@ -231,6 +231,9 @@ describe('authorization, validation and curriculum', () => {
     bad.quiz[2].correctOptionId = 'a';
     expect(LessonContract.safeParse(bad).success).toBe(false);
     expect(LessonContract.safeParse({ ...bad, language: 'xx' }).success).toBe(false);
+  });
+  it('allows multi-line OCR textbook excerpts for image input', () => {
+    expect(validateInputTopic('Line 1;\nLine 2\nLine 3\nLine 4', 'image')).toBe('line 1 line 2 line 3 line 4');
   });
   it('grades locally and persists actual progress without extending expiry', async () => {
     const l = await generate();
