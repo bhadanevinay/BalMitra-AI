@@ -11,7 +11,9 @@ import {
   ElevenLabsAdapter,
   GeminiOcrAdapter,
   GroqLessonProvider,
+  OCR_EDUCATIONAL_SYSTEM_PROMPT,
   PrivateAudioStorage,
+  precleanOcrText,
   sanitizeImage,
 } from '../src/providers.js';
 import { LearningService, type Identity } from '../src/service.js';
@@ -231,6 +233,121 @@ describe('live Gemini OCR + Groq + ElevenLabs + Supabase integration (mocked net
     await expect(liveService.generate(user, { profileId: p.id, text: 'Gravity', inputType: 'text', action: 'explain' }, randomUUID())).rejects.toMatchObject({ status: 429 });
     expect((await liveService.usage(user, p.id)).remaining).toBe(24);
   });
+
+  it('cleans noisy long OCR pages automatically without 500-char or daily image limits', async () => {
+    const liveCfg = loadConfig({
+      AI_PROVIDER_ENABLED: 'true',
+      GROQ_API_KEY: 'groq-test',
+      GEMINI_API_KEY: 'gk-test',
+      DAILY_IMAGE_LIMIT: '1',
+      DAILY_PROFILE_LIMIT: '25',
+    });
+    const ocrLesson = {
+      status: 'ok',
+      topic: 'Photosynthesis',
+      subject: 'science',
+      language: 'en',
+      standard: 7,
+      extractedText: 'should be hidden',
+      sections: [
+        { heading: 'What is Photosynthesis?', body: 'Plants make food in green leaves using sunlight, water, and carbon dioxide.' },
+        { heading: 'How It Works Step by Step', body: 'Chlorophyll absorbs sunlight while roots supply water and stomata take in carbon dioxide.' },
+        { heading: 'Why It Matters', body: 'It produces glucose for growth and releases oxygen that living beings breathe.' },
+      ],
+      example: 'A potted spinach plant placed on a bright balcony grows healthy green leaves because chlorophyll traps sunlight each morning.',
+      recap: ['Chlorophyll captures sunlight', 'Water and CO2 form glucose', 'Oxygen is released as a byproduct'],
+      speechText: 'Photosynthesis is how green plants make food using sunlight, water, and carbon dioxide while releasing oxygen.',
+      quiz: [
+        { id: 'q1', question: 'Which pigment traps light?', options: [{ id: 'a', text: 'Chlorophyll' }, { id: 'b', text: 'Hemoglobin' }, { id: 'c', text: 'Melanin' }], correctOptionId: 'a', feedback: 'Chlorophyll absorbs sunlight.' },
+        { id: 'q2', question: 'Which gas is taken in?', options: [{ id: 'a', text: 'Nitrogen' }, { id: 'b', text: 'Carbon dioxide' }, { id: 'c', text: 'Argon' }], correctOptionId: 'b', feedback: 'Leaves absorb carbon dioxide.' },
+        { id: 'q3', question: 'What is released?', options: [{ id: 'a', text: 'Methane' }, { id: 'b', text: 'Sulfur' }, { id: 'c', text: 'Oxygen' }], correctOptionId: 'c', feedback: 'Oxygen is released.' },
+      ],
+    };
+    let groqCalls = 0;
+    let capturedSystem = '';
+    vi.stubGlobal('fetch', vi.fn().mockImplementation((url: string, init?: RequestInit) => {
+      if (url.includes('api.groq.com/')) {
+        groqCalls++;
+        const payload = JSON.parse(String(init?.body ?? '{}'));
+        capturedSystem = payload.messages?.[0]?.content ?? '';
+        // First response simulates model returning multiple_topics; repair loop must recover instead of 422.
+        const reply = groqCalls === 1 ? { status: 'multiple_topics', reason: 'choose_one_topic' } : ocrLesson;
+        return Promise.resolve(new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify(reply) } }] }), { status: 200 }));
+      }
+      return Promise.reject(new Error(`Unexpected URL: ${url}`));
+    }));
+
+    const liveService = new LearningService(store, liveCfg, new GroqLessonProvider(liveCfg, new GeminiOcrAdapter(liveCfg)), () => clock);
+    const user: Identity = { uid: 'firebase-ocr-user', demo: false, authTime: clock / 1000 };
+    const p = await liveService.createProfile(user, { nickname: 'Diya', standard: 7, language: 'en', avatar: 'owl' });
+
+    const noisyLongOcr = [
+      'Page 42',
+      '---',
+      'Copyright https://ncert.example.org ISBN 9788174501234 contact@publisher.test',
+      ...Array.from({ length: 18 }, (_, n) => `Paragraph ${n + 1}: Plants use chlorophyll in green leaves to convert sunlight, water, and carbon dioxide into glucose; excess glucose becomes starch.`),
+      'Q.1 Define chlorophyll. Q.2 What is stomata?',
+    ].join('\n');
+
+    expect(precleanOcrText(noisyLongOcr)).not.toContain('Page 42');
+    const l1 = await liveService.generate(user, { profileId: p.id, text: noisyLongOcr, inputType: 'image', action: 'explain' }, randomUUID());
+    expect(capturedSystem).toBe(OCR_EDUCATIONAL_SYSTEM_PROMPT);
+    expect(groqCalls).toBe(2);
+    expect(l1.content.topic).toBe('Photosynthesis');
+    expect(l1.content.extractedText).toBe('');
+
+    clock += 15000;
+    groqCalls = 0;
+    const l2 = await liveService.generate(
+      user,
+      { profileId: p.id, text: `${noisyLongOcr}\nSecond scan note`, inputType: 'image', action: 'explain' },
+      randomUUID(),
+    );
+    expect(l2.content.topic).toBe('Photosynthesis');
+  });
+
+  it('routes massive OCR pages exceeding Groq TPM budget directly to Gemini without truncation', async () => {
+    const liveCfg = loadConfig({
+      AI_PROVIDER_ENABLED: 'true',
+      GROQ_API_KEY: 'groq-test',
+      GEMINI_API_KEY: 'gk-test',
+    });
+    const geminiLesson = {
+      status: 'ok',
+      topic: 'Human Digestive System',
+      subject: 'science',
+      language: 'mr',
+      standard: 8,
+      extractedText: 'should stay hidden',
+      sections: [
+        { heading: 'पचनसंस्था म्हणजे काय', body: 'अन्नाचे साध्या पोषक घटकांमध्ये रूपांतर करण्याची प्रक्रिया पचनसंस्था करते.' },
+        { heading: 'मुख्य टप्पे', body: 'तोंड, अन्ननलिका, जठर आणि लहान आतडे या अवयवांतून अन्न क्रमाक्रमाने पचवले जाते.' },
+      ],
+      example: 'भाकरी नीट चावून खाल्ल्यास लाळेतील एन्झाइम्समुळे पचनाची सुरुवात तोंडातच होते.',
+      recap: ['पचन तोंडापासून सुरू होते', 'जठरात आम्ल अन्न पचवते', 'लहान आतड्यात शोषण होते'],
+      speechText: 'पचनसंस्था अन्नाचे रूपांतर शरीरास उपयोगी पोषक घटकांमध्ये करते.',
+      quiz: [
+        { id: 'q1', question: 'पचन कुठे सुरू होते?', options: [{ id: 'a', text: 'तोंड' }, { id: 'b', text: 'जठर' }, { id: 'c', text: 'यकृत' }], correctOptionId: 'a', feedback: 'लाळेमुळे तोंडात सुरुवात होते.' },
+        { id: 'q2', question: 'पोषक तत्त्वे कुठे शोषली जातात?', options: [{ id: 'a', text: 'अन्ननलिका' }, { id: 'b', text: 'लहान आतडे' }, { id: 'c', text: 'फुप्फुस' }], correctOptionId: 'b', feedback: 'लहान आतड्यात शोषण होते.' },
+        { id: 'q3', question: 'जठरात काय असते?', options: [{ id: 'a', text: 'ऑक्सिजन' }, { id: 'b', text: 'नायट्रोजन' }, { id: 'c', text: 'पाचक रस' }], correctOptionId: 'c', feedback: 'जठरातील पाचक रस अन्न पचवतात.' },
+      ],
+    };
+    const urls: string[] = [];
+    vi.stubGlobal('fetch', vi.fn().mockImplementation((url: string) => {
+      urls.push(url);
+      if (url.includes('generativelanguage.googleapis.com/')) {
+        return Promise.resolve(new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: JSON.stringify(geminiLesson) }] } }] }), { status: 200 }));
+      }
+      return Promise.reject(new Error(`Unexpected URL: ${url}`));
+    }));
+
+    const provider = new GroqLessonProvider(liveCfg, new GeminiOcrAdapter(liveCfg));
+    const hugeOcr = 'पचनसंस्था आणि अवयवांची माहिती. '.repeat(450);
+    const out = await provider.generate({ text: hugeOcr, standard: 8, language: 'mr', action: 'explain', inputType: 'image' });
+    expect(urls.every(u => u.includes('generativelanguage.googleapis.com'))).toBe(true);
+    expect(out.topic).toBe('Human Digestive System');
+    expect(out.extractedText).toBe('');
+  });
 });
 
 describe('authorization, validation and curriculum', () => {
@@ -284,8 +401,10 @@ describe('authorization, validation and curriculum', () => {
     expect(LessonContract.safeParse(bad).success).toBe(false);
     expect(LessonContract.safeParse({ ...bad, language: 'xx' }).success).toBe(false);
   });
-  it('allows multi-line OCR textbook excerpts for image input', () => {
+  it('allows multi-line OCR textbook excerpts without 500-char limit for image input', () => {
     expect(validateInputTopic('Line 1;\nLine 2\nLine 3\nLine 4', 'image')).toBe('line 1 line 2 line 3 line 4');
+    const longPage = 'Science photosynthesis https://ncert.example.org 9788174501234; '.repeat(30);
+    expect(validateInputTopic(longPage, 'image').length).toBeGreaterThan(1000);
   });
   it('grades locally and persists actual progress without extending expiry', async () => {
     const l = await generate();

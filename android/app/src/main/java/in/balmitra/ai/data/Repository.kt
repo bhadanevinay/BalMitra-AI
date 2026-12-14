@@ -156,8 +156,12 @@ class Repository(val context: Context, private val backend: BackendClient? = nul
     ): LessonEntity = generationLock.withLock {
         val client = backend ?: return@withLock generate(profileId, text, inputType, action, stage)
         stage("validating")
-        val cleanText = if (inputType == "image") text.replace(Regex("[\\r\\n;]+"), " ").trim() else text.trim()
-        if (imageBytes == null && !LearningPolicy.safeTopic(cleanText)) throw LocalFailure("invalid_topic")
+        val cleanText = if (inputType == "image") LearningPolicy.cleanOcrText(text) else text.trim()
+        if (inputType == "image") {
+            if (imageBytes == null && cleanText.isBlank()) throw LocalFailure("needs_clearer_image")
+        } else if (!LearningPolicy.safeTopic(cleanText)) {
+            throw LocalFailure("invalid_topic")
+        }
         stage("loading_content")
         val idempotency = UUID.randomUUID().toString()
         val raw = if (imageBytes != null) {

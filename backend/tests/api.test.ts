@@ -85,6 +85,31 @@ describe('HTTP API', () => {
     expect((await request(`/v1/lessons/${lesson.id}?profileId=${id}`)).status).toBe(404);
   });
 
+  it('accepts >20kb OCR JSON payloads for image input while rejecting >500 chars for typed text', async () => {
+    const p = await request('/v1/profiles', 'POST', { nickname: 'Explorer', standard: 6, language: 'mr', avatar: 'fox' });
+    expect(p.status).toBe(201);
+    const id = p.body.id;
+    const tooLongText = await request(
+      '/v1/lessons',
+      'POST',
+      { profileId: id, text: 'a'.repeat(501), inputType: 'text', synthetic: true },
+      token,
+      { 'Idempotency-Key': randomUUID() },
+    );
+    expect(tooLongText.status).toBe(422);
+
+    const largeHindiOcr = `${'जलचक्र और वाष्पीकरण की पूरी जानकारी। '.repeat(800)} जलचक्र`;
+    expect(Buffer.byteLength(largeHindiOcr, 'utf8')).toBeGreaterThan(25000);
+    const largeOcrResp = await request(
+      '/v1/lessons',
+      'POST',
+      { profileId: id, text: largeHindiOcr, inputType: 'image', synthetic: true },
+      token,
+      { 'Idempotency-Key': randomUUID() },
+    );
+    expect(largeOcrResp.status).toBe(201);
+  });
+
   it('protects cleanup using a separate secret', async () => {
     expect((await request('/internal/cleanup', 'POST', {})).status).toBe(401);
     expect((await request('/internal/cleanup', 'POST', {}, config.CLEANUP_SECRET)).status).toBe(200);

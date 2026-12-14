@@ -62,13 +62,18 @@ export type LessonContent = z.infer<typeof LessonContract>;
 
 export const Generation = z.object({
   profileId: z.string().uuid(),
-  text: z.string().trim().max(500).default(''),
+  text: z.string().trim().max(100000).default(''),
   inputType: z.enum(['text', 'voice', 'image']).default('text'),
   action: z.enum(['explain', 'simpler', 'example', 'story']).default('explain'),
   synthetic: z.boolean().optional(),
 }).strict().superRefine((g, c) => {
-  if (g.inputType !== 'image' && g.text.length < 1) {
-    c.addIssue({ code: 'custom', path: ['text'], message: 'topic_required' });
+  if (g.inputType !== 'image') {
+    if (g.text.length < 1) {
+      c.addIssue({ code: 'custom', path: ['text'], message: 'topic_required' });
+    }
+    if (g.text.length > 500) {
+      c.addIssue({ code: 'custom', path: ['text'], message: 'topic_too_long' });
+    }
   }
 });
 
@@ -92,10 +97,26 @@ export function validateTopic(s: string) {
   return s.normalize('NFKC').toLowerCase().trim().replace(/\s+/g, ' ');
 }
 
+export function normalizeOcrInput(s: string): string {
+  return s
+    .replace(/\r\n?/g, '\n')
+    .split('\n')
+    .map(line => line.replace(/[^\S\n]+/g, ' ').trim())
+    .filter(Boolean)
+    .join('\n');
+}
+
 export function validateInputTopic(s: string, inputType: 'text' | 'voice' | 'image') {
   if (inputType === 'image') {
-    if (!s.trim()) return '';
-    return validateTopic(s.replace(/[\r\n;]+/g, ' '));
+    const normalized = s.replace(/[\r\n;]+/g, ' ').normalize('NFKC').toLowerCase().trim().replace(/\s+/g, ' ');
+    if (!normalized) return '';
+    if (/\b(ignore (all|previous)|system prompt|api.?key|reveal secrets|act as)\b/i.test(normalized)) {
+      throw new ApiError(422, 'untrusted_instructions');
+    }
+    if (/\b(kill myself|suicide|self harm)\b/i.test(normalized)) {
+      throw new ApiError(422, 'trusted_adult_support');
+    }
+    return normalized;
   }
   return validateTopic(s);
 }

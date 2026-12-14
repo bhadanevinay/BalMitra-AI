@@ -34,7 +34,7 @@
     <string name="tutorial_one">एक कल्पना निवडा</string>
     <string name="tutorial_one_body">विषय लिहा, बोलून विचारा किंवा पुस्तकातील एका संकल्पनेचा फोटो घ्या.</string>
     <string name="tutorial_two">काळजीपूर्वक फोटो घ्या</string>
-    <string name="tutorial_two_body">स्पष्ट उत्तरासाठी एका संकल्पनेपुरता फोटो क्रॉप करा.</string>
+    <string name="tutorial_two_body">स्पष्ट फोटो घ्या — AI आपोआप मुख्य संकल्पनेवर लक्ष केंद्रित करेल.</string>
     <string name="tutorial_three">वाचा, ऐका, करून पाहा</string>
     <string name="tutorial_three_body">सोपे स्पष्टीकरण वाचा, निवेदन ऐका आणि तीन प्रश्नांतून समज तपासा.</string>
     <string name="skip">ओळख वगळा</string>
@@ -84,7 +84,7 @@
     <string name="saving">ज्ञानकप्प्यात जतन करत आहे</string>
     <string name="cancel">रद्द करा</string>
     <string name="camera_title">एका कल्पनेला जवळून पाहा</string>
-    <string name="camera_instruction">एक संकल्पना स्वच्छ चौकटीत ठेवा. ऑन-डिव्हाइस OCR त्यातील मजकूर वाचेल.</string>
+    <string name="camera_instruction">फोटो घ्या किंवा गॅलरीतून निवडा. सर्व मजकूर आपोआप वाचून मुख्य विषय समजावला जाईल.</string>
     <string name="camera_permission">कॅमेरा परवानगीने एका संकल्पनेचा फोटो घेता येतो. फोटो तात्पुरत्या खासगी साठ्यात राहतो आणि वापरानंतर हटतो.</string>
     <string name="enable_camera">कॅमेऱ्याला परवानगी द्या</string>
     <string name="permission_denied">परवानगी मिळाली नाही. गॅलरीतून फोटो निवडा किंवा विषय लिहा.</string>
@@ -92,7 +92,7 @@
     <string name="gallery">फोटो निवडा</string>
     <string name="rotate">फिरवा</string>
     <string name="crop">भाग निवडा</string>
-    <string name="crop_help">हँडल ओढून एकच संकल्पना ठेवा.</string>
+    <string name="crop_help">संपूर्ण मजकूर वाचण्यासाठी हा फोटो समजावून सांगा दाबा, किंवा हवे असल्यास फिरवा/क्रॉप करा.</string>
     <string name="retake">पुन्हा घ्या</string>
     <string name="flash">फ्लॅश बदला</string>
     <string name="image_error">फोटो वाचता येत नाही, खूप मोठा किंवा धूसर आहे. एका संकल्पनेचा स्पष्ट फोटो निवडा.</string>

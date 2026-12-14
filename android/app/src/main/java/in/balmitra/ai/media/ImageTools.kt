@@ -10,6 +10,7 @@ import com.google.mlkit.vision.common.InputImage
 import com.google.mlkit.vision.text.TextRecognition
 import com.google.mlkit.vision.text.devanagari.DevanagariTextRecognizerOptions
 import com.google.mlkit.vision.text.latin.TextRecognizerOptions
+import `in`.balmitra.ai.core.LearningPolicy
 import `in`.balmitra.ai.data.LocalFailure
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.tasks.await
@@ -113,6 +114,8 @@ object ImageTools {
 }
 
 object OcrTools {
+    private val devanagariPattern = Regex("[\\u0900-\\u097F]")
+
     suspend fun recognize(bitmap: Bitmap, language: String): String = withContext(Dispatchers.Default) {
         val image = InputImage.fromBitmap(bitmap, 0)
         val latin = TextRecognition.getClient(TextRecognizerOptions.DEFAULT_OPTIONS)
@@ -120,12 +123,25 @@ object OcrTools {
         try {
             val raw = if (language == "hi" || language == "mr") {
                 val devaText = runCatching { devanagari.process(image).await().text }.getOrDefault("")
-                if (devaText.isNotBlank()) devaText else runCatching { latin.process(image).await().text }.getOrDefault("")
+                if (devaText.isBlank()) {
+                    runCatching { latin.process(image).await().text }.getOrDefault("")
+                } else if (devanagariPattern.containsMatchIn(devaText)) {
+                    devaText
+                } else {
+                    val latinText = runCatching { latin.process(image).await().text }.getOrDefault("")
+                    if (latinText.length > devaText.length) latinText else devaText
+                }
             } else {
                 val latinText = runCatching { latin.process(image).await().text }.getOrDefault("")
-                if (latinText.isNotBlank()) latinText else runCatching { devanagari.process(image).await().text }.getOrDefault("")
+                val devaText = runCatching { devanagari.process(image).await().text }.getOrDefault("")
+                val devaCount = devanagariPattern.findAll(devaText).count()
+                if (latinText.isBlank() || (devaCount >= 5 && devaText.length >= latinText.length * 0.6)) {
+                    devaText.ifBlank { latinText }
+                } else {
+                    latinText
+                }
             }
-            raw.replace(Regex("[\\r\\n;]+"), " ").replace(Regex("\\s+"), " ").trim().take(500)
+            LearningPolicy.cleanOcrText(raw)
         } finally {
             runCatching { latin.close() }
             runCatching { devanagari.close() }

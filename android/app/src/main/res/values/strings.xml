@@ -34,7 +34,7 @@
     <string name="tutorial_one">Pick one idea</string>
     <string name="tutorial_one_body">Type a topic, ask by voice, or photograph a single textbook concept.</string>
     <string name="tutorial_two">Capture with care</string>
-    <string name="tutorial_two_body">Crop to one concept for the clearest explanation.</string>
+    <string name="tutorial_two_body">Capture the whole page clearly — AI filters noise and focuses on the main concept.</string>
     <string name="tutorial_three">Read, listen, try</string>
     <string name="tutorial_three_body">Explore a clear explanation, listen to narration, and check your understanding with three questions.</string>
     <string name="skip">Skip tutorial</string>
@@ -84,7 +84,7 @@
     <string name="saving">Saving to your learning shelf</string>
     <string name="cancel">Cancel</string>
     <string name="camera_title">A closer look at one idea</string>
-    <string name="camera_instruction">Frame one concept cleanly. On-device OCR will read the text for you.</string>
+    <string name="camera_instruction">Take or choose a photo. All text is scanned automatically so AI can explain the main topic.</string>
     <string name="camera_permission">Camera access lets you capture one concept. Photos stay in a temporary private cache and are deleted after use.</string>
     <string name="enable_camera">Allow camera</string>
     <string name="permission_denied">Permission was not granted. You can still choose a photo or type a topic.</string>
@@ -92,7 +92,7 @@
     <string name="gallery">Choose photo</string>
     <string name="rotate">Rotate</string>
     <string name="crop">Apply crop</string>
-    <string name="crop_help">Drag the handles to keep just one concept.</string>
+    <string name="crop_help">Tap Explain this photo to scan all text, or rotate/crop first if needed.</string>
     <string name="retake">Retake</string>
     <string name="flash">Toggle flash</string>
     <string name="image_error">This photo is unreadable, too large or too blurry. Choose a clear image of one concept.</string>

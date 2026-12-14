@@ -59,6 +59,6 @@ const server = app.listen(config.PORT, '0.0.0.0', () =>
     `BalMitra listening on ${config.PORT}; mode=${useFirestore ? 'production-firestore' : 'demo-json'}; ai=${config.AI_PROVIDER_ENABLED ? `${config.GROQ_MODEL_ID}+ocr:${config.GEMINI_MODEL_ID}` : 'curated'}; tts=${config.REMOTE_TTS_ENABLED ? config.ELEVENLABS_MODEL_ID : 'native'}\n`,
   ),
 );
-server.requestTimeout = 35000;
+server.requestTimeout = 90000;
 server.headersTimeout = 15000;
 process.on('SIGTERM', () => server.close());

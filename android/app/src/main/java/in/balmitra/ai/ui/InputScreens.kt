@@ -190,8 +190,6 @@ fun CameraScreen(state: AppState, back: () -> Unit, submitOcrText: (String) -> U
     var error by remember { mutableStateOf(false) }
     var noTextError by remember { mutableStateOf(false) }
     var bitmap by remember { mutableStateOf<Bitmap?>(null) }
-    var ocrText by remember { mutableStateOf("") }
-    var ocrReady by remember { mutableStateOf(false) }
     var loading by remember { mutableStateOf(false) }
     var flash by remember { mutableStateOf(false) }
     var camera by remember { mutableStateOf<Camera?>(null) }
@@ -199,7 +197,7 @@ fun CameraScreen(state: AppState, back: () -> Unit, submitOcrText: (String) -> U
     val imageCapture = remember { ImageCapture.Builder().setCaptureMode(ImageCapture.CAPTURE_MODE_MINIMIZE_LATENCY).build() }
     val provider = remember { ProcessCameraProvider.getInstance(context) }
     var activeProvider by remember { mutableStateOf<ProcessCameraProvider?>(null) }
-    var crop by remember { mutableStateOf(Rect(.04f, .04f, .96f, .96f)) }
+    var crop by remember { mutableStateOf(Rect(0f, 0f, 1f, 1f)) }
 
     val launcher = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) {
         permission = it
@@ -209,12 +207,10 @@ fun CameraScreen(state: AppState, back: () -> Unit, submitOcrText: (String) -> U
         loading = true
         error = false
         noTextError = false
-        ocrReady = false
-        ocrText = ""
         scope.launch {
             try {
                 bitmap = ImageTools.read(context, uri)
-                crop = Rect(.04f, .04f, .96f, .96f)
+                crop = Rect(0f, 0f, 1f, 1f)
             } catch (_: Exception) {
                 error = true
             } finally {
@@ -234,87 +230,66 @@ fun CameraScreen(state: AppState, back: () -> Unit, submitOcrText: (String) -> U
     PageColumn {
         PageTitle(stringResource(R.string.camera_title), stringResource(R.string.camera_instruction), back)
         if (bitmap != null) {
-            if (!ocrReady) {
-                Text(stringResource(R.string.crop_help), color = Muted)
-                CropPreview(bitmap!!, crop) { crop = it }
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    OutlinedButton(
-                        { bitmap = ImageTools.rotate(bitmap!!); crop = Rect(.04f, .04f, .96f, .96f) },
-                        Modifier.weight(1f).defaultMinSize(minHeight = 48.dp),
-                    ) {
-                        Icon(Icons.Rounded.Rotate90DegreesCcw, null)
-                        Spacer(Modifier.width(6.dp))
-                        Text(stringResource(R.string.rotate))
-                    }
-                    OutlinedButton(
-                        {
-                            val b = bitmap!!
-                            val x = (crop.left * b.width).toInt().coerceIn(0, b.width - 1)
-                            val y = (crop.top * b.height).toInt().coerceIn(0, b.height - 1)
-                            bitmap = Bitmap.createBitmap(
-                                b,
-                                x,
-                                y,
-                                ((crop.width * b.width).toInt()).coerceIn(1, b.width - x),
-                                ((crop.height * b.height).toInt()).coerceIn(1, b.height - y),
-                            )
-                            crop = Rect(0f, 0f, 1f, 1f)
-                        },
-                        Modifier.weight(1f).defaultMinSize(minHeight = 48.dp),
-                    ) {
-                        Icon(Icons.Rounded.Crop, null)
-                        Spacer(Modifier.width(6.dp))
-                        Text(stringResource(R.string.crop))
-                    }
+            Text(stringResource(R.string.crop_help), color = Muted)
+            CropPreview(bitmap!!, crop) { crop = it }
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                OutlinedButton(
+                    { bitmap = ImageTools.rotate(bitmap!!); crop = Rect(0f, 0f, 1f, 1f) },
+                    Modifier.weight(1f).defaultMinSize(minHeight = 48.dp),
+                ) {
+                    Icon(Icons.Rounded.Rotate90DegreesCcw, null)
+                    Spacer(Modifier.width(6.dp))
+                    Text(stringResource(R.string.rotate))
                 }
-                PrimaryButton(
-                    stringResource(R.string.scan_photo),
+                OutlinedButton(
                     {
                         val b = bitmap!!
-                        loading = true
-                        error = false
-                        noTextError = false
-                        scope.launch {
-                            try {
-                                val text = OcrTools.recognize(b, language)
-                                if (text.isBlank()) {
-                                    noTextError = true
-                                } else {
-                                    ocrText = text
-                                    ocrReady = true
-                                }
-                            } catch (_: Exception) {
-                                error = true
-                            } finally {
-                                loading = false
-                            }
-                        }
+                        val x = (crop.left * b.width).toInt().coerceIn(0, b.width - 1)
+                        val y = (crop.top * b.height).toInt().coerceIn(0, b.height - 1)
+                        bitmap = Bitmap.createBitmap(
+                            b,
+                            x,
+                            y,
+                            ((crop.width * b.width).toInt()).coerceIn(1, b.width - x),
+                            ((crop.height * b.height).toInt()).coerceIn(1, b.height - y),
+                        )
+                        crop = Rect(0f, 0f, 1f, 1f)
                     },
-                    enabled = !loading,
-                )
-            } else {
-                OutlinedTextField(
-                    ocrText,
-                    { if (it.length <= 500) ocrText = it },
-                    Modifier.fillMaxWidth(),
-                    label = { Text(stringResource(R.string.ocr_extracted_label)) },
-                    minLines = 4,
-                    maxLines = 10,
-                    shape = RoundedCornerShape(20.dp),
-                    supportingText = { Text(stringResource(R.string.characters, ocrText.length)) },
-                )
-                PrimaryButton(
-                    stringResource(R.string.open_lesson),
-                    {
-                        activeProvider?.unbindAll()
-                        bitmap = null
-                        submitOcrText(ocrText)
-                    },
-                    enabled = ocrText.isNotBlank() && !loading,
-                )
+                    Modifier.weight(1f).defaultMinSize(minHeight = 48.dp),
+                ) {
+                    Icon(Icons.Rounded.Crop, null)
+                    Spacer(Modifier.width(6.dp))
+                    Text(stringResource(R.string.crop))
+                }
             }
+            PrimaryButton(
+                stringResource(R.string.use_preview),
+                {
+                    val b = bitmap!!
+                    loading = true
+                    error = false
+                    noTextError = false
+                    scope.launch {
+                        try {
+                            val text = OcrTools.recognize(b, language)
+                            if (text.isBlank()) {
+                                noTextError = true
+                            } else {
+                                activeProvider?.unbindAll()
+                                bitmap = null
+                                submitOcrText(text)
+                            }
+                        } catch (_: Exception) {
+                            error = true
+                        } finally {
+                            loading = false
+                        }
+                    }
+                },
+                enabled = !loading,
+            )
             TextButton(
-                { bitmap = null; ocrReady = false; ocrText = ""; error = false; noTextError = false },
+                { bitmap = null; error = false; noTextError = false },
                 Modifier.fillMaxWidth(),
             ) { Text(stringResource(R.string.retake)) }
         } else if (permission && !unavailable) {

@@ -6,6 +6,7 @@ import {
   type LessonContent,
   ProfileInput,
   Result,
+  normalizeOcrInput,
   scoreQuiz,
   validateInputTopic,
 } from './contracts.js';
@@ -170,12 +171,14 @@ export class LearningService {
       const p = await this.profile(i, input.profileId);
       if (i.demo && !input.synthetic) throw new ApiError(422, 'synthetic_only');
       const text = validateInputTopic(input.text, input.inputType);
+      if (input.inputType === 'image' && !image && !text) throw new ApiError(422, 'needs_clearer_image');
       if (!/^[a-zA-Z\d_-]{16,100}$/.test(idempotency)) throw new ApiError(422, 'idempotency_key_required');
       const now = this.now();
       const retention = this.retentionMs();
       const day = new Date(now).toISOString().slice(0, 10);
+      const usesImageVision = Boolean(image);
       const isLiveAi = !i.demo && this.config.AI_PROVIDER_ENABLED;
-      const modelTag = isLiveAi ? (image ? `${this.config.GROQ_MODEL_ID}+${this.config.GEMINI_MODEL_ID}` : this.config.GROQ_MODEL_ID) : 'curated-v1';
+      const modelTag = isLiveAi ? (usesImageVision ? `${this.config.GROQ_MODEL_ID}+${this.config.GEMINI_MODEL_ID}` : this.config.GROQ_MODEL_ID) : 'curated-v1';
       const fingerprint = hash(
         JSON.stringify([input.profileId, text, input.action, p.data.standard, p.data.language, modelTag, image?.hash ?? '']),
       );
@@ -204,7 +207,7 @@ export class LearningService {
         }
         if (lease && lease.until > now) throw new ApiError(429, 'generation_in_progress', true, Math.ceil((lease.until - now) / 1000));
         if (pb?.lastAt && now - pb.lastAt < 10000) throw new ApiError(429, 'cooldown', true, Math.ceil((10000 - now + pb.lastAt) / 1000));
-        if ((pb?.count ?? 0) >= this.config.DAILY_PROFILE_LIMIT || (ub?.count ?? 0) >= this.config.DAILY_PARENT_LIMIT || (input.inputType === 'image' && (pb?.images ?? 0) >= this.config.DAILY_IMAGE_LIMIT)) {
+        if ((pb?.count ?? 0) >= this.config.DAILY_PROFILE_LIMIT || (ub?.count ?? 0) >= this.config.DAILY_PARENT_LIMIT || (usesImageVision && (pb?.images ?? 0) >= this.config.DAILY_IMAGE_LIMIT)) {
           throw new ApiError(429, 'daily_limit', false, Math.ceil((Date.parse(`${day}T00:00:00Z`) + DAY - now) / 1000));
         }
         if (isLiveAi) {
@@ -216,7 +219,7 @@ export class LearningService {
         }
         tx.set(profileBucket, {
           count: (pb?.count ?? 0) + 1,
-          images: (pb?.images ?? 0) + (input.inputType === 'image' ? 1 : 0),
+          images: (pb?.images ?? 0) + (usesImageVision ? 1 : 0),
           lastAt: now,
           expiresAt: now + retention,
         });
@@ -240,7 +243,7 @@ export class LearningService {
           tx.set(reqPath, { ...r, status: 'attempted', attemptedAt: this.now() });
         });
         const genInput: GenerationInput = {
-          text,
+          text: input.inputType === 'image' && input.text.trim() ? normalizeOcrInput(input.text) : text,
           standard: p.data.standard,
           language: p.data.language,
           action: input.action,
@@ -285,7 +288,7 @@ export class LearningService {
           tx.set(profileBucket, {
             ...pb,
             count: Math.max(0, (pb?.count ?? 1) - 1),
-            images: Math.max(0, (pb?.images ?? 0) - (input.inputType === 'image' ? 1 : 0)),
+            images: Math.max(0, (pb?.images ?? 0) - (usesImageVision ? 1 : 0)),
           });
           tx.set(parentBucket, { ...ub, count: Math.max(0, (ub?.count ?? 1) - 1) });
           tx.set(globalPath, { ...global, count: Math.max(0, (global?.count ?? 1) - 1) });

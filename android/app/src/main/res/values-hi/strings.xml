@@ -34,7 +34,7 @@
     <string name="tutorial_one">एक विचार चुनें</string>
     <string name="tutorial_one_body">कोई विषय लिखें, बोलकर पूछें या किताब के एक हिस्से की तस्वीर लें।</string>
     <string name="tutorial_two">ध्यान से तस्वीर लें</string>
-    <string name="tutorial_two_body">सबसे स्पष्ट व्याख्या के लिए एक अवधारणा पर क्रॉप करें।</string>
+    <string name="tutorial_two_body">साफ़ तस्वीर लें — AI अपने आप मुख्य विषय पर ध्यान केंद्रित करेगा।</string>
     <string name="tutorial_three">पढ़ें, सुनें, आज़माएँ</string>
     <string name="tutorial_three_body">सरल व्याख्या पढ़ें, आवाज़ सुनें और तीन सवालों से समझ जाँचें।</string>
     <string name="skip">परिचय छोड़ें</string>
@@ -84,7 +84,7 @@
     <string name="saving">पढ़ाई संग्रह में सहेज रहे हैं</string>
     <string name="cancel">रद्द करें</string>
     <string name="camera_title">एक विचार को करीब से देखें</string>
-    <string name="camera_instruction">एक अवधारणा को स्पष्ट फ़्रेम करें। ऑन-डिवाइस OCR इसका पाठ पढ़ लेगा।</string>
+    <string name="camera_instruction">तस्वीर लें या गैलरी से चुनें। पूरा पाठ अपने आप स्कैन होकर मुख्य विषय समझाया जाएगा।</string>
     <string name="camera_permission">कैमरा अनुमति से एक अवधारणा की तस्वीर ले सकते हैं। तस्वीर निजी अस्थायी कैश में रहेगी और उपयोग के बाद मिटेगी।</string>
     <string name="enable_camera">कैमरा अनुमति दें</string>
     <string name="permission_denied">अनुमति नहीं मिली। गैलरी से तस्वीर चुनें या विषय लिखें।</string>
@@ -92,7 +92,7 @@
     <string name="gallery">तस्वीर चुनें</string>
     <string name="rotate">घुमाएँ</string>
     <string name="crop">काटें</string>
-    <string name="crop_help">हैंडल खींचकर एक अवधारणा रखें।</string>
+    <string name="crop_help">पूरा पाठ स्कैन करने के लिए इस तस्वीर को समझाएँ दबाएँ, या चाहें तो घुमाएँ/काटें।</string>
     <string name="retake">फिर से लें</string>
     <string name="flash">फ़्लैश बदलें</string>
     <string name="image_error">तस्वीर अस्पष्ट, बहुत बड़ी या धुंधली है। एक अवधारणा की स्पष्ट तस्वीर चुनें।</string>

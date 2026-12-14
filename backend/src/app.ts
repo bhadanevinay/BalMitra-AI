@@ -21,7 +21,7 @@ export function createApp(config: Config, service: LearningService, verify: Veri
   app.set('trust proxy', 1);
   app.disable('x-powered-by');
   app.use(helmet());
-  app.use(express.json({ limit: '20kb' }));
+  app.use(express.json({ limit: '256kb' }));
   app.use((_req, res, next) => {
     res.locals.requestId = randomUUID();
     res.setHeader('x-request-id', res.locals.requestId);

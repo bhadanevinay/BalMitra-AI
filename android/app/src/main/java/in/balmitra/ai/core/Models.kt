@@ -11,6 +11,12 @@ object LearningPolicy {
     const val RETENTION_MS = 15L * 24 * 60 * 60 * 1000
     fun valid(createdAt: Long, expiresAt: Long, now: Long) = createdAt <= now + 120_000 && expiresAt > now && expiresAt <= createdAt + RETENTION_MS
     fun normalize(text: String) = java.text.Normalizer.normalize(text.trim(), java.text.Normalizer.Form.NFKC).lowercase(java.util.Locale.ROOT).replace(Regex("\\s+"), " ")
+    fun cleanOcrText(text: String): String = text
+        .replace(Regex("\\r\\n?"), "\n")
+        .split('\n')
+        .map { it.replace(Regex("[^\\S\\n]+"), " ").trim() }
+        .filter { it.isNotEmpty() }
+        .joinToString("\n")
     fun safeTopic(text: String): Boolean = text.isNotBlank() && text.length <= 500 && !Regex("@|https?:|\\d{10,}|ignore (all|previous)|system prompt|api.?key|my name|my school|my address|;", RegexOption.IGNORE_CASE).containsMatchIn(text)
     fun level(standard: Int, action: String) = if (action == "simpler" || standard <= 4) "young" else if (standard <= 7) "middle" else "senior"
     fun score(quiz: List<Question>, answers: Map<String, String>): Int {
