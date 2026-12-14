@@ -1,10 +1,21 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
     id("org.jetbrains.kotlin.plugin.compose")
     id("org.jetbrains.kotlin.kapt")
 }
-fun setting(name: String, fallback: String = "") = providers.gradleProperty(name).orElse(fallback).get()
+val localProperties = Properties().apply {
+    val file = rootProject.file("local.properties")
+    if (file.isFile) file.inputStream().use { load(it) }
+}
+// Read Android Firebase settings from Gradle properties, gitignored local.properties, or env vars.
+fun setting(name: String, fallback: String = "") =
+    providers.gradleProperty(name).orNull
+        ?: localProperties.getProperty(name)
+        ?: System.getenv(name)
+        ?: fallback
 android {
     namespace = "in.balmitra.ai"
     compileSdk = 36
@@ -15,10 +26,10 @@ android {
         versionCode = 2
         versionName = "1.0.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-        buildConfigField("String", "FIREBASE_PROJECT_ID", "\"${setting("FIREBASE_PROJECT_ID", "balmitra-ai")}\"")
-        buildConfigField("String", "FIREBASE_APP_ID", "\"${setting("FIREBASE_APP_ID", "1:1053745201881:android:976b027b718e977ea874c8")}\"")
-        buildConfigField("String", "FIREBASE_API_KEY", "\"${setting("FIREBASE_API_KEY", "AIzaSyCyOOVigslo_9D4dWsG-9Iq3s9_pjB0AEM")}\"")
-        buildConfigField("String", "GOOGLE_WEB_CLIENT_ID", "\"${setting("GOOGLE_WEB_CLIENT_ID", "1053745201881-2ebvtokeisj9665s46bn9u8ect9n2djv.apps.googleusercontent.com")}\"")
+        buildConfigField("String", "FIREBASE_PROJECT_ID", "\"${setting("FIREBASE_PROJECT_ID")}\"")
+        buildConfigField("String", "FIREBASE_APP_ID", "\"${setting("FIREBASE_APP_ID")}\"")
+        buildConfigField("String", "FIREBASE_API_KEY", "\"${setting("FIREBASE_API_KEY")}\"")
+        buildConfigField("String", "GOOGLE_WEB_CLIENT_ID", "\"${setting("GOOGLE_WEB_CLIENT_ID")}\"")
         buildConfigField("String", "BACKEND_URL", "\"${setting("BACKEND_URL", "https://balmitra-ai-backend.onrender.com")}\"")
     }
     buildFeatures { compose = true; buildConfig = true }
